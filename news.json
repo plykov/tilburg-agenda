@@ -1,104 +1,106 @@
 {
   "schema": "tilburg.news.v1",
-  "deliveryId": "61e71736-fd58-46a4-86d6-ae826532283f",
-  "generatedAt": "2026-11-27T19:20:00+01:00",
+  "deliveryId": "0d08c4f9-2758-4be0-9f8e-d1c1c1fb6677",
+  "generatedAt": "2026-11-29T19:09:00+01:00",
   "timezone": "Europe/Amsterdam",
-  "source": "Grok verified permalinks 19:20 Amsterdam",
+  "source": "Grok verified permalinks 19:09 Amsterdam",
   "headline": {
-    "nl": "Stroomstoring in Tilburg hersteld; Die Antwoord naar Live At Spoorpark",
-    "en": "Power outage in Tilburg resolved; Die Antwoord to Live At Spoorpark",
-    "ru": "Отключение электричества в Тилбурге устранено; Die Antwoord на Live At Spoorpark"
+    "nl": "Zwaargewonde fietsster na aanrijding Spoorlaan; steekpartij in Tilburg",
+    "en": "Seriously injured cyclist after collision on Spoorlaan; stabbing in Tilburg",
+    "ru": "Тяжело раненая велосипедистка после столкновения на Spoorlaan; ножевое в Тилбурге"
   },
   "headlineLangNote": "ui-translated",
-  "itemCount": 10,
+  "itemCount": 8,
   "items": [
     {
-      "id": "omroep-brabant-2026-11-27-stroomstoring",
+      "id": "omroep-brabant-2026-11-29-fietsster-spoorlaan",
       "sourceId": "omroep-brabant",
       "sourceName": "Omroep Brabant",
       "category": "incident",
-      "publishedAt": "2026-11-27T10:02:00+01:00",
+      "publishedAt": "2026-11-29T06:44:00+01:00",
       "title": {
-        "nl": "Stroomstoring in Tilburg: herstel verwacht rond twee uur",
-        "en": "Power outage in Tilburg: restoration expected around two o'clock",
-        "ru": "Отключение электричества в Тилбурге: восстановление ожидалось около двух часов"
+        "nl": "Automobilist rijdt overstekende fietsster aan, slachtoffer zwaargewond",
+        "en": "Driver hits crossing cyclist, victim seriously injured",
+        "ru": "Водитель сбил переходящую велосипедистку, пострадавшая тяжело ранена"
       },
       "teaser": {
-        "nl": "De stroomstoring in Tilburg is voorbij. Minder dan 100 adressen zaten vrijdag zonder stroom vanaf 09:54; de storing werd opgelost om 13:16.",
-        "en": "The power outage in Tilburg is over. Fewer than 100 addresses were without power on Friday from 09:54; the outage was resolved at 13:16.",
-        "ru": "Отключение электричества в Тилбурге закончилось. Менее 100 адресов оставались без света в пятницу с 09:54; сбой был устранён в 13:16."
+        "nl": "Een overstekende fietsster is zaterdagnacht zwaargewond geraakt bij een aanrijding in de Spoorlaan in Tilburg. De automobilist reed door en werd later aangehouden.",
+        "en": "A crossing cyclist was seriously injured overnight Saturday in a collision on Spoorlaan in Tilburg. The driver fled and was later arrested.",
+        "ru": "Переходящая велосипедистка получила тяжёлые травмы в ночь на субботу при столкновении на Spoorlaan в Тилбурге. Водитель скрылся и был позже задержан."
       },
       "langNote": "ui-translated",
-      "url": "https://www.omroepbrabant.nl/nieuws/6036487/stroomstoring-in-tilburg-herstel-verwacht-rond-twee-uur",
+      "url": "https://www.omroepbrabant.nl/nieuws/6036646/automobilist-rijdt-overstekende-fietsster-aan-slachtoffer-zwaargewond",
       "paywall": false,
       "city": "Tilburg",
-      "tags": ["stroom", "storing"]
+      "area": "Spoorlaan / Tivolistraat",
+      "tags": ["ongeval", "verkeer"]
+    },
+    {
+      "id": "omroep-brabant-2026-11-29-steekpartij-berkelmansstraat",
+      "sourceId": "omroep-brabant",
+      "sourceName": "Omroep Brabant",
+      "category": "incident",
+      "publishedAt": "2026-11-29T07:28:00+01:00",
+      "title": {
+        "nl": "Man gewond bij steekpartij in huis in Tilburg",
+        "en": "Man injured in stabbing at home in Tilburg",
+        "ru": "Мужчина ранен при ножевом в доме в Тилбурге"
+      },
+      "teaser": {
+        "nl": "Een man is zaterdagnacht gewond geraakt bij een steekpartij in een huis aan de Wim Berkelmansstraat in Tilburg. Hij is naar het ziekenhuis gebracht.",
+        "en": "A man was injured overnight Saturday in a stabbing at a house on Wim Berkelmansstraat in Tilburg. He was taken to hospital.",
+        "ru": "Мужчина получил ранения в ночь на субботу при ножевом в доме на Wim Berkelmansstraat в Тилбурге. Его доставили в больницу."
+      },
+      "langNote": "ui-translated",
+      "url": "https://www.omroepbrabant.nl/nieuws/6036648/man-gewond-bij-steekpartij-in-huis-in-tilburg",
+      "paywall": false,
+      "city": "Tilburg",
+      "area": "Wim Berkelmansstraat",
+      "tags": ["incident", "politie"]
+    },
+    {
+      "id": "omroep-tilburg-2026-11-28-trappers-duisburg",
+      "sourceId": "omroep-tilburg",
+      "sourceName": "Omroep Tilburg",
+      "category": "omroep",
+      "publishedAt": "2026-11-28T10:09:00+01:00",
+      "title": {
+        "nl": "Trappers geeft koppositie uit handen na verlies in overtime tegen Duisburg",
+        "en": "Trappers lose top spot after overtime defeat to Duisburg",
+        "ru": "Trappers теряют лидерство после поражения в овертайме от Duisburg"
+      },
+      "teaser": {
+        "nl": "Füchse Duisburg versloeg Tilburg Trappers in overtime met 2-3. Trappers zakt naar de tweede plaats.",
+        "en": "Füchse Duisburg beat Tilburg Trappers 2-3 in overtime. Trappers drop to second place.",
+        "ru": "Füchse Duisburg победили Tilburg Trappers 2-3 в овертайме. Trappers опускаются на второе место."
+      },
+      "langNote": "ui-translated",
+      "url": "https://www.omroeptilburg.nl/sport/trappers-geeft-koppositie-uit-handen-na-verlies-in-overtime-tegen-duisburg/",
+      "paywall": false,
+      "city": "Tilburg",
+      "tags": ["sport", "ijshockey", "Trappers"]
     },
     {
       "id": "omroep-tilburg-2026-11-27-die-antwoord",
       "sourceId": "omroep-tilburg",
       "sourceName": "Omroep Tilburg",
       "category": "cultuur",
-      "publishedAt": "2026-11-27T00:00:00+01:00",
+      "publishedAt": "2026-11-27T13:42:00+01:00",
       "title": {
-        "nl": "Controversiële band Die Antwoord naar Live At Spoorpark: ‘Festival moet uitleggen waarom het de band boekt’",
-        "en": "Controversial band Die Antwoord to Live At Spoorpark: ‘Festival must explain why it books the band’",
-        "ru": "Спорная группа Die Antwoord на Live At Spoorpark: «Фестиваль должен объяснить, почему бронирует группу»"
+        "nl": "Controversiële band Die Antwoord naar Live At Spoorpark",
+        "en": "Controversial band Die Antwoord to Live At Spoorpark",
+        "ru": "Скандальная группа Die Antwoord на Live At Spoorpark"
       },
       "teaser": {
-        "nl": "De Zuid-Afrikaanse band Die Antwoord staat op 26 juni 2027 op Live At Spoorpark. De band wordt al jaren beschuldigd van misbruik; media-ethicus Huub Evers vraagt openheid.",
-        "en": "South African band Die Antwoord is scheduled for 26 June 2027 at Live At Spoorpark. The band has faced abuse allegations for years; media ethicist Huub Evers calls for openness.",
-        "ru": "Южноафриканская группа Die Antwoord запланирована на 26 июня 2027 на Live At Spoorpark. Группу годами обвиняют в злоупотреблениях; медиаэтик Хууб Эверс требует открытости."
+        "nl": "De Zuid-Afrikaanse band Die Antwoord staat op 26 juni 2027 op Live At Spoorpark in Tilburg. De band wordt al jaren beschuldigd van misbruik.",
+        "en": "South African band Die Antwoord is booked for Live At Spoorpark in Tilburg on 26 June 2027. The band has faced abuse allegations for years.",
+        "ru": "Южноафриканская группа Die Antwoord выступит на Live At Spoorpark в Тилбурге 26 июня 2027. Группа годами сталкивается с обвинениями в злоупотреблениях."
       },
       "langNote": "ui-translated",
       "url": "https://www.omroeptilburg.nl/cultuur/controversiele-band-die-antwoord-naar-live-at-spoorpark-festival-moet-uitleggen-waarom-het-de-band-boekt/",
       "paywall": false,
       "city": "Tilburg",
       "tags": ["cultuur", "festival"]
-    },
-    {
-      "id": "omroep-tilburg-2026-11-27-mma-sardari",
-      "sourceId": "omroep-tilburg",
-      "sourceName": "Omroep Tilburg",
-      "category": "omroep",
-      "publishedAt": "2026-11-27T00:00:00+01:00",
-      "title": {
-        "nl": "Tilburgse MMA-vechter Agy Sardari vecht in Brazilië voor Jungle Fight-titel",
-        "en": "Tilburg MMA fighter Agy Sardari fights in Brazil for Jungle Fight title",
-        "ru": "Тилбургский боец ММА Аги Сардари сражается в Бразилии за титул Jungle Fight"
-      },
-      "teaser": {
-        "nl": "Agy Sardari staat vrijdag in Itajaí in het hoofdgevecht van Jungle Fight 157 tegen kampioen Marcelo Medeiros. Hij schat zijn winstkansen hoog in.",
-        "en": "Agy Sardari fights Friday in Itajaí in the main event of Jungle Fight 157 against champion Marcelo Medeiros. He rates his chances of winning highly.",
-        "ru": "Аги Сардари в пятницу в Итажаи в главном бою Jungle Fight 157 против чемпиона Марсело Медеироса. Он высоко оценивает свои шансы на победу."
-      },
-      "langNote": "ui-translated",
-      "url": "https://www.omroeptilburg.nl/sport/tilburgse-mma-vechter-agy-sardari-vecht-in-brazilie-voor-jungle-fight-titel/",
-      "paywall": false,
-      "city": "Tilburg",
-      "tags": ["sport", "MMA"]
-    },
-    {
-      "id": "omroep-tilburg-2026-11-27-hugo-maas",
-      "sourceId": "omroep-tilburg",
-      "sourceName": "Omroep Tilburg",
-      "category": "omroep",
-      "publishedAt": "2026-11-27T00:00:00+01:00",
-      "title": {
-        "nl": "Hugo Maas voorgedragen als nieuwe burgemeester van Hilvarenbeek",
-        "en": "Hugo Maas nominated as new mayor of Hilvarenbeek",
-        "ru": "Хуго Маас выдвинут на пост нового мэра Хилваренбека"
-      },
-      "teaser": {
-        "nl": "De gemeenteraad van Hilvarenbeek heeft op 25 november Hugo Maas voorgedragen als nieuwe burgemeester. Benoeming verwacht in tweede helft januari 2027.",
-        "en": "The municipal council of Hilvarenbeek nominated Hugo Maas as new mayor on 25 November. Appointment expected in the second half of January 2027.",
-        "ru": "Муниципальный совет Хилваренбека 25 ноября выдвинул Хуго Мааса на пост нового мэра. Назначение ожидается во второй половине января 2027."
-      },
-      "langNote": "ui-translated",
-      "url": "https://www.omroeptilburg.nl/regio/hilvarenbeek/hugo-maas-voorgedragen-als-nieuwe-burgemeester-van-hilvarenbeek/",
-      "paywall": false,
-      "city": "Hilvarenbeek",
-      "tags": ["burgemeester", "politiek"]
     },
     {
       "id": "gemeente-2026-11-26-groene-wellen",
@@ -108,22 +110,22 @@
       "publishedAt": "2026-11-26T00:00:00+01:00",
       "title": {
         "nl": "De Groene Wellen komende zomer nog niet open",
-        "en": "De Groene Wellen not open next summer yet",
-        "ru": "De Groene Wellen ещё не откроется следующим летом"
+        "en": "De Groene Wellen will not open next summer",
+        "ru": "De Groene Wellen не откроется следующим летом"
       },
       "teaser": {
-        "nl": "Zwembad de Groene Wellen in Udenhout kan nog niet open in het komende zwemseizoen. Beschermde dieren (vleermuizen, dassen, steenmarters) vertragen de verbouwing.",
-        "en": "Swimming pool de Groene Wellen in Udenhout cannot open in the coming swimming season yet. Protected animals (bats, badgers, stone martens) delay the renovation.",
-        "ru": "Бассейн de Groene Wellen в Уденхауте ещё не может открыться в предстоящем сезоне. Охраняемые животные (летучие мыши, барсуки, каменные куницы) задерживают реконструкцию."
+        "nl": "Zwembad de Groene Wellen in Udenhout kan nog niet open in het komende zwemseizoen. Beschermde dieren vertragen de verbouwing.",
+        "en": "Swimming pool De Groene Wellen in Udenhout cannot open in the coming swimming season. Protected animals are delaying the renovation.",
+        "ru": "Бассейн De Groene Wellen в Udenhout не сможет открыться в предстоящем сезоне. Охраняемые животные задерживают ремонт."
       },
       "langNote": "ui-translated",
       "url": "https://www.tilburg.nl/nieuws/item/de-groene-wellen-komende-zomer-nog-niet-open/",
       "paywall": false,
       "city": "Udenhout",
-      "tags": ["zwembad", "natuur"]
+      "tags": ["zwembad", "bouw"]
     },
     {
-      "id": "omroep-tilburg-2026-11-26-wilde-achtervolging",
+      "id": "omroep-tilburg-2026-11-26-achtervolging",
       "sourceId": "omroep-tilburg",
       "sourceName": "Omroep Tilburg",
       "category": "incident",
@@ -131,18 +133,18 @@
       "title": {
         "nl": "Wilde achtervolging door Tilburg eindigt met aanhouding",
         "en": "Wild chase through Tilburg ends with arrest",
-        "ru": "Дикая погоня через Тилбург заканчивается задержанием"
+        "ru": "Дикая погоня по Тилбургу заканчивается арестом"
       },
       "teaser": {
-        "nl": "Een wilde politieachtervolging trok donderdagochtend veel bekijks in het centrum van Tilburg. De bestuurder werd aangehouden na een crash waarbij een politiewagen een verkeerslicht raakte; hij wordt verdacht van poging tot doodslag.",
-        "en": "A wild police chase drew a lot of attention in the center of Tilburg on Thursday morning. The driver was arrested after a crash in which a police car hit a traffic light; he is suspected of attempted manslaughter.",
-        "ru": "Дикая полицейская погоня привлекла много внимания в центре Тилбурга в четверг утром. Водитель был задержан после аварии, в которой полицейская машина врезалась в светофор; его подозревают в покушении на убийство."
+        "nl": "Een bestuurder sloeg op de vlucht voor de politie in Tilburg. Een politiewagen crashte tegen een verkeerslicht; de verdachte werd aangehouden.",
+        "en": "A driver fled from police in Tilburg. A police vehicle crashed into a traffic light; the suspect was arrested.",
+        "ru": "Водитель скрывался от полиции в Тилбурге. Полицейская машина врезалась в светофор; подозреваемый задержан."
       },
       "langNote": "ui-translated",
       "url": "https://www.omroeptilburg.nl/regio/tilburg/wilde-achtervolging-door-tilburg-eindigt-met-aanhouding/",
       "paywall": false,
       "city": "Tilburg",
-      "area": "centrum",
+      "area": "centrum / Schouwburgring",
       "tags": ["politie", "achtervolging"]
     },
     {
@@ -154,22 +156,22 @@
       "title": {
         "nl": "Tilburg test noodsteunpunt",
         "en": "Tilburg tests emergency support point",
-        "ru": "Тилбург тестирует пункт экстренной поддержки"
+        "ru": "Тилбург тестирует пункт экстренной помощи"
       },
       "teaser": {
-        "nl": "Op 18 november oefenden bewoners van Tilburg Noord een langdurige stroomuitval in wijkcentrum de Symfonie om het noodsteunpunt te testen.",
-        "en": "On 18 November residents of Tilburg Noord practised a prolonged power outage at neighbourhood centre de Symfonie to test the emergency support point.",
-        "ru": "18 ноября жители Тилбург-Норд отрабатывали длительное отключение электричества в районном центре de Symfonie для тестирования пункта экстренной поддержки."
+        "nl": "De gemeente organiseerde een proef met een noodsteunpunt in wijkcentrum de Symfonie. Bewoners oefenden een scenario met langdurige stroomuitval.",
+        "en": "The municipality held a trial with an emergency support point at community centre De Symfonie. Residents practiced a prolonged power outage scenario.",
+        "ru": "Муниципалитет провёл пробный пункт экстренной помощи в центре De Symfonie. Жители отрабатывали сценарий длительного отключения электричества."
       },
       "langNote": "ui-translated",
       "url": "https://www.tilburg.nl/nieuws/item/tilburg-test-noodsteunpunt/",
       "paywall": false,
       "city": "Tilburg",
       "area": "Tilburg Noord",
-      "tags": ["veiligheid", "crisis"]
+      "tags": ["noodhulp", "proef"]
     },
     {
-      "id": "gemeente-2026-11-18-burgerzaken-digitaal",
+      "id": "gemeente-2026-11-18-burgerzaken",
       "sourceId": "gemeente",
       "sourceName": "Gemeente Tilburg",
       "category": "gemeente",
@@ -177,62 +179,18 @@
       "title": {
         "nl": "Tilburg maakt dienstverlening burgerzaken makkelijker en digitaler",
         "en": "Tilburg makes civil affairs services easier and more digital",
-        "ru": "Тилбург упрощает и цифровизирует услуги по гражданским делам"
+        "ru": "Тилбург делает услуги по гражданским делам проще и цифровее"
       },
       "teaser": {
-        "nl": "Vanaf 24 november meer digitale mogelijkheden (o.a. geboorteaangifte online); balies waren 20 en 23 november gesloten voor de overstap.",
-        "en": "From 24 November more digital options (including online birth registration); counters were closed on 20 and 23 November for the switch.",
-        "ru": "С 24 ноября больше цифровых возможностей (в том числе онлайн-регистрация рождения); стойки были закрыты 20 и 23 ноября для перехода."
+        "nl": "Vanaf 24 november kunnen inwoners meer zaken digitaal regelen. De balies waren op 20 en 23 november gesloten voor de overstap.",
+        "en": "From 24 November residents can handle more matters digitally. Counters were closed on 20 and 23 November for the switchover.",
+        "ru": "С 24 ноября жители могут решать больше вопросов цифровым способом. Окна были закрыты 20 и 23 ноября для перехода."
       },
       "langNote": "ui-translated",
       "url": "https://www.tilburg.nl/nieuws/item/paspoort-of-id-kaart-nodig-houd-rekening-met-20-en-23-november/",
       "paywall": false,
       "city": "Tilburg",
-      "tags": ["burgerzaken", "digitaal"]
-    },
-    {
-      "id": "gemeente-2026-11-16-kickstart",
-      "sourceId": "gemeente",
-      "sourceName": "Gemeente Tilburg",
-      "category": "gemeente",
-      "publishedAt": "2026-11-16T00:00:00+01:00",
-      "title": {
-        "nl": "Populaire Kickstartregeling voor Tilburgse startups weer open",
-        "en": "Popular Kickstart scheme for Tilburg startups open again",
-        "ru": "Популярная программа Kickstart для тилбургских стартапов снова открыта"
-      },
-      "teaser": {
-        "nl": "De Startup Kickstartregeling gaat door; 23 startups maakten al gebruik. Nieuwe vouchers via Midpoint Brabant.",
-        "en": "The Startup Kickstart scheme continues; 23 startups already used it. New vouchers via Midpoint Brabant.",
-        "ru": "Программа Startup Kickstart продолжается; 23 стартапа уже воспользовались. Новые ваучеры через Midpoint Brabant."
-      },
-      "langNote": "ui-translated",
-      "url": "https://www.tilburg.nl/nieuws/item/populaire-kickstartregeling-voor-tilburgse-startups-weer-open/",
-      "paywall": false,
-      "city": "Tilburg",
-      "tags": ["startups", "economie"]
-    },
-    {
-      "id": "gemeente-2026-11-16-circulair-can",
-      "sourceId": "gemeente",
-      "sourceName": "Gemeente Tilburg",
-      "category": "gemeente",
-      "publishedAt": "2026-11-16T00:00:00+01:00",
-      "title": {
-        "nl": "Hergebruik van meer dan 200 ton spullen via Circulair Ambachts Netwerk Tilburg",
-        "en": "Reuse of more than 200 tonnes of items via Circulair Ambachts Netwerk Tilburg",
-        "ru": "Повторное использование более 200 тонн вещей через Circulair Ambachts Netwerk Tilburg"
-      },
-      "teaser": {
-        "nl": "In 2026 al ruim 200 ton hergebruikt dankzij Tilburgers en partners; minder afval en lagere verwerkingskosten.",
-        "en": "In 2026 already over 200 tonnes reused thanks to Tilburg residents and partners; less waste and lower processing costs.",
-        "ru": "В 2026 году уже более 200 тонн повторно использовано благодаря жителям Тилбурга и партнёрам; меньше отходов и ниже затраты на переработку."
-      },
-      "langNote": "ui-translated",
-      "url": "https://www.tilburg.nl/nieuws/item/hergebruik-van-meer-dan-200-ton-spullen-via-circulair-ambachts-netwerk-tilburg/",
-      "paywall": false,
-      "city": "Tilburg",
-      "tags": ["circulair", "afval"]
+      "tags": ["burgerzaken", "digitalisering"]
     }
   ]
 }
