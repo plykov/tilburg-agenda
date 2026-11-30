@@ -1,240 +1,42 @@
 {
   "schema": "tilburg.agenda.v1",
-  "deliveryId": "97224e12-bf42-47b0-9ad1-9c6f9ed2d465",
-  "generatedAt": "2026-11-29T08:09:00+01:00",
+  "deliveryId": "5a25b21f-247e-4bd0-8430-82418552a86e",
+  "generatedAt": "2026-11-30T08:07:00+01:00",
   "source": "Grok daily automation 08:00 Amsterdam",
   "headline": {
-    "en": "Sevendust sells out at 013 while Sinterklaas family day and classical concerts fill a busy Sunday in Tilburg.",
-    "ru": "Sevendust распродан в 013, пока семейный день Синтериклааса и классические концерты наполняют оживлённое воскресенье в Тилбурге."
+    "en": "Quiet Monday after the Warandeloop weekend; chamber music at Het Cenakel and free jazz session at Paradox lead tomorrow.",
+    "ru": "Тихий понедельник после выходных Варанделопа; камерная музыка в Het Cenakel и бесплатная джаз-сессия в Paradox ведут завтра."
   },
   "events": [
     {
-      "id": "sevendust-013-2026-11-29",
+      "id": "tilburgs-winterparadijs-2026-11-20",
       "title": {
-        "en": "Sevendust",
-        "ru": "Sevendust"
+        "en": "Tilburgs Winterparadijs",
+        "ru": "Тилбургский зимний рай"
       },
-      "date": "2026-11-29",
-      "time": "20:00",
-      "end": "22:30",
+      "date": "2026-11-20",
+      "endDate": "2027-01-03",
+      "time": "11:00",
+      "end": "22:00",
       "venue": {
-        "en": "013 Poppodium",
-        "ru": "013 Poppodium"
-      },
-      "city": {
-        "en": "Tilburg",
-        "ru": "Тилбург"
-      },
-      "category": "music",
-      "status": "sold-out",
-      "price": {
-        "en": "€39.80",
-        "ru": "€39.80"
-      },
-      "note": {
-        "en": "Sold out soul metal from Atlanta; doors 19:00, support Overgrown.",
-        "ru": "Распродан soul metal из Атланты; двери 19:00, поддержка Overgrown."
-      },
-      "url": "https://www.013.nl/programma/128241/sevendust"
-    },
-    {
-      "id": "coilguns-little-devil-2026-11-29",
-      "title": {
-        "en": "Coilguns",
-        "ru": "Coilguns"
-      },
-      "date": "2026-11-29",
-      "time": "20:45",
-      "end": "22:30",
-      "venue": {
-        "en": "Little Devil",
-        "ru": "Little Devil"
-      },
-      "city": {
-        "en": "Tilburg",
-        "ru": "Тилбург"
-      },
-      "category": "music",
-      "status": "on-sale",
-      "price": {
-        "en": "€19.80",
-        "ru": "€19.80"
-      },
-      "note": {
-        "en": "Swiss noise rock release show at Little Devil (013 on location); doors 20:00.",
-        "ru": "Швейцарский noise rock релиз-шоу в Little Devil (013 on location); двери 20:00."
-      },
-      "url": "https://www.013.nl/en/events/138201/coilguns"
-    },
-    {
-      "id": "buurman-buurman-schouwburg-2026-11-29",
-      "title": {
-        "en": "Buurman & Buurman build a party (4+)",
-        "ru": "Buurman & Buurman строят праздник (4+)"
-      },
-      "date": "2026-11-29",
-      "time": "13:30",
-      "end": "16:30",
-      "venue": {
-        "en": "Schouwburg & Concertzaal Tilburg",
-        "ru": "Схаубург и концертный зал Тилбурга"
-      },
-      "city": {
-        "en": "Tilburg",
-        "ru": "Тилбург"
-      },
-      "category": "theater",
-      "status": "on-sale",
-      "price": {
-        "en": "€24.50",
-        "ru": "€24.50"
-      },
-      "note": {
-        "en": "Family show celebrating 50 years; two performances, some seats limited.",
-        "ru": "Семейное шоу в честь 50-летия; два представления, некоторые места ограничены."
-      },
-      "url": "https://www.schouwburgconcertzaaltilburg.nl/nl/agenda/buurman-buurman-bouwen-een-feestje"
-    },
-    {
-      "id": "herfstconcert-verrassende-ontmoetingen-2026-11-29",
-      "title": {
-        "en": "Autumn Concert: Surprising Encounters",
-        "ru": "Осенний концерт: Удивительные встречи"
-      },
-      "date": "2026-11-29",
-      "time": "14:30",
-      "end": "15:50",
-      "venue": {
-        "en": "Schouwburg & Concertzaal Tilburg",
-        "ru": "Схаубург и концертный зал Тилбурга"
-      },
-      "city": {
-        "en": "Tilburg",
-        "ru": "Тилбург"
-      },
-      "category": "church",
-      "status": "on-sale",
-      "price": {
-        "en": "€17.50",
-        "ru": "€17.50"
-      },
-      "note": {
-        "en": "Orchestras Concordia Berkel-Enschot + Anatolian Sounds and Harmonie Koningin Wilhelmina.",
-        "ru": "Оркестры Concordia Беркел-Энсхот + Anatolian Sounds и Harmonie Koningin Wilhelmina."
-      },
-      "url": "https://www.schouwburgconcertzaaltilburg.nl/nl/agenda/herfstconcert-verrassende-ontmoetingen"
-    },
-    {
-      "id": "lokaalzes-paradox-2026-11-29",
-      "title": {
-        "en": "LokaalZes",
-        "ru": "LokaalZes"
-      },
-      "date": "2026-11-29",
-      "time": "16:00",
-      "venue": {
-        "en": "PaRaDoX",
-        "ru": "PaRaDoX"
-      },
-      "city": {
-        "en": "Tilburg",
-        "ru": "Тилбург"
-      },
-      "category": "music",
-      "status": "on-sale",
-      "price": {
-        "en": "€10",
-        "ru": "€10"
-      },
-      "note": {
-        "en": "Singer-songwriter / soul & pop afternoon set; doors 15:30.",
-        "ru": "Дневной сет singer-songwriter / soul & pop; двери 15:30."
-      },
-      "url": "https://www.paradoxtilburg.nl/programma/lokaalzes/"
-    },
-    {
-      "id": "duo-como-witte-kasteel-2026-11-29",
-      "title": {
-        "en": "Winter Concert – Duo Como",
-        "ru": "Зимний концерт – Duo Como"
-      },
-      "date": "2026-11-29",
-      "time": "15:30",
-      "end": "17:00",
-      "venue": {
-        "en": "Het Witte Kasteel",
-        "ru": "Het Witte Kasteel"
-      },
-      "city": {
-        "en": "Tilburg",
-        "ru": "Тилбург"
-      },
-      "category": "church",
-      "status": "on-sale",
-      "price": {
-        "en": "€15",
-        "ru": "€15"
-      },
-      "note": {
-        "en": "Guitar and accordion classical program Nova; drink included after.",
-        "ru": "Классическая программа Nova на гитаре и аккордеоне; напиток после включён."
-      },
-      "url": "https://tilburg.com/agenda/winterconcert-duo-como-bij-het-witte-kasteel/"
-    },
-    {
-      "id": "sinterklaas-reeshofpark-2026-11-29",
-      "title": {
-        "en": "Sinterklaas Family Day in Reeshofpark",
-        "ru": "Семейный день Синтериклааса в Ресхофпарке"
-      },
-      "date": "2026-11-29",
-      "venue": {
-        "en": "Reeshofpark",
-        "ru": "Ресхофпарк"
+        "en": "Heuvel",
+        "ru": "Heuvel"
       },
       "city": {
         "en": "Tilburg",
         "ru": "Тилбург"
       },
       "category": "family",
-      "status": "free",
+      "status": "on-sale",
       "price": {
-        "en": "Free",
-        "ru": "Бесплатно"
+        "en": "€8 skating + €6 rental",
+        "ru": "€8 катание + €6 аренда"
       },
       "note": {
-        "en": "Free family afternoon with dance, games, face painting and obstacle course.",
-        "ru": "Бесплатный семейный день с танцами, играми, гримом и полосой препятствий."
+        "en": "Ongoing ice rink with indoor and outdoor tracks, lights, and winter atmosphere in the city center.",
+        "ru": "Продолжающийся каток с внутренней и внешней дорожками, огнями и зимней атмосферой в центре города."
       },
-      "url": "https://www.tilburg.nl/ondernemers/evenementen/evenementenkalender-2026/"
-    },
-    {
-      "id": "warandeloop-2026-11-29",
-      "title": {
-        "en": "International Warandeloop",
-        "ru": "Международный Варанделоп"
-      },
-      "date": "2026-11-27",
-      "endDate": "2026-11-29",
-      "venue": {
-        "en": "Oude Warande",
-        "ru": "Oude Warande"
-      },
-      "city": {
-        "en": "Tilburg",
-        "ru": "Тилбург"
-      },
-      "category": "festival",
-      "status": "free",
-      "price": {
-        "en": "Free to spectate",
-        "ru": "Бесплатно для зрителей"
-      },
-      "note": {
-        "en": "Final day of the three-day international running event in Stadsbos013.",
-        "ru": "Последний день трёхдневного международного забега в Stadsbos013."
-      },
-      "url": "https://www.visit-tilburg.com/events"
+      "url": "https://tilburg.com/agenda/opening-tilburgs-winterparadijs/"
     },
     {
       "id": "de-link-quatuor-bozzini-cenakel-2026-12-01",
@@ -255,10 +57,115 @@
       "category": "church",
       "status": "on-sale",
       "note": {
-        "en": "Canadian string quartet premieres Cassandra Miller and Merijn Bisschops works.",
-        "ru": "Канадский струнный квартет представляет премьеры Кассандры Миллер и Мерийна Биссхопса."
+        "en": "Canadian string quartet with Dutch premiere of Cassandra Miller's Three Words and Merijn Bisschops's Witness.",
+        "ru": "Канадский струнный квартет с голландской премьерой Three Words Кассандры Миллер и Witness Мерийна Биссхопса."
       },
-      "url": "https://www.cenakel.nl/agenda/559-de-link-63/2026-12-01-20-00"
+      "url": "https://www.cenakel.nl/agenda"
+    },
+    {
+      "id": "jazzsessie-nyala-paradox-2026-12-01",
+      "title": {
+        "en": "Jazz Session with NYALA and Oene van Geel",
+        "ru": "Джаз-сессия с NYALA и Oene van Geel"
+      },
+      "date": "2026-12-01",
+      "time": "20:30",
+      "venue": {
+        "en": "PaRaDoX",
+        "ru": "PaRaDoX"
+      },
+      "city": {
+        "en": "Tilburg",
+        "ru": "Тилбург"
+      },
+      "category": "music",
+      "status": "free",
+      "price": {
+        "en": "Free",
+        "ru": "Бесплатно"
+      },
+      "note": {
+        "en": "Trio NYALA opens free jazz session; open mic after ~21:30; doors 19:30.",
+        "ru": "Трио NYALA открывает бесплатную джаз-сессию; открытый мик после ~21:30; двери 19:30."
+      },
+      "url": "https://www.paradoxtilburg.nl/agenda/"
+    },
+    {
+      "id": "collectief-blauwdruk-schouwburg-2026-12-01",
+      "title": {
+        "en": "Collective BLUEPRINT",
+        "ru": "Collectief BLAUWDRUK"
+      },
+      "date": "2026-12-01",
+      "time": "18:45",
+      "venue": {
+        "en": "Schouwburg & Concertzaal Tilburg",
+        "ru": "Схаубург и концертный зал Тилбурга"
+      },
+      "city": {
+        "en": "Tilburg",
+        "ru": "Тилбург"
+      },
+      "category": "theater",
+      "status": "on-sale",
+      "note": {
+        "en": "Last tickets for this performance; contemporary work.",
+        "ru": "Последние билеты на это представление; современная работа."
+      },
+      "url": "https://www.schouwburgconcertzaaltilburg.nl/nl/agenda"
+    },
+    {
+      "id": "remy-van-kesteren-threads-2026-12-01",
+      "title": {
+        "en": "Remy van Kesteren: THREADS",
+        "ru": "Remy van Kesteren: THREADS"
+      },
+      "date": "2026-12-01",
+      "time": "20:30",
+      "venue": {
+        "en": "Schouwburg & Concertzaal Tilburg",
+        "ru": "Схаубург и концертный зал Тилбурга"
+      },
+      "city": {
+        "en": "Tilburg",
+        "ru": "Тилбург"
+      },
+      "category": "music",
+      "status": "on-sale",
+      "note": {
+        "en": "Harpist Remy van Kesteren presents THREADS program.",
+        "ru": "Арфист Remy van Kesteren представляет программу THREADS."
+      },
+      "url": "https://www.schouwburgconcertzaaltilburg.nl/nl/agenda"
+    },
+    {
+      "id": "plug-play-factorium-2026-12-01",
+      "title": {
+        "en": "Plug & Play Open Dance Jam",
+        "ru": "Plug & Play Open Dance Jam"
+      },
+      "date": "2026-12-01",
+      "time": "20:00",
+      "end": "22:30",
+      "venue": {
+        "en": "Factorium",
+        "ru": "Factorium"
+      },
+      "city": {
+        "en": "Tilburg",
+        "ru": "Тилбург"
+      },
+      "category": "nightlife",
+      "status": "free",
+      "price": {
+        "en": "Free",
+        "ru": "Бесплатно"
+      },
+      "note": {
+        "en": "Open freestyle dance jam in the foyer; almost every Tuesday.",
+        "ru": "Открытый freestyle dance jam в фойе; почти каждый вторник."
+      },
+      "url": "https://www.factorium.nl/agenda"
     },
     {
       "id": "portugal-the-man-013-2026-12-02",
@@ -278,15 +185,83 @@
       },
       "category": "music",
       "status": "on-sale",
-      "price": {
-        "en": "€35.80",
-        "ru": "€35.80"
-      },
       "note": {
-        "en": "Indie rock from Alaska; support Banji, doors 19:00.",
-        "ru": "Инди-рок из Аляски; поддержка Banji, двери 19:00."
+        "en": "Indie rock known for Feel It Still; new date, doors 19:00.",
+        "ru": "Инди-рок, известный по Feel It Still; новая дата, двери 19:00."
       },
-      "url": "https://www.013.nl/en/events/126271/portugal-the-man"
+      "url": "https://www.013.nl/"
+    },
+    {
+      "id": "etana-013-2026-12-02",
+      "title": {
+        "en": "Etana",
+        "ru": "Etana"
+      },
+      "date": "2026-12-02",
+      "time": "20:00",
+      "venue": {
+        "en": "013 Poppodium",
+        "ru": "013 Poppodium"
+      },
+      "city": {
+        "en": "Tilburg",
+        "ru": "Тилбург"
+      },
+      "category": "music",
+      "status": "on-sale",
+      "note": {
+        "en": "Soulful reggae with dancehall, R&B and neo-soul.",
+        "ru": "Душевный reggae с dancehall, R&B и neo-soul."
+      },
+      "url": "https://www.013.nl/"
+    },
+    {
+      "id": "lois-lane-013-2026-12-03",
+      "title": {
+        "en": "Loïs Lane: 40 years",
+        "ru": "Loïs Lane: 40 лет"
+      },
+      "date": "2026-12-03",
+      "time": "19:00",
+      "venue": {
+        "en": "013 Poppodium",
+        "ru": "013 Poppodium"
+      },
+      "city": {
+        "en": "Tilburg",
+        "ru": "Тилбург"
+      },
+      "category": "music",
+      "status": "on-sale",
+      "note": {
+        "en": "Four decades of Dutch pop music.",
+        "ru": "Четыре десятилетия голландской поп-музыки."
+      },
+      "url": "https://www.013.nl/"
+    },
+    {
+      "id": "philzuid-debussy-la-mer-2026-12-04",
+      "title": {
+        "en": "Philzuid: Debussy's La Mer",
+        "ru": "Philzuid: Debussy's La Mer"
+      },
+      "date": "2026-12-04",
+      "time": "20:00",
+      "venue": {
+        "en": "Schouwburg & Concertzaal Tilburg",
+        "ru": "Схаубург и концертный зал Тилбурга"
+      },
+      "city": {
+        "en": "Tilburg",
+        "ru": "Тилбург"
+      },
+      "category": "church",
+      "status": "on-sale",
+      "note": {
+        "en": "Orchestra concert featuring Debussy's La Mer.",
+        "ru": "Оркестровый концерт с La Mer Дебюсси."
+      },
+      "url": "https://www.schouwburgconcertzaaltilburg.nl/nl/agenda"
     }
   ]
 }
