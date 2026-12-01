@@ -1,45 +1,95 @@
 {
   "schema": "tilburg.agenda.v1",
-  "deliveryId": "5a25b21f-247e-4bd0-8430-82418552a86e",
-  "generatedAt": "2026-11-30T08:07:00+01:00",
+  "deliveryId": "c43c206f-8ef0-4cdc-a417-1bf1e604194c",
+  "generatedAt": "2026-12-01T08:07:00+01:00",
   "source": "Grok daily automation 08:00 Amsterdam",
   "headline": {
-    "en": "Quiet Monday after the Warandeloop weekend; chamber music at Het Cenakel and free jazz session at Paradox lead tomorrow.",
-    "ru": "Тихий понедельник после выходных Варанделопа; камерная музыка в Het Cenakel и бесплатная джаз-сессия в Paradox ведут завтра."
+    "en": "Tuesday 1 December: Scapino La Mer, Remy van Kesteren harp, free Paradox jazz and Quatuor Bozzini at Het Cenakel",
+    "ru": "Вторник 1 декабря: Scapino La Mer, арфа Реми ван Кестерена, бесплатный джаз в Paradox и Quatuor Bozzini в Het Cenakel"
   },
   "events": [
     {
-      "id": "tilburgs-winterparadijs-2026-11-20",
+      "id": "scapino-ballet-la-mer-2026-12-01",
       "title": {
-        "en": "Tilburgs Winterparadijs",
-        "ru": "Тилбургский зимний рай"
+        "en": "Scapino Ballet Rotterdam - La Mer",
+        "ru": "Scapino Ballet Rotterdam - La Mer"
       },
-      "date": "2026-11-20",
-      "endDate": "2027-01-03",
-      "time": "11:00",
-      "end": "22:00",
+      "date": "2026-12-01",
+      "time": "20:15",
       "venue": {
-        "en": "Heuvel",
-        "ru": "Heuvel"
+        "en": "Schouwburg & Concertzaal Tilburg",
+        "ru": "Схаубург и концертный зал Тилбурга"
       },
       "city": {
         "en": "Tilburg",
         "ru": "Тилбург"
       },
-      "category": "family",
-      "status": "on-sale",
-      "price": {
-        "en": "€8 skating + €6 rental",
-        "ru": "€8 катание + €6 аренда"
-      },
+      "category": "theater",
+      "status": "sold-out",
       "note": {
-        "en": "Ongoing ice rink with indoor and outdoor tracks, lights, and winter atmosphere in the city center.",
-        "ru": "Продолжающийся каток с внутренней и внешней дорожками, огнями и зимней атмосферой в центре города."
+        "en": "Multimedia dance on Debussy's sea, rising levels and pollution; waiting list",
+        "ru": "Мультимедийный танец по морю Дебюсси, подъём уровня и загрязнение; лист ожидания"
       },
-      "url": "https://tilburg.com/agenda/opening-tilburgs-winterparadijs/"
+      "url": "https://www.schouwburgconcertzaaltilburg.nl/en/agenda/la-mer-scapino-ballet-rotterdam"
     },
     {
-      "id": "de-link-quatuor-bozzini-cenakel-2026-12-01",
+      "id": "remy-van-kesteren-threads-2026-12-01",
+      "title": {
+        "en": "Remy van Kesteren - THREADS",
+        "ru": "Remy van Kesteren - THREADS"
+      },
+      "date": "2026-12-01",
+      "time": "20:30",
+      "venue": {
+        "en": "Schouwburg & Concertzaal Tilburg",
+        "ru": "Схаубург и концертный зал Тилбурга"
+      },
+      "city": {
+        "en": "Tilburg",
+        "ru": "Тилбург"
+      },
+      "category": "music",
+      "status": "on-sale",
+      "price": {
+        "en": "from €24.50",
+        "ru": "от €24.50"
+      },
+      "note": {
+        "en": "Harp and orchestral neoclassical",
+        "ru": "Арфа и оркестровая неоклассика"
+      },
+      "url": "https://www.schouwburgconcertzaaltilburg.nl/en/agenda/remy-van-kesteren-threads"
+    },
+    {
+      "id": "jazzsessie-nyala-oene-van-geel-2026-12-01",
+      "title": {
+        "en": "Jazz session with NYALA and Oene van Geel",
+        "ru": "Джазовая сессия с NYALA и Oene van Geel"
+      },
+      "date": "2026-12-01",
+      "time": "20:30",
+      "venue": {
+        "en": "Paradox",
+        "ru": "Paradox"
+      },
+      "city": {
+        "en": "Tilburg",
+        "ru": "Тилбург"
+      },
+      "category": "music",
+      "status": "free",
+      "price": {
+        "en": "Free",
+        "ru": "Бесплатно"
+      },
+      "note": {
+        "en": "Opening concert then open jam; doors 19:30",
+        "ru": "Открывающий концерт, затем открытый джем; двери 19:30"
+      },
+      "url": "https://www.paradoxtilburg.nl/agenda/"
+    },
+    {
+      "id": "de-link-quatuor-bozzini-2026-12-01",
       "title": {
         "en": "De Link: Quatuor Bozzini",
         "ru": "De Link: Quatuor Bozzini"
@@ -57,89 +107,13 @@
       "category": "church",
       "status": "on-sale",
       "note": {
-        "en": "Canadian string quartet with Dutch premiere of Cassandra Miller's Three Words and Merijn Bisschops's Witness.",
-        "ru": "Канадский струнный квартет с голландской премьерой Three Words Кассандры Миллер и Witness Мерийна Биссхопса."
+        "en": "Dutch premiere of Cassandra Miller's Three Words plus Merijn Bisschops string quartet",
+        "ru": "Нидерландская премьера Three Words Кассандры Миллер плюс струнный квартет Мерайна Бисхопса"
       },
-      "url": "https://www.cenakel.nl/agenda"
+      "url": "https://www.cenakel.nl/agenda/559-de-link-63/2026-12-01-20-00"
     },
     {
-      "id": "jazzsessie-nyala-paradox-2026-12-01",
-      "title": {
-        "en": "Jazz Session with NYALA and Oene van Geel",
-        "ru": "Джаз-сессия с NYALA и Oene van Geel"
-      },
-      "date": "2026-12-01",
-      "time": "20:30",
-      "venue": {
-        "en": "PaRaDoX",
-        "ru": "PaRaDoX"
-      },
-      "city": {
-        "en": "Tilburg",
-        "ru": "Тилбург"
-      },
-      "category": "music",
-      "status": "free",
-      "price": {
-        "en": "Free",
-        "ru": "Бесплатно"
-      },
-      "note": {
-        "en": "Trio NYALA opens free jazz session; open mic after ~21:30; doors 19:30.",
-        "ru": "Трио NYALA открывает бесплатную джаз-сессию; открытый мик после ~21:30; двери 19:30."
-      },
-      "url": "https://www.paradoxtilburg.nl/agenda/"
-    },
-    {
-      "id": "collectief-blauwdruk-schouwburg-2026-12-01",
-      "title": {
-        "en": "Collective BLUEPRINT",
-        "ru": "Collectief BLAUWDRUK"
-      },
-      "date": "2026-12-01",
-      "time": "18:45",
-      "venue": {
-        "en": "Schouwburg & Concertzaal Tilburg",
-        "ru": "Схаубург и концертный зал Тилбурга"
-      },
-      "city": {
-        "en": "Tilburg",
-        "ru": "Тилбург"
-      },
-      "category": "theater",
-      "status": "on-sale",
-      "note": {
-        "en": "Last tickets for this performance; contemporary work.",
-        "ru": "Последние билеты на это представление; современная работа."
-      },
-      "url": "https://www.schouwburgconcertzaaltilburg.nl/nl/agenda"
-    },
-    {
-      "id": "remy-van-kesteren-threads-2026-12-01",
-      "title": {
-        "en": "Remy van Kesteren: THREADS",
-        "ru": "Remy van Kesteren: THREADS"
-      },
-      "date": "2026-12-01",
-      "time": "20:30",
-      "venue": {
-        "en": "Schouwburg & Concertzaal Tilburg",
-        "ru": "Схаубург и концертный зал Тилбурга"
-      },
-      "city": {
-        "en": "Tilburg",
-        "ru": "Тилбург"
-      },
-      "category": "music",
-      "status": "on-sale",
-      "note": {
-        "en": "Harpist Remy van Kesteren presents THREADS program.",
-        "ru": "Арфист Remy van Kesteren представляет программу THREADS."
-      },
-      "url": "https://www.schouwburgconcertzaaltilburg.nl/nl/agenda"
-    },
-    {
-      "id": "plug-play-factorium-2026-12-01",
+      "id": "plug-play-open-dance-jam-2026-12-01",
       "title": {
         "en": "Plug & Play Open Dance Jam",
         "ru": "Plug & Play Open Dance Jam"
@@ -155,29 +129,29 @@
         "en": "Tilburg",
         "ru": "Тилбург"
       },
-      "category": "nightlife",
+      "category": "family",
       "status": "free",
       "price": {
         "en": "Free",
         "ru": "Бесплатно"
       },
       "note": {
-        "en": "Open freestyle dance jam in the foyer; almost every Tuesday.",
-        "ru": "Открытый freestyle dance jam в фойе; почти каждый вторник."
+        "en": "Open freestyle dance jam in the foyer",
+        "ru": "Открытый фристайл-дэнс-джем в фойе"
       },
-      "url": "https://www.factorium.nl/agenda"
+      "url": "https://tilburg.com/agenda/plug-play-open-dance-jam/"
     },
     {
-      "id": "portugal-the-man-013-2026-12-02",
+      "id": "portugal-the-man-2026-12-02",
       "title": {
-        "en": "Portugal. The Man – The Denali Tour",
-        "ru": "Portugal. The Man – The Denali Tour"
+        "en": "Portugal. The Man - The Denali Tour",
+        "ru": "Portugal. The Man - The Denali Tour"
       },
       "date": "2026-12-02",
-      "time": "20:00",
+      "time": "19:00",
       "venue": {
-        "en": "013 Poppodium",
-        "ru": "013 Poppodium"
+        "en": "013",
+        "ru": "013"
       },
       "city": {
         "en": "Tilburg",
@@ -185,47 +159,27 @@
       },
       "category": "music",
       "status": "on-sale",
-      "note": {
-        "en": "Indie rock known for Feel It Still; new date, doors 19:00.",
-        "ru": "Инди-рок, известный по Feel It Still; новая дата, двери 19:00."
+      "price": {
+        "en": "€35.80",
+        "ru": "€35.80"
       },
-      "url": "https://www.013.nl/"
+      "note": {
+        "en": "Indie rock; support Banji",
+        "ru": "Инди-рок; поддержка Banji"
+      },
+      "url": "https://www.013.nl/programma/126271/portugal-the-man"
     },
     {
-      "id": "etana-013-2026-12-02",
+      "id": "etana-2026-12-02",
       "title": {
         "en": "Etana",
         "ru": "Etana"
       },
       "date": "2026-12-02",
-      "time": "20:00",
-      "venue": {
-        "en": "013 Poppodium",
-        "ru": "013 Poppodium"
-      },
-      "city": {
-        "en": "Tilburg",
-        "ru": "Тилбург"
-      },
-      "category": "music",
-      "status": "on-sale",
-      "note": {
-        "en": "Soulful reggae with dancehall, R&B and neo-soul.",
-        "ru": "Душевный reggae с dancehall, R&B и neo-soul."
-      },
-      "url": "https://www.013.nl/"
-    },
-    {
-      "id": "lois-lane-013-2026-12-03",
-      "title": {
-        "en": "Loïs Lane: 40 years",
-        "ru": "Loïs Lane: 40 лет"
-      },
-      "date": "2026-12-03",
       "time": "19:00",
       "venue": {
-        "en": "013 Poppodium",
-        "ru": "013 Poppodium"
+        "en": "013",
+        "ru": "013"
       },
       "city": {
         "en": "Tilburg",
@@ -233,23 +187,79 @@
       },
       "category": "music",
       "status": "on-sale",
-      "note": {
-        "en": "Four decades of Dutch pop music.",
-        "ru": "Четыре десятилетия голландской поп-музыки."
+      "price": {
+        "en": "€29.30",
+        "ru": "€29.30"
       },
-      "url": "https://www.013.nl/"
+      "note": {
+        "en": "Soulful reggae with dancehall, R&B and neo-soul",
+        "ru": "Душевный регги с дэнсхоллом, R&B и нео-соулом"
+      },
+      "url": "https://www.013.nl/programma/153640/etana"
     },
     {
-      "id": "philzuid-debussy-la-mer-2026-12-04",
+      "id": "kika-sprangers-quintet-2026-12-02",
       "title": {
-        "en": "Philzuid: Debussy's La Mer",
-        "ru": "Philzuid: Debussy's La Mer"
+        "en": "Kika Sprangers Quintet - river, river",
+        "ru": "Kika Sprangers Quintet - river, river"
       },
-      "date": "2026-12-04",
+      "date": "2026-12-02",
+      "time": "20:30",
+      "venue": {
+        "en": "Paradox",
+        "ru": "Paradox"
+      },
+      "city": {
+        "en": "Tilburg",
+        "ru": "Тилбург"
+      },
+      "category": "music",
+      "status": "on-sale",
+      "price": {
+        "en": "€18",
+        "ru": "€18"
+      },
+      "note": {
+        "en": "Modern creative jazz",
+        "ru": "Современный креативный джаз"
+      },
+      "url": "https://www.paradoxtilburg.nl/agenda/"
+    },
+    {
+      "id": "prijsbeest-2026-12-02",
+      "title": {
+        "en": "Prijsbeest",
+        "ru": "Prijsbeest"
+      },
+      "date": "2026-12-02",
+      "time": "20:30",
+      "venue": {
+        "en": "De Nieuwe Vorst",
+        "ru": "De Nieuwe Vorst"
+      },
+      "city": {
+        "en": "Tilburg",
+        "ru": "Тилбург"
+      },
+      "category": "theater",
+      "status": "on-sale",
+      "note": {
+        "en": "Music theatre by Meurman & De Rudy",
+        "ru": "Музыкальный театр от Meurman & De Rudy"
+      },
+      "url": "https://denieuwevorst.nl/programma"
+    },
+    {
+      "id": "brabant-sinfonia-onvoltooide-dromen-2026-12-11",
+      "title": {
+        "en": "Brabant Sinfonia - Unfinished Dreams",
+        "ru": "Brabant Sinfonia - Незавершённые мечты"
+      },
+      "date": "2026-12-11",
       "time": "20:00",
       "venue": {
-        "en": "Schouwburg & Concertzaal Tilburg",
-        "ru": "Схаубург и концертный зал Тилбурга"
+        "en": "Het Cenakel",
+        "ru": "Het Cenakel"
       },
       "city": {
         "en": "Tilburg",
@@ -257,11 +267,43 @@
       },
       "category": "church",
       "status": "on-sale",
-      "note": {
-        "en": "Orchestra concert featuring Debussy's La Mer.",
-        "ru": "Оркестровый концерт с La Mer Дебюсси."
+      "price": {
+        "en": "€20 / €10 under 26",
+        "ru": "€20 / €10 до 26"
       },
-      "url": "https://www.schouwburgconcertzaaltilburg.nl/nl/agenda"
+      "note": {
+        "en": "Last concert under Joost Smeets; Mozart, Respighi, Dvořák, Schubert",
+        "ru": "Последний концерт под управлением Йоста Смитса; Моцарт, Респиги, Дворжак, Шуберт"
+      },
+      "url": "https://www.cenakel.nl/agenda/565-brabant-sinfonia-2/2026-12-11-20-00"
+    },
+    {
+      "id": "winterparadijs-udenhout-2026-12-11",
+      "title": {
+        "en": "Winter Paradise Udenhout",
+        "ru": "Зимний рай Уденхаут"
+      },
+      "date": "2026-12-11",
+      "endDate": "2027-01-03",
+      "venue": {
+        "en": "Winterparadijs Udenhout",
+        "ru": "Winterparadijs Udenhout"
+      },
+      "city": {
+        "en": "Udenhout",
+        "ru": "Уденхаут"
+      },
+      "category": "family",
+      "status": "on-sale",
+      "price": {
+        "en": "€3 ice rink + skate hire",
+        "ru": "€3 каток + аренда коньков"
+      },
+      "note": {
+        "en": "Ice rink, Stube and activities until 3 January",
+        "ru": "Каток, Stube и активности до 3 января"
+      },
+      "url": "https://tilburg.com/agenda/winterparadijs-udenhout-keert-terug-met-ijsbaan-en-winterse-activiteiten/"
     }
   ]
 }
