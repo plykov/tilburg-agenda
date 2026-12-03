@@ -1,21 +1,22 @@
 {
   "schema": "tilburg.agenda.v1",
-  "deliveryId": "63e7c328-ccc8-42d2-bbf3-82202d443d6a",
-  "generatedAt": "2026-12-02T08:08:00+01:00",
+  "deliveryId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+  "generatedAt": "2026-12-03T08:07:00+01:00",
   "source": "Grok daily automation 08:00 Amsterdam",
   "headline": {
-    "en": "Wednesday 2 December: Portugal. The Man and Etana at 013, Prijsbeest at De Nieuwe Vorst, and Wachten op Marsha at the Schouwburg",
-    "ru": "Среда 2 декабря: Portugal. The Man и Etana в 013, Prijsbeest в De Nieuwe Vorst и Wachten op Marsha в Схаубурге"
+    "en": "Loïs Lane marks 40 years at 013 tonight; A Fine Mess and metal night at Hall of Fame; free evening at De Pont.",
+    "ru": "Loïs Lane отмечает 40 лет в 013 сегодня вечером; A Fine Mess и металлическая ночь в Hall of Fame; бесплатный вечер в De Pont."
   },
   "events": [
     {
-      "id": "portugal-the-man-2026-12-02",
+      "id": "lois-lane-013-2026-12-03",
       "title": {
-        "en": "Portugal. The Man - The Denali Tour",
-        "ru": "Portugal. The Man - The Denali Tour"
+        "en": "Loïs Lane: 40 Years Live",
+        "ru": "Loïs Lane: 40 лет вживую"
       },
-      "date": "2026-12-02",
-      "time": "19:00",
+      "date": "2026-12-03",
+      "time": "20:00",
+      "end": "22:30",
       "venue": {
         "en": "013",
         "ru": "013"
@@ -27,103 +28,23 @@
       "category": "music",
       "status": "on-sale",
       "price": {
-        "en": "€35.80",
-        "ru": "€35.80"
+        "en": "€32.80",
+        "ru": "€32.80"
       },
       "note": {
-        "en": "Indie rock; support Banji; doors 19:00",
-        "ru": "Инди-рок; поддержка Banji; двери 19:00"
+        "en": "Dutch pop sisters celebrate four decades with classics and support by Fenne.",
+        "ru": "Голландские поп-сёстры отмечают четыре десятилетия классикой и поддержкой Fenne."
       },
-      "url": "https://www.013.nl/programma/126271/portugal-the-man"
+      "url": "https://www.013.nl/en/events/127342/lo%C3%AFs-lane"
     },
     {
-      "id": "etana-2026-12-02",
+      "id": "a-fine-mess-schouwburg-2026-12-03",
       "title": {
-        "en": "Etana",
-        "ru": "Etana"
+        "en": "A Fine Mess",
+        "ru": "A Fine Mess"
       },
-      "date": "2026-12-02",
-      "time": "19:00",
-      "venue": {
-        "en": "013",
-        "ru": "013"
-      },
-      "city": {
-        "en": "Tilburg",
-        "ru": "Тилбург"
-      },
-      "category": "music",
-      "status": "on-sale",
-      "price": {
-        "en": "€29.30",
-        "ru": "€29.30"
-      },
-      "note": {
-        "en": "Soulful reggae with dancehall, R&B and neo-soul",
-        "ru": "Душевный регги с дэнсхоллом, R&B и нео-соулом"
-      },
-      "url": "https://www.013.nl/programma/153640/etana"
-    },
-    {
-      "id": "spite-house-prize-horse-feverchild-2026-12-02",
-      "title": {
-        "en": "Spite House + Prize Horse + Feverchild",
-        "ru": "Spite House + Prize Horse + Feverchild"
-      },
-      "date": "2026-12-02",
-      "time": "19:30",
-      "venue": {
-        "en": "Hall of Fame",
-        "ru": "Hall of Fame"
-      },
-      "city": {
-        "en": "Tilburg",
-        "ru": "Тилбург"
-      },
-      "category": "music",
-      "status": "on-sale",
-      "price": {
-        "en": "€17",
-        "ru": "€17"
-      },
-      "note": {
-        "en": "Post-hardcore, emo and fuzz night",
-        "ru": "Вечер пост-хардкора, эмо и фазза"
-      },
-      "url": "https://muziekladder.nl/gig/d700e265399df58a48999ab6d97143650ad677805f3762cc80cd0342f2580846_2026-12-02_hall-fame.nl"
-    },
-    {
-      "id": "prijsbeest-2026-12-02",
-      "title": {
-        "en": "Prijsbeest (home is where the hurt is)",
-        "ru": "Prijsbeest (home is where the hurt is)"
-      },
-      "date": "2026-12-02",
-      "time": "20:30",
-      "venue": {
-        "en": "De Nieuwe Vorst",
-        "ru": "De Nieuwe Vorst"
-      },
-      "city": {
-        "en": "Tilburg",
-        "ru": "Тилбург"
-      },
-      "category": "theater",
-      "status": "on-sale",
-      "note": {
-        "en": "Horror-musical / electro-opera by Meurman & De Rudy, 16+",
-        "ru": "Хоррор-мюзикл / электро-опера от Meurman & De Rudy, 16+"
-      },
-      "url": "https://tilburg.com/agenda/prijsbeest-bij-de-nieuwe-vorst/"
-    },
-    {
-      "id": "wachten-op-marsha-2026-12-02",
-      "title": {
-        "en": "Waiting for Marsha",
-        "ru": "Ожидание Марши"
-      },
-      "date": "2026-12-02",
-      "time": "20:30",
+      "date": "2026-12-03",
+      "time": "20:15",
       "venue": {
         "en": "Schouwburg & Concertzaal Tilburg",
         "ru": "Схаубург и концертный зал Тилбурга"
@@ -134,81 +55,23 @@
       },
       "category": "theater",
       "status": "on-sale",
-      "price": {
-        "en": "€24.50",
-        "ru": "€24.50"
-      },
       "note": {
-        "en": "Raymi Sambo Maakt; queer activism and Stonewall themes, Studio",
-        "ru": "Raymi Sambo Maakt; квир-активизм и темы Stonewall, Студия"
+        "en": "Jakop Ahlbom Company physical theatre.",
+        "ru": "Физический театр компании Jakop Ahlbom."
       },
-      "url": "https://www.schouwburgconcertzaaltilburg.nl/nl/agenda/wachten-op-marsha-raymi-sambo-maakt"
+      "url": "https://www.schouwburgconcertzaaltilburg.nl/en/agenda"
     },
     {
-      "id": "dialoogtafel-gelukkig-nieuwjaar-2026-12-02",
+      "id": "morbid-halloffame-2026-12-03",
       "title": {
-        "en": "Dialogue Table: Happy New Year?",
-        "ru": "Диалог-стол: Счастливого Нового года?"
+        "en": "MORBID",
+        "ru": "MORBID"
       },
-      "date": "2026-12-02",
-      "time": "14:00",
-      "end": "16:00",
+      "date": "2026-12-03",
+      "time": "20:00",
       "venue": {
-        "en": "TijdLab, Bibliotheek LocHal",
-        "ru": "TijdLab, Библиотека LocHal"
-      },
-      "city": {
-        "en": "Tilburg",
-        "ru": "Тилбург"
-      },
-      "category": "family",
-      "status": "on-sale",
-      "note": {
-        "en": "Philosopher Herman de Regt on wishes for the new year; write cards",
-        "ru": "Философ Herman de Regt о желаниях на новый год; пишем открытки"
-      },
-      "url": "https://tilburg.com/nieuws/tilburgse-nieuwjaarskoek-centraal-in-programma-tijdlab/"
-    },
-    {
-      "id": "voltkids-sinterklaasfeest-2026-12-02",
-      "title": {
-        "en": "The Big Voltkids Sinterklaas Festival",
-        "ru": "Большой фестиваль Voltkids Синтерклаас"
-      },
-      "date": "2026-12-02",
-      "time": "13:00",
-      "end": "17:00",
-      "venue": {
-        "en": "De Voltage",
-        "ru": "De Voltage"
-      },
-      "city": {
-        "en": "Tilburg",
-        "ru": "Тилбург"
-      },
-      "category": "family",
-      "status": "on-sale",
-      "price": {
-        "en": "from €9 kids",
-        "ru": "от €9 дети"
-      },
-      "note": {
-        "en": "Pietenparcours, crafts, Sinterklaas show",
-        "ru": "Питен-паркур, поделки, шоу Синтерклааса"
-      },
-      "url": "https://tilburg.com/agenda/het-grote-voltkids-sinterklaasfeest-pietenparcours-knutselen-sinterklaasshow-en-meer/"
-    },
-    {
-      "id": "kika-sprangers-quintet-2026-12-02",
-      "title": {
-        "en": "Kika Sprangers Quintet - river, river",
-        "ru": "Kika Sprangers Quintet - river, river"
-      },
-      "date": "2026-12-02",
-      "time": "20:30",
-      "venue": {
-        "en": "Paradox",
-        "ru": "Paradox"
+        "en": "Hall of Fame",
+        "ru": "Hall of Fame"
       },
       "city": {
         "en": "Tilburg",
@@ -216,49 +79,46 @@
       },
       "category": "music",
       "status": "on-sale",
-      "price": {
-        "en": "€18",
-        "ru": "€18"
-      },
       "note": {
-        "en": "Modern creative jazz",
-        "ru": "Современный креативный джаз"
+        "en": "Swedish extreme metal with original members and Dead's brother on vocals.",
+        "ru": "Шведский экстремальный метал с оригинальными участниками и братом Dead на вокале."
       },
-      "url": "https://www.paradoxtilburg.nl/"
+      "url": "https://www.djguide.nl/party.p/565899/morbid"
     },
     {
-      "id": "brabant-sinfonia-onvoltooide-dromen-2026-12-11",
+      "id": "depont-free-evening-2026-12-03",
       "title": {
-        "en": "Brabant Sinfonia - Unfinished Dreams",
-        "ru": "Brabant Sinfonia - Незавершённые мечты"
+        "en": "Free Museum Evening",
+        "ru": "Бесплатный вечер в музее"
       },
-      "date": "2026-12-11",
-      "time": "20:00",
+      "date": "2026-12-03",
+      "time": "17:00",
+      "end": "20:00",
       "venue": {
-        "en": "Het Cenakel",
-        "ru": "Het Cenakel"
+        "en": "De Pont Museum",
+        "ru": "Музей De Pont"
       },
       "city": {
         "en": "Tilburg",
         "ru": "Тилбург"
       },
-      "category": "church",
-      "status": "on-sale",
+      "category": "family",
+      "status": "free",
       "price": {
-        "en": "€20 / €10 under 26",
-        "ru": "€20 / €10 до 26"
+        "en": "Free",
+        "ru": "Бесплатно"
       },
       "note": {
-        "en": "Last concert under Joost Smeets; Mozart, Respighi, Dvořák, Schubert",
-        "ru": "Последний концерт под управлением Йоста Смитса; Моцарт, Респиги, Дворжак, Шуберт"
+        "en": "Wander the halls free every Thursday; current shows by Polke, Monahan, Wagner & de Burca.",
+        "ru": "Бесплатно блуждайте по залам каждый четверг; текущие выставки Польке, Монахана, Вагнер и де Бурка."
       },
-      "url": "https://www.cenakel.nl/agenda/565-brabant-sinfonia-2/2026-12-11-20-00"
+      "url": "https://www.depont.nl/"
     },
     {
-      "id": "smet-kamermuziek-hoorntrio-2026-12-13",
+      "id": "smet-hoorntrio-cenakel-2026-12-13",
       "title": {
         "en": "S.M.E.T. Chamber Music: Horn Trio",
-        "ru": "S.M.E.T. Камерная музыка: Трио для валторны"
+        "ru": "S.M.E.T. Камерная музыка: Трио с валторной"
       },
       "date": "2026-12-13",
       "time": "12:30",
@@ -273,20 +133,20 @@
       "category": "church",
       "status": "on-sale",
       "price": {
-        "en": "€18 incl. coffee",
-        "ru": "€18 вкл. кофе"
+        "en": "€18",
+        "ru": "€18"
       },
       "note": {
-        "en": "Helder/Hoeben/Van de Laar; Brahms and Ligeti horn trios",
-        "ru": "Helder/Hoeben/Van de Laar; трио Брамса и Лигети"
+        "en": "Brahms and Ligeti horn trios; coffee/tea included. Intimate chapel setting.",
+        "ru": "Трио Брамса и Лигети с валторной; кофе/чай включены. Интимная капелла."
       },
       "url": "https://www.cenakel.nl/agenda/546-s-m-e-t-kamermuziek-21/2026-12-13-12-30"
     },
     {
-      "id": "betoverende-pianisten-scholtes-janssens-2026-12-20",
+      "id": "betoverende-pianisten-cenakel-2026-12-20",
       "title": {
-        "en": "Enchanting Pianists: Pianoduo Scholtes & Janssens",
-        "ru": "Очаровательные пианисты: Пиано-дуэт Scholtes & Janssens"
+        "en": "Enchanting Pianists: Scholtes & Janssens",
+        "ru": "Очаровывающие пианисты: Scholtes & Janssens"
       },
       "date": "2026-12-20",
       "time": "16:00",
@@ -305,8 +165,8 @@
         "ru": "€25"
       },
       "note": {
-        "en": "Debussy, Rimsky-Korsakov, Bach, Tchaikovsky Nutcracker",
-        "ru": "Дебюсси, Римский-Корсаков, Бах, Щелкунчик Чайковского"
+        "en": "Piano duo with Debussy, Rimsky-Korsakov, Bach, Tchaikovsky Nutcracker. Students/kids discounted.",
+        "ru": "Фортепианный дуэт с Дебюсси, Римским-Корсаковым, Бахом, Щелкунчиком Чайковского. Скидки студентам/детям."
       },
       "url": "https://www.cenakel.nl/agenda/552-betoverende-pianisten-21/2026-12-20-16-00"
     }
