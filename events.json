@@ -1,20 +1,49 @@
 {
   "schema": "tilburg.agenda.v1",
-  "deliveryId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-  "generatedAt": "2026-12-03T08:07:00+01:00",
+  "deliveryId": "b5e9c4a5-b62d-4ab8-9a4d-65a37a22d051",
+  "generatedAt": "2026-12-04T08:07:00+01:00",
   "source": "Grok daily automation 08:00 Amsterdam",
   "headline": {
-    "en": "Loïs Lane marks 40 years at 013 tonight; A Fine Mess and metal night at Hall of Fame; free evening at De Pont.",
-    "ru": "Loïs Lane отмечает 40 лет в 013 сегодня вечером; A Fine Mess и металлическая ночь в Hall of Fame; бесплатный вечер в De Pont."
+    "en": "Sold-out Jimmy Carr and Zwangere Guy pack 013; Philzuid Debussy and Piaf at Schouwburg; Ben van Gelder at Paradox; Dark Oath at Little Devil.",
+    "ru": "Распроданные Jimmy Carr и Zwangere Guy заполняют 013; Philzuid Debussy и Piaf в Схаубурге; Ben van Gelder в Paradox; Dark Oath в Little Devil."
   },
   "events": [
     {
-      "id": "lois-lane-013-2026-12-03",
+      "id": "jimmy-carr-013-2026-12-04",
       "title": {
-        "en": "Loïs Lane: 40 Years Live",
-        "ru": "Loïs Lane: 40 лет вживую"
+        "en": "Jimmy Carr: Laughs Funny",
+        "ru": "Jimmy Carr: Laughs Funny"
       },
-      "date": "2026-12-03",
+      "date": "2026-12-04",
+      "time": "19:00",
+      "end": "21:00",
+      "venue": {
+        "en": "013",
+        "ru": "013"
+      },
+      "city": {
+        "en": "Tilburg",
+        "ru": "Тилбург"
+      },
+      "category": "theater",
+      "status": "sold-out",
+      "price": {
+        "en": "Sold out",
+        "ru": "Распродано"
+      },
+      "note": {
+        "en": "Sharp black-humour one-liners; early show sold out, extra late show also sold out.",
+        "ru": "Острые однострочники чёрного юмора; ранний шоу распродан, дополнительный поздний тоже распродан."
+      },
+      "url": "https://www.013.nl/programma/125609/jimmy-carr"
+    },
+    {
+      "id": "zwangere-guy-013-2026-12-04",
+      "title": {
+        "en": "Zwangere Guy",
+        "ru": "Zwangere Guy"
+      },
+      "date": "2026-12-04",
       "time": "20:00",
       "end": "22:30",
       "venue": {
@@ -26,24 +55,104 @@
         "ru": "Тилбург"
       },
       "category": "music",
-      "status": "on-sale",
+      "status": "sold-out",
       "price": {
-        "en": "€32.80",
-        "ru": "€32.80"
+        "en": "Sold out",
+        "ru": "Распродано"
       },
       "note": {
-        "en": "Dutch pop sisters celebrate four decades with classics and support by Fenne.",
-        "ru": "Голландские поп-сёстры отмечают четыре десятилетия классикой и поддержкой Fenne."
+        "en": "Brussels rapper with raw beats and Dutch-French lyrics; support by San Andreas.",
+        "ru": "Брюссельский рэппер с сырыми битами и нидерландско-французскими текстами; поддержка San Andreas."
       },
-      "url": "https://www.013.nl/en/events/127342/lo%C3%AFs-lane"
+      "url": "https://www.013.nl/programma/137896/zwangere-guy"
     },
     {
-      "id": "a-fine-mess-schouwburg-2026-12-03",
+      "id": "dark-oath-littledevil-2026-12-04",
       "title": {
-        "en": "A Fine Mess",
-        "ru": "A Fine Mess"
+        "en": "Dark Oath",
+        "ru": "Dark Oath"
       },
-      "date": "2026-12-03",
+      "date": "2026-12-04",
+      "time": "20:00",
+      "venue": {
+        "en": "Little Devil",
+        "ru": "Little Devil"
+      },
+      "city": {
+        "en": "Tilburg",
+        "ru": "Тилбург"
+      },
+      "category": "music",
+      "status": "on-sale",
+      "price": {
+        "en": "€15",
+        "ru": "€15"
+      },
+      "note": {
+        "en": "Symphonic death metal from Portugal; 013 on location. Support Black Powder Parlay.",
+        "ru": "Симфонический дет-метал из Португалии; 013 on location. Поддержка Black Powder Parlay."
+      },
+      "url": "https://www.littledevil.nl/"
+    },
+    {
+      "id": "ben-van-gelder-paradox-2026-12-04",
+      "title": {
+        "en": "Ben van Gelder NY Quintet",
+        "ru": "Ben van Gelder NY Quintet"
+      },
+      "date": "2026-12-04",
+      "time": "20:30",
+      "venue": {
+        "en": "Paradox",
+        "ru": "Paradox"
+      },
+      "city": {
+        "en": "Tilburg",
+        "ru": "Тилбург"
+      },
+      "category": "music",
+      "status": "on-sale",
+      "price": {
+        "en": "€18",
+        "ru": "€18"
+      },
+      "note": {
+        "en": "Modern creative jazz with Jeff Ballard, Nelson Veras, Peter Schlamb, Rick Rosato.",
+        "ru": "Современный креативный джаз с Jeff Ballard, Nelson Veras, Peter Schlamb, Rick Rosato."
+      },
+      "url": "https://www.paradoxtilburg.nl/agenda/"
+    },
+    {
+      "id": "philzuid-debussy-schouwburg-2026-12-04",
+      "title": {
+        "en": "Philzuid: Debussy's La Mer",
+        "ru": "Philzuid: Debussy's La Mer"
+      },
+      "date": "2026-12-04",
+      "time": "20:00",
+      "venue": {
+        "en": "Schouwburg & Concertzaal Tilburg",
+        "ru": "Схаубург и концертный зал Тилбурга"
+      },
+      "city": {
+        "en": "Tilburg",
+        "ru": "Тилбург"
+      },
+      "category": "music",
+      "status": "on-sale",
+      "note": {
+        "en": "Orchestral programme featuring Debussy's La Mer.",
+        "ru": "Оркестровая программа с La Mer Дебюсси."
+      },
+      "url": "https://www.schouwburgconcertzaaltilburg.nl/nl/agenda"
+    },
+    {
+      "id": "piaf-schouwburg-2026-12-04",
+      "title": {
+        "en": "Piaf",
+        "ru": "Piaf"
+      },
+      "date": "2026-12-04",
       "time": "20:15",
       "venue": {
         "en": "Schouwburg & Concertzaal Tilburg",
@@ -56,63 +165,10 @@
       "category": "theater",
       "status": "on-sale",
       "note": {
-        "en": "Jakop Ahlbom Company physical theatre.",
-        "ru": "Физический театр компании Jakop Ahlbom."
+        "en": "Musical with Suzan Seegers and Julia Berendse.",
+        "ru": "Мюзикл с Suzan Seegers и Julia Berendse."
       },
-      "url": "https://www.schouwburgconcertzaaltilburg.nl/en/agenda"
-    },
-    {
-      "id": "morbid-halloffame-2026-12-03",
-      "title": {
-        "en": "MORBID",
-        "ru": "MORBID"
-      },
-      "date": "2026-12-03",
-      "time": "20:00",
-      "venue": {
-        "en": "Hall of Fame",
-        "ru": "Hall of Fame"
-      },
-      "city": {
-        "en": "Tilburg",
-        "ru": "Тилбург"
-      },
-      "category": "music",
-      "status": "on-sale",
-      "note": {
-        "en": "Swedish extreme metal with original members and Dead's brother on vocals.",
-        "ru": "Шведский экстремальный метал с оригинальными участниками и братом Dead на вокале."
-      },
-      "url": "https://www.djguide.nl/party.p/565899/morbid"
-    },
-    {
-      "id": "depont-free-evening-2026-12-03",
-      "title": {
-        "en": "Free Museum Evening",
-        "ru": "Бесплатный вечер в музее"
-      },
-      "date": "2026-12-03",
-      "time": "17:00",
-      "end": "20:00",
-      "venue": {
-        "en": "De Pont Museum",
-        "ru": "Музей De Pont"
-      },
-      "city": {
-        "en": "Tilburg",
-        "ru": "Тилбург"
-      },
-      "category": "family",
-      "status": "free",
-      "price": {
-        "en": "Free",
-        "ru": "Бесплатно"
-      },
-      "note": {
-        "en": "Wander the halls free every Thursday; current shows by Polke, Monahan, Wagner & de Burca.",
-        "ru": "Бесплатно блуждайте по залам каждый четверг; текущие выставки Польке, Монахана, Вагнер и де Бурка."
-      },
-      "url": "https://www.depont.nl/"
+      "url": "https://www.schouwburgconcertzaaltilburg.nl/nl/agenda"
     },
     {
       "id": "smet-hoorntrio-cenakel-2026-12-13",
@@ -137,8 +193,8 @@
         "ru": "€18"
       },
       "note": {
-        "en": "Brahms and Ligeti horn trios; coffee/tea included. Intimate chapel setting.",
-        "ru": "Трио Брамса и Лигети с валторной; кофе/чай включены. Интимная капелла."
+        "en": "Helder/Hoeben/Van de Laar horn trio; intimate chapel acoustics.",
+        "ru": "Трио с валторной Helder/Hoeben/Van de Laar; интимная акустика капеллы."
       },
       "url": "https://www.cenakel.nl/agenda/546-s-m-e-t-kamermuziek-21/2026-12-13-12-30"
     },
@@ -165,10 +221,38 @@
         "ru": "€25"
       },
       "note": {
-        "en": "Piano duo with Debussy, Rimsky-Korsakov, Bach, Tchaikovsky Nutcracker. Students/kids discounted.",
-        "ru": "Фортепианный дуэт с Дебюсси, Римским-Корсаковым, Бахом, Щелкунчиком Чайковского. Скидки студентам/детям."
+        "en": "Piano duo programme with Debussy, Rimsky-Korsakov, Bach and Tchaikovsky.",
+        "ru": "Программа фортепианного дуэта с Дебюсси, Римским-Корсаковым, Бахом и Чайковским."
       },
       "url": "https://www.cenakel.nl/agenda/552-betoverende-pianisten-21/2026-12-20-16-00"
+    },
+    {
+      "id": "winterparadijs-udenhout-2026-12-11",
+      "title": {
+        "en": "Winter Paradise Udenhout",
+        "ru": "Зимний рай Уденхаут"
+      },
+      "date": "2026-12-11",
+      "endDate": "2027-01-03",
+      "venue": {
+        "en": "Achter Welkoop",
+        "ru": "Achter Welkoop"
+      },
+      "city": {
+        "en": "Udenhout",
+        "ru": "Уденхаут"
+      },
+      "category": "family",
+      "status": "free",
+      "price": {
+        "en": "Free entry",
+        "ru": "Бесплатный вход"
+      },
+      "note": {
+        "en": "Outdoor ice rink, food stalls and festive activities until 3 January.",
+        "ru": "Открытый каток, палатки с едой и праздничные активности до 3 января."
+      },
+      "url": "https://www.tilburg.nl/ondernemers/evenementen/evenementenkalender-2026/"
     }
   ]
 }
