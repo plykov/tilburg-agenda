@@ -1,21 +1,21 @@
 {
   "schema": "tilburg.agenda.v1",
-  "deliveryId": "093e892f-24e1-4617-bf25-bc8574965c8d",
-  "generatedAt": "2026-12-05T08:07:00+01:00",
+  "deliveryId": "c4b67449-aae7-43b5-89e6-7c33bccea632",
+  "generatedAt": "2026-12-06T08:06:00+01:00",
   "source": "Grok daily automation 08:00 Amsterdam",
   "headline": {
-    "en": "Sold-out Froukje headlines a packed Saturday night of Dutch hits, jazz and outlaw country across Tilburg.",
-    "ru": "Распроданная Фрукье возглавляет насыщенную субботнюю ночь голландских хитов, джаза и кантри в Тилбурге."
+    "en": "Sold-out Froukje extra show and free Huyana dance concert lead Sunday in Tilburg.",
+    "ru": "Распроданный дополнительный концерт Froukje и бесплатный танцевальный концерт Huyana открывают воскресенье в Тилбурге."
   },
   "events": [
     {
-      "id": "froukje-013-2026-12-05",
+      "id": "froukje-extra-013-2026-12-06",
       "title": {
-        "en": "Froukje – Look at Me? Album Tour",
-        "ru": "Фрукье — тур альбома «Смотришь на меня?»"
+        "en": "Froukje – Extra show: Look at Me? Album Tour",
+        "ru": "Froukje — дополнительный концерт: тур альбома «Смотришь на меня?»"
       },
-      "date": "2026-12-05",
-      "time": "19:00",
+      "date": "2026-12-06",
+      "time": "20:00",
       "end": "22:30",
       "venue": {
         "en": "013 Poppodium",
@@ -32,119 +32,10 @@
         "ru": "Распродано"
       },
       "note": {
-        "en": "Major Dutch pop act returns with new material; both tonight and tomorrow sold out.",
-        "ru": "Крупная голландская поп-исполнительница с новым материалом; оба вечера распроданы."
+        "en": "Second sold-out show of the Dutch pop star's new album tour; doors 19:00.",
+        "ru": "Второй распроданный концерт голландской поп-звезды в туре нового альбома; двери в 19:00."
       },
-      "url": "https://www.013.nl/programma"
-    },
-    {
-      "id": "michael-moore-paradox-2026-12-05",
-      "title": {
-        "en": "Michael Moore Universe 4tet – Ballads & Dedications",
-        "ru": "Michael Moore Universe 4tet — Баллады и посвящения"
-      },
-      "date": "2026-12-05",
-      "time": "20:30",
-      "venue": {
-        "en": "Paradox",
-        "ru": "Paradox"
-      },
-      "city": {
-        "en": "Tilburg",
-        "ru": "Тилбург"
-      },
-      "category": "music",
-      "status": "on-sale",
-      "price": {
-        "en": "€18",
-        "ru": "18 €"
-      },
-      "note": {
-        "en": "Intimate jazz with clarinet/sax, guitar, bass and drums blending American tradition and New Dutch Swing.",
-        "ru": "Камерный джаз с кларнетом/саксофоном, гитарой, басом и ударными, сочетающий американскую традицию и New Dutch Swing."
-      },
-      "url": "https://www.paradoxtilburg.nl/"
-    },
-    {
-      "id": "hollandse-hitfabriek-boemel-2026-12-05",
-      "title": {
-        "en": "The Dutch Hit Factory",
-        "ru": "Голландская фабрика хитов"
-      },
-      "date": "2026-12-05",
-      "time": "21:00",
-      "end": "23:55",
-      "venue": {
-        "en": "Stadstheater De Boemel",
-        "ru": "Городской театр Де Бумел"
-      },
-      "city": {
-        "en": "Tilburg",
-        "ru": "Тилбург"
-      },
-      "category": "music",
-      "status": "free",
-      "price": {
-        "en": "Free",
-        "ru": "Бесплатно"
-      },
-      "note": {
-        "en": "Sing-along VJ night of Dutch classics from Hazes to Meeuwis amid giant screens.",
-        "ru": "Караоке-VJ-вечер голландских классиков от Хазеса до Меувиса среди гигантских экранов."
-      },
-      "url": "https://tilburg.com/agenda/de-hollandse-hitfabriek-4/"
-    },
-    {
-      "id": "portrayal-of-guilt-hof-2026-12-05",
-      "title": {
-        "en": "Portrayal of Guilt",
-        "ru": "Portrayal of Guilt"
-      },
-      "date": "2026-12-05",
-      "time": "19:30",
-      "venue": {
-        "en": "Hall of Fame",
-        "ru": "Hall of Fame"
-      },
-      "city": {
-        "en": "Tilburg",
-        "ru": "Тилбург"
-      },
-      "category": "music",
-      "status": "on-sale",
-      "note": {
-        "en": "American blackgaze/post-hardcore band in the intimate skate-culture hall.",
-        "ru": "Американская группа blackgaze/post-hardcore в камерном зале скейт-культуры."
-      },
-      "url": "https://www.artistguide.nl/events.p?idlocation=5545&language=en"
-    },
-    {
-      "id": "devils-rodeo-littledevil-2026-12-05",
-      "title": {
-        "en": "Devil’s Rodeo – Outlaw Night",
-        "ru": "Devil’s Rodeo — Ночь изгоев"
-      },
-      "date": "2026-12-05",
-      "time": "21:00",
-      "venue": {
-        "en": "Little Devil",
-        "ru": "Little Devil"
-      },
-      "city": {
-        "en": "Tilburg",
-        "ru": "Тилбург"
-      },
-      "category": "nightlife",
-      "status": "free",
-      "price": {
-        "en": "Free",
-        "ru": "Бесплатно"
-      },
-      "note": {
-        "en": "Free country, southern rock and honky-tonk night with DJ Wild Randy.",
-        "ru": "Бесплатная ночь кантри, южного рока и хонки-тонка с DJ Wild Randy."
-      },
-      "url": "https://www.podiuminfo.nl/concert/505013/Devil-s-Rodeo-Outlaw-Night/Little-Devil/"
+      "url": "https://www.013.nl/en/events/140186/froukje-extra-show"
     },
     {
       "id": "the-scratch-hof-2026-12-06",
@@ -164,11 +55,44 @@
       },
       "category": "music",
       "status": "on-sale",
-      "note": {
-        "en": "Irish folk-rock with high energy and percussion-driven sets.",
-        "ru": "Ирландский фолк-рок с высокой энергией и ударными сетами."
+      "price": {
+        "en": "€22.25",
+        "ru": "22,25 €"
       },
-      "url": "https://www.artistguide.nl/events.p?idlocation=5545&language=en"
+      "note": {
+        "en": "Irish folk-metal-acoustic fusion with high-energy live show.",
+        "ru": "Ирландский фолк-метал-акустический фьюжн с энергичным живым выступлением."
+      },
+      "url": "https://muziekladder.nl/gig/09c40831224e5d4b0ebd1e53c0e792d53b38a576fd55c78e55e4c9b073e0b2e1_2026-12-06_hall-fame.nl"
+    },
+    {
+      "id": "huyana-born-to-be-alive-boemel-2026-12-06",
+      "title": {
+        "en": "Born to be Alive with Huyana",
+        "ru": "Born to be Alive с Huyana"
+      },
+      "date": "2026-12-06",
+      "time": "15:00",
+      "end": "18:30",
+      "venue": {
+        "en": "Stadstheater De Boemel",
+        "ru": "Городской театр Де Бумел"
+      },
+      "city": {
+        "en": "Tilburg",
+        "ru": "Тилбург"
+      },
+      "category": "music",
+      "status": "free",
+      "price": {
+        "en": "Free",
+        "ru": "Бесплатно"
+      },
+      "note": {
+        "en": "Energetic live mix of soul, pop, funk, disco and jazz; dance floor ready.",
+        "ru": "Энергичный живой микс соула, попа, фанка, диско и джаза; танцевальный зал ждёт."
+      },
+      "url": "https://tilburg.com/agenda/born-to-be-alive-met-huyana/"
     },
     {
       "id": "beuk-schouwburg-2026-12-06",
@@ -188,15 +112,87 @@
       },
       "category": "theater",
       "status": "on-sale",
-      "price": {
-        "en": "€10",
-        "ru": "10 €"
-      },
       "note": {
-        "en": "Physical family theatre about a mouse losing its home; cartoonish chases and comedy.",
-        "ru": "Физический семейный театр о мышонке, потерявшем дом; мультяшные погони и комедия."
+        "en": "Physical family theatre by Kim van Zeben & Rogier in ’t Hout; cartoonish comedy for kids 4+.",
+        "ru": "Физический семейный театр Kim van Zeben & Rogier in ’t Hout; мультяшная комедия для детей 4+."
       },
       "url": "https://www.schouwburgconcertzaaltilburg.nl/nl/agenda/beuk-kim-van-zeben-rogier-in-t-hout"
+    },
+    {
+      "id": "samar-bange-koning-schouwburg-2026-12-06",
+      "title": {
+        "en": "Samar and the Scared King (8+)",
+        "ru": "Самар и испуганный король (8+)"
+      },
+      "date": "2026-12-06",
+      "time": "15:30",
+      "venue": {
+        "en": "Schouwburg & Concertzaal Tilburg",
+        "ru": "Схаубург и концертный зал Тилбурга"
+      },
+      "city": {
+        "en": "Tilburg",
+        "ru": "Тилбург"
+      },
+      "category": "theater",
+      "status": "on-sale",
+      "note": {
+        "en": "Family theatre by George Tobal Producties & Theater De Krakeling.",
+        "ru": "Семейный театр George Tobal Producties & Theater De Krakeling."
+      },
+      "url": "https://www.schouwburgconcertzaaltilburg.nl/nl/agenda/samar-en-de-bange-koning-george-tobal"
+    },
+    {
+      "id": "tom-america-schouwburg-2026-12-06",
+      "title": {
+        "en": "Tom America – Someone with so little talent",
+        "ru": "Tom America — Кто-то с таким малым талантом"
+      },
+      "date": "2026-12-06",
+      "time": "14:30",
+      "venue": {
+        "en": "Schouwburg & Concertzaal Tilburg",
+        "ru": "Схаубург и концертный зал Тилбурга"
+      },
+      "city": {
+        "en": "Tilburg",
+        "ru": "Тилбург"
+      },
+      "category": "theater",
+      "status": "on-sale",
+      "note": {
+        "en": "Special music-theatre performance.",
+        "ru": "Специальное музыкально-театральное выступление."
+      },
+      "url": "https://www.schouwburgconcertzaaltilburg.nl/nl/agenda/tom-america-iemand-met-zo-weinig-talent"
+    },
+    {
+      "id": "betoverende-pianisten-cenakel-2026-12-20",
+      "title": {
+        "en": "Enchanting Pianists: Scholtes & Janssens",
+        "ru": "Чарующие пианисты: Scholtes & Janssens"
+      },
+      "date": "2026-12-20",
+      "time": "16:00",
+      "venue": {
+        "en": "Het Cenakel",
+        "ru": "Het Cenakel"
+      },
+      "city": {
+        "en": "Tilburg",
+        "ru": "Тилбург"
+      },
+      "category": "church",
+      "status": "on-sale",
+      "price": {
+        "en": "€25",
+        "ru": "25 €"
+      },
+      "note": {
+        "en": "Piano duo with Debussy, Rimsky-Korsakov, Bach and Tchaikovsky Nutcracker in intimate chapel.",
+        "ru": "Фортепианное дуо с Дебюсси, Римским-Корсаковым, Бахом и Щелкунчиком Чайковского в интимной часовне."
+      },
+      "url": "https://www.cenakel.nl/agenda/552-betoverende-pianisten-21/2026-12-20-16-00"
     }
   ]
 }
