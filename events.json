@@ -1,22 +1,22 @@
 {
   "schema": "tilburg.agenda.v1",
-  "deliveryId": "c4b67449-aae7-43b5-89e6-7c33bccea632",
-  "generatedAt": "2026-12-06T08:06:00+01:00",
+  "deliveryId": "818cbe20-ea45-472e-829c-20eeae064d47",
+  "generatedAt": "2026-12-07T08:08:00+01:00",
   "source": "Grok daily automation 08:00 Amsterdam",
   "headline": {
-    "en": "Sold-out Froukje extra show and free Huyana dance concert lead Sunday in Tilburg.",
-    "ru": "Распроданный дополнительный концерт Froukje и бесплатный танцевальный концерт Huyana открывают воскресенье в Тилбурге."
+    "en": "Queensrÿche at 013 and free jazz at Paradox lead a quiet Monday in Tilburg",
+    "ru": "Queensrÿche в 013 и бесплатный джаз в Paradox возглавляют тихий понедельник в Тилбурге"
   },
   "events": [
     {
-      "id": "froukje-extra-013-2026-12-06",
+      "id": "queensryche-013-2026-12-07",
       "title": {
-        "en": "Froukje – Extra show: Look at Me? Album Tour",
-        "ru": "Froukje — дополнительный концерт: тур альбома «Смотришь на меня?»"
+        "en": "Queensrÿche",
+        "ru": "Queensrÿche"
       },
-      "date": "2026-12-06",
-      "time": "20:00",
-      "end": "22:30",
+      "date": "2026-12-07",
+      "time": "21:15",
+      "end": "23:00",
       "venue": {
         "en": "013 Poppodium",
         "ru": "013 Poppodium"
@@ -26,57 +26,28 @@
         "ru": "Тилбург"
       },
       "category": "music",
-      "status": "sold-out",
-      "price": {
-        "en": "Sold out",
-        "ru": "Распродано"
-      },
-      "note": {
-        "en": "Second sold-out show of the Dutch pop star's new album tour; doors 19:00.",
-        "ru": "Второй распроданный концерт голландской поп-звезды в туре нового альбома; двери в 19:00."
-      },
-      "url": "https://www.013.nl/en/events/140186/froukje-extra-show"
-    },
-    {
-      "id": "the-scratch-hof-2026-12-06",
-      "title": {
-        "en": "The Scratch – Pull Like A Dog",
-        "ru": "The Scratch — Pull Like A Dog"
-      },
-      "date": "2026-12-06",
-      "time": "20:00",
-      "venue": {
-        "en": "Hall of Fame",
-        "ru": "Hall of Fame"
-      },
-      "city": {
-        "en": "Tilburg",
-        "ru": "Тилбург"
-      },
-      "category": "music",
       "status": "on-sale",
       "price": {
-        "en": "€22.25",
-        "ru": "22,25 €"
+        "en": "€44.80",
+        "ru": "€44.80"
       },
       "note": {
-        "en": "Irish folk-metal-acoustic fusion with high-energy live show.",
-        "ru": "Ирландский фолк-метал-акустический фьюжн с энергичным живым выступлением."
+        "en": "Prog-metal pioneers with support Ambush; doors 19:00",
+        "ru": "Пионеры прогрессив-метала с поддержкой Ambush; двери 19:00"
       },
-      "url": "https://muziekladder.nl/gig/09c40831224e5d4b0ebd1e53c0e792d53b38a576fd55c78e55e4c9b073e0b2e1_2026-12-06_hall-fame.nl"
+      "url": "https://www.013.nl/programma/145171/queensr%C3%BFche"
     },
     {
-      "id": "huyana-born-to-be-alive-boemel-2026-12-06",
+      "id": "club-para-ann-blu-2026-12-07",
       "title": {
-        "en": "Born to be Alive with Huyana",
-        "ru": "Born to be Alive с Huyana"
+        "en": "Club PARA with ANN BLU and E.P. Gypsy Project",
+        "ru": "Club PARA с ANN BLU и E.P. Gypsy Project"
       },
-      "date": "2026-12-06",
-      "time": "15:00",
-      "end": "18:30",
+      "date": "2026-12-07",
+      "time": "20:30",
       "venue": {
-        "en": "Stadstheater De Boemel",
-        "ru": "Городской театр Де Бумел"
+        "en": "Paradox",
+        "ru": "Paradox"
       },
       "city": {
         "en": "Tilburg",
@@ -89,19 +60,76 @@
         "ru": "Бесплатно"
       },
       "note": {
-        "en": "Energetic live mix of soul, pop, funk, disco and jazz; dance floor ready.",
-        "ru": "Энергичный живой микс соула, попа, фанка, диско и джаза; танцевальный зал ждёт."
+        "en": "Neo-soul and jazz manouche in intimate club setting",
+        "ru": "Нео-соул и джаз-мануш в интимной клубной обстановке"
       },
-      "url": "https://tilburg.com/agenda/born-to-be-alive-met-huyana/"
+      "url": "https://www.paradoxtilburg.nl/agenda/"
     },
     {
-      "id": "beuk-schouwburg-2026-12-06",
+      "id": "christmas-harmonies-black-box-2026-12-07",
       "title": {
-        "en": "Beuk! (4+)",
-        "ru": "Бук! (4+)"
+        "en": "Christmas Harmonies",
+        "ru": "Рождественские гармонии"
       },
-      "date": "2026-12-06",
-      "time": "15:00",
+      "date": "2026-12-07",
+      "time": "19:30",
+      "end": "21:30",
+      "venue": {
+        "en": "Black Box (Esplanade Building)",
+        "ru": "Black Box (здание Esplanade)"
+      },
+      "city": {
+        "en": "Tilburg",
+        "ru": "Тилбург"
+      },
+      "category": "music",
+      "status": "on-sale",
+      "price": {
+        "en": "€5–10",
+        "ru": "€5–10"
+      },
+      "note": {
+        "en": "Student bands and orchestra playing Christmas classics",
+        "ru": "Студенческие группы и оркестр играют рождественскую классику"
+      },
+      "url": "https://www.eventbrite.nl/e/christmas-harmonies-tickets-2004505990377"
+    },
+    {
+      "id": "thrown-counterparts-013-2026-12-08",
+      "title": {
+        "en": "thrown + Counterparts",
+        "ru": "thrown + Counterparts"
+      },
+      "date": "2026-12-08",
+      "time": "19:00",
+      "venue": {
+        "en": "013 Poppodium",
+        "ru": "013 Poppodium"
+      },
+      "city": {
+        "en": "Tilburg",
+        "ru": "Тилбург"
+      },
+      "category": "music",
+      "status": "on-sale",
+      "price": {
+        "en": "€38.30",
+        "ru": "€38.30"
+      },
+      "note": {
+        "en": "Metalcore bill with No Cure and HEAVENSGATE; only NL show",
+        "ru": "Металкор-билл с No Cure и HEAVENSGATE; единственное шоу в NL"
+      },
+      "url": "https://www.013.nl/programma/138782/thrown-counterparts"
+    },
+    {
+      "id": "bas-erlings-geef-mij-nu-je-angst-2026-12-08",
+      "title": {
+        "en": "Bas Erlings: Give Me Your Fear Now",
+        "ru": "Бас Эрлингс: Отдай мне свой страх сейчас"
+      },
+      "date": "2026-12-08",
+      "time": "20:00",
       "venue": {
         "en": "Schouwburg & Concertzaal Tilburg",
         "ru": "Схаубург и концертный зал Тилбурга"
@@ -112,65 +140,49 @@
       },
       "category": "theater",
       "status": "on-sale",
-      "note": {
-        "en": "Physical family theatre by Kim van Zeben & Rogier in ’t Hout; cartoonish comedy for kids 4+.",
-        "ru": "Физический семейный театр Kim van Zeben & Rogier in ’t Hout; мультяшная комедия для детей 4+."
+      "price": {
+        "en": "€29.50",
+        "ru": "€29.50"
       },
-      "url": "https://www.schouwburgconcertzaaltilburg.nl/nl/agenda/beuk-kim-van-zeben-rogier-in-t-hout"
+      "note": {
+        "en": "Theatre lecture on political narratives, framing and the role of fear",
+        "ru": "Театральная лекция о политических нарративах, фрейминге и роли страха"
+      },
+      "url": "https://www.schouwburgconcertzaaltilburg.nl/nl/agenda/bas-erlings-geef-mij-nu-je-angst"
     },
     {
-      "id": "samar-bange-koning-schouwburg-2026-12-06",
+      "id": "jazzsessie-donato-di-lorenzo-2026-12-08",
       "title": {
-        "en": "Samar and the Scared King (8+)",
-        "ru": "Самар и испуганный король (8+)"
+        "en": "Jazz Session led by Donato Di Lorenzo",
+        "ru": "Джазовая сессия под руководством Донато Ди Лоренцо"
       },
-      "date": "2026-12-06",
-      "time": "15:30",
+      "date": "2026-12-08",
+      "time": "20:30",
       "venue": {
-        "en": "Schouwburg & Concertzaal Tilburg",
-        "ru": "Схаубург и концертный зал Тилбурга"
+        "en": "Paradox",
+        "ru": "Paradox"
       },
       "city": {
         "en": "Tilburg",
         "ru": "Тилбург"
       },
-      "category": "theater",
-      "status": "on-sale",
-      "note": {
-        "en": "Family theatre by George Tobal Producties & Theater De Krakeling.",
-        "ru": "Семейный театр George Tobal Producties & Theater De Krakeling."
+      "category": "music",
+      "status": "free",
+      "price": {
+        "en": "Free",
+        "ru": "Бесплатно"
       },
-      "url": "https://www.schouwburgconcertzaaltilburg.nl/nl/agenda/samar-en-de-bange-koning-george-tobal"
+      "note": {
+        "en": "Open jazz session with tenor saxophone",
+        "ru": "Открытая джазовая сессия с тенор-саксофоном"
+      },
+      "url": "https://www.paradoxtilburg.nl/agenda/"
     },
     {
-      "id": "tom-america-schouwburg-2026-12-06",
+      "id": "betoverende-pianisten-scholtes-janssens-2026-12-20",
       "title": {
-        "en": "Tom America – Someone with so little talent",
-        "ru": "Tom America — Кто-то с таким малым талантом"
-      },
-      "date": "2026-12-06",
-      "time": "14:30",
-      "venue": {
-        "en": "Schouwburg & Concertzaal Tilburg",
-        "ru": "Схаубург и концертный зал Тилбурга"
-      },
-      "city": {
-        "en": "Tilburg",
-        "ru": "Тилбург"
-      },
-      "category": "theater",
-      "status": "on-sale",
-      "note": {
-        "en": "Special music-theatre performance.",
-        "ru": "Специальное музыкально-театральное выступление."
-      },
-      "url": "https://www.schouwburgconcertzaaltilburg.nl/nl/agenda/tom-america-iemand-met-zo-weinig-talent"
-    },
-    {
-      "id": "betoverende-pianisten-cenakel-2026-12-20",
-      "title": {
-        "en": "Enchanting Pianists: Scholtes & Janssens",
-        "ru": "Чарующие пианисты: Scholtes & Janssens"
+        "en": "Enchanting Pianists: Pianoduo Scholtes & Janssens",
+        "ru": "Очаровывающие пианисты: Пианодуо Шолтес и Янссенс"
       },
       "date": "2026-12-20",
       "time": "16:00",
@@ -186,11 +198,11 @@
       "status": "on-sale",
       "price": {
         "en": "€25",
-        "ru": "25 €"
+        "ru": "€25"
       },
       "note": {
-        "en": "Piano duo with Debussy, Rimsky-Korsakov, Bach and Tchaikovsky Nutcracker in intimate chapel.",
-        "ru": "Фортепианное дуо с Дебюсси, Римским-Корсаковым, Бахом и Щелкунчиком Чайковского в интимной часовне."
+        "en": "Debussy, Rimsky-Korsakov, Bach and Tchaikovsky Nutcracker Suite for piano duo",
+        "ru": "Дебюсси, Римский-Корсаков, Бах и Щелкунчик Чайковского для фортепианного дуэта"
       },
       "url": "https://www.cenakel.nl/agenda/552-betoverende-pianisten-21/2026-12-20-16-00"
     }
