@@ -1,99 +1,13 @@
 {
   "schema": "tilburg.agenda.v1",
-  "deliveryId": "818cbe20-ea45-472e-829c-20eeae064d47",
-  "generatedAt": "2026-12-07T08:08:00+01:00",
+  "deliveryId": "05df32c5-6480-46dc-8660-75393c413194",
+  "generatedAt": "2026-12-08T08:08:00+01:00",
   "source": "Grok daily automation 08:00 Amsterdam",
   "headline": {
-    "en": "Queensrÿche at 013 and free jazz at Paradox lead a quiet Monday in Tilburg",
-    "ru": "Queensrÿche в 013 и бесплатный джаз в Paradox возглавляют тихий понедельник в Тилбурге"
+    "en": "Heavy metal double bill at 013 and 1914 at Hall of Fame dominate a busy Tuesday in Tilburg",
+    "ru": "Двойной билл тяжелого металла в 013 и 1914 в Hall of Fame доминируют в насыщенный вторник в Тилбурге"
   },
   "events": [
-    {
-      "id": "queensryche-013-2026-12-07",
-      "title": {
-        "en": "Queensrÿche",
-        "ru": "Queensrÿche"
-      },
-      "date": "2026-12-07",
-      "time": "21:15",
-      "end": "23:00",
-      "venue": {
-        "en": "013 Poppodium",
-        "ru": "013 Poppodium"
-      },
-      "city": {
-        "en": "Tilburg",
-        "ru": "Тилбург"
-      },
-      "category": "music",
-      "status": "on-sale",
-      "price": {
-        "en": "€44.80",
-        "ru": "€44.80"
-      },
-      "note": {
-        "en": "Prog-metal pioneers with support Ambush; doors 19:00",
-        "ru": "Пионеры прогрессив-метала с поддержкой Ambush; двери 19:00"
-      },
-      "url": "https://www.013.nl/programma/145171/queensr%C3%BFche"
-    },
-    {
-      "id": "club-para-ann-blu-2026-12-07",
-      "title": {
-        "en": "Club PARA with ANN BLU and E.P. Gypsy Project",
-        "ru": "Club PARA с ANN BLU и E.P. Gypsy Project"
-      },
-      "date": "2026-12-07",
-      "time": "20:30",
-      "venue": {
-        "en": "Paradox",
-        "ru": "Paradox"
-      },
-      "city": {
-        "en": "Tilburg",
-        "ru": "Тилбург"
-      },
-      "category": "music",
-      "status": "free",
-      "price": {
-        "en": "Free",
-        "ru": "Бесплатно"
-      },
-      "note": {
-        "en": "Neo-soul and jazz manouche in intimate club setting",
-        "ru": "Нео-соул и джаз-мануш в интимной клубной обстановке"
-      },
-      "url": "https://www.paradoxtilburg.nl/agenda/"
-    },
-    {
-      "id": "christmas-harmonies-black-box-2026-12-07",
-      "title": {
-        "en": "Christmas Harmonies",
-        "ru": "Рождественские гармонии"
-      },
-      "date": "2026-12-07",
-      "time": "19:30",
-      "end": "21:30",
-      "venue": {
-        "en": "Black Box (Esplanade Building)",
-        "ru": "Black Box (здание Esplanade)"
-      },
-      "city": {
-        "en": "Tilburg",
-        "ru": "Тилбург"
-      },
-      "category": "music",
-      "status": "on-sale",
-      "price": {
-        "en": "€5–10",
-        "ru": "€5–10"
-      },
-      "note": {
-        "en": "Student bands and orchestra playing Christmas classics",
-        "ru": "Студенческие группы и оркестр играют рождественскую классику"
-      },
-      "url": "https://www.eventbrite.nl/e/christmas-harmonies-tickets-2004505990377"
-    },
     {
       "id": "thrown-counterparts-013-2026-12-08",
       "title": {
@@ -102,6 +16,7 @@
       },
       "date": "2026-12-08",
       "time": "19:00",
+      "end": "22:45",
       "venue": {
         "en": "013 Poppodium",
         "ru": "013 Poppodium"
@@ -117,10 +32,39 @@
         "ru": "€38.30"
       },
       "note": {
-        "en": "Metalcore bill with No Cure and HEAVENSGATE; only NL show",
-        "ru": "Металкор-билл с No Cure и HEAVENSGATE; единственное шоу в NL"
+        "en": "Metalcore bill with No Cure and HEAVENSGATE; only NL show; doors 18:00",
+        "ru": "Металкор-билл с No Cure и HEAVENSGATE; единственное шоу в NL; двери 18:00"
       },
       "url": "https://www.013.nl/programma/138782/thrown-counterparts"
+    },
+    {
+      "id": "1914-hall-of-fame-2026-12-08",
+      "title": {
+        "en": "1914",
+        "ru": "1914"
+      },
+      "date": "2026-12-08",
+      "time": "19:30",
+      "end": "23:00",
+      "venue": {
+        "en": "Hall of Fame",
+        "ru": "Hall of Fame"
+      },
+      "city": {
+        "en": "Tilburg",
+        "ru": "Тилбург"
+      },
+      "category": "music",
+      "status": "on-sale",
+      "price": {
+        "en": "€27.25",
+        "ru": "€27.25"
+      },
+      "note": {
+        "en": "Ukrainian black-death-doom band on The War That Never Ends Tour",
+        "ru": "Украинская black-death-doom группа на туре The War That Never Ends"
+      },
+      "url": "https://tilburg.com/agenda/1914-live-bij-hall-of-fame/"
     },
     {
       "id": "bas-erlings-geef-mij-nu-je-angst-2026-12-08",
@@ -151,6 +95,34 @@
       "url": "https://www.schouwburgconcertzaaltilburg.nl/nl/agenda/bas-erlings-geef-mij-nu-je-angst"
     },
     {
+      "id": "de-eeuw-waarin-alles-kan-loft-2026-12-08",
+      "title": {
+        "en": "The Century Where Everything Is Possible",
+        "ru": "Век, в котором возможно всё"
+      },
+      "date": "2026-12-08",
+      "time": "20:00",
+      "venue": {
+        "en": "LOFT Tilburg",
+        "ru": "LOFT Тилбург"
+      },
+      "city": {
+        "en": "Tilburg",
+        "ru": "Тилбург"
+      },
+      "category": "theater",
+      "status": "on-sale",
+      "price": {
+        "en": "€29",
+        "ru": "€29"
+      },
+      "note": {
+        "en": "Musical revue homage to Jos Brink and Frank Sanders; also at 14:30",
+        "ru": "Мюзикл-ревю в честь Йоса Бринка и Франка Сандерса; также в 14:30"
+      },
+      "url": "https://tilburg.com/agenda/de-eeuw-waarin-alles-kan-bij-loft-tilburg-2/"
+    },
+    {
       "id": "jazzsessie-donato-di-lorenzo-2026-12-08",
       "title": {
         "en": "Jazz Session led by Donato Di Lorenzo",
@@ -173,10 +145,87 @@
         "ru": "Бесплатно"
       },
       "note": {
-        "en": "Open jazz session with tenor saxophone",
-        "ru": "Открытая джазовая сессия с тенор-саксофоном"
+        "en": "Open jazz session with tenor saxophone; doors 19:30",
+        "ru": "Открытая джазовая сессия с тенор-саксофоном; двери 19:30"
       },
       "url": "https://www.paradoxtilburg.nl/agenda/"
+    },
+    {
+      "id": "plug-play-open-dance-jam-factorium-2026-12-08",
+      "title": {
+        "en": "Plug & Play Open Dance Jam",
+        "ru": "Plug & Play Open Dance Jam"
+      },
+      "date": "2026-12-08",
+      "time": "20:00",
+      "end": "22:30",
+      "venue": {
+        "en": "Factorium",
+        "ru": "Factorium"
+      },
+      "city": {
+        "en": "Tilburg",
+        "ru": "Тилбург"
+      },
+      "category": "music",
+      "status": "free",
+      "note": {
+        "en": "Open dance jam to connect and move",
+        "ru": "Открытый джам танцев для связи и движения"
+      },
+      "url": "https://www.factorium.nl/agenda"
+    },
+    {
+      "id": "jasper-hoiby-3elements-paradox-2026-12-09",
+      "title": {
+        "en": "Jasper Høiby's 3Elements",
+        "ru": "Jasper Høiby's 3Elements"
+      },
+      "date": "2026-12-09",
+      "time": "20:30",
+      "venue": {
+        "en": "Paradox",
+        "ru": "Paradox"
+      },
+      "city": {
+        "en": "Tilburg",
+        "ru": "Тилбург"
+      },
+      "category": "music",
+      "status": "on-sale",
+      "price": {
+        "en": "€18",
+        "ru": "€18"
+      },
+      "note": {
+        "en": "Electronics and modern creative jazz with Xavi Torres & Naíma Acuña",
+        "ru": "Электроника и современный креативный джаз с Xavi Torres и Naíma Acuña"
+      },
+      "url": "https://www.paradoxtilburg.nl/agenda/"
+    },
+    {
+      "id": "brabant-sinfonia-cenakel-2026-12-11",
+      "title": {
+        "en": "Brabant Sinfonia: Unfinished Dreams",
+        "ru": "Brabant Sinfonia: Незавершённые мечты"
+      },
+      "date": "2026-12-11",
+      "time": "20:00",
+      "venue": {
+        "en": "Het Cenakel",
+        "ru": "Het Cenakel"
+      },
+      "city": {
+        "en": "Tilburg",
+        "ru": "Тилбург"
+      },
+      "category": "church",
+      "status": "on-sale",
+      "note": {
+        "en": "Orchestral concert of unfinished dreams in the chapel",
+        "ru": "Оркестровый концерт незавершённых мечт в часовне"
+      },
+      "url": "https://www.cenakel.nl/agenda/565-brabant-sinfonia-2/2026-12-11-20-00"
     },
     {
       "id": "betoverende-pianisten-scholtes-janssens-2026-12-20",
@@ -197,11 +246,11 @@
       "category": "church",
       "status": "on-sale",
       "price": {
-        "en": "€25",
-        "ru": "€25"
+        "en": "from €10",
+        "ru": "от €10"
       },
       "note": {
-        "en": "Debussy, Rimsky-Korsakov, Bach and Tchaikovsky Nutcracker Suite for piano duo",
+        "en": "Debussy, Rimsky-Korsakov, Bach and Tchaikovsky Nutcracker for piano duo",
         "ru": "Дебюсси, Римский-Корсаков, Бах и Щелкунчик Чайковского для фортепианного дуэта"
       },
       "url": "https://www.cenakel.nl/agenda/552-betoverende-pianisten-21/2026-12-20-16-00"
