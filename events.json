@@ -1,50 +1,22 @@
 {
   "schema": "tilburg.agenda.v1",
-  "deliveryId": "062200d4-ae80-43e0-9563-554d7422c3b9",
-  "generatedAt": "2026-12-09T08:07:00+01:00",
+  "deliveryId": "5b82a6b9-4eb9-4e7b-9cf2-c4cfcc151ab6",
+  "generatedAt": "2026-12-10T08:07:00+01:00",
   "source": "Grok daily automation 08:00 Amsterdam",
   "headline": {
-    "en": "Midweek in Tilburg: science talk, Shakespeare and garage rock light up the city",
-    "ru": "Середина недели в Тилбурге: научный разговор, Шекспир и гаражный рок оживляют город"
+    "en": "Thursday in Tilburg: power philosophy, cello resonances and ICE's theater debut",
+    "ru": "Четверг в Тилбурге: философия власти, резонансы виолончели и театральный дебют ICE"
   },
   "events": [
     {
-      "id": "lunchconcert-schouwburg-2026-12-09",
+      "id": "filosofische-gesprekken-macht-2026-12-10",
       "title": {
-        "en": "Lunchconcert",
-        "ru": "Обеденный концерт"
+        "en": "Philosophical Conversations: Power",
+        "ru": "Философские беседы: Власть"
       },
-      "date": "2026-12-09",
-      "time": "12:00",
-      "venue": {
-        "en": "Schouwburg & Concertzaal Tilburg",
-        "ru": "Схаубург и концертный зал Тилбурга"
-      },
-      "city": {
-        "en": "Tilburg",
-        "ru": "Тилбург"
-      },
-      "category": "music",
-      "status": "free",
-      "price": {
-        "en": "Free",
-        "ru": "Бесплатно"
-      },
-      "note": {
-        "en": "Free midday concert in the Concertzaal",
-        "ru": "Бесплатный полуденный концерт в Концертзаале"
-      },
-      "url": "https://www.schouwburgconcertzaaltilburg.nl/nl/agenda"
-    },
-    {
-      "id": "tafel-van-martinus-2026-12-09",
-      "title": {
-        "en": "The Table of Martinus: Science Talk Show",
-        "ru": "Стол Мартинуса: научное ток-шоу"
-      },
-      "date": "2026-12-09",
-      "time": "20:00",
-      "end": "21:50",
+      "date": "2026-12-10",
+      "time": "11:00",
+      "end": "12:10",
       "venue": {
         "en": "Schouwburg & Concertzaal Tilburg",
         "ru": "Схаубург и концертный зал Тилбурга"
@@ -56,24 +28,52 @@
       "category": "theater",
       "status": "on-sale",
       "price": {
-        "en": "€4.25",
-        "ru": "€4.25"
+        "en": "€12.50",
+        "ru": "€12.50"
       },
       "note": {
-        "en": "Tilburg University talk show with researchers, music and illustration",
-        "ru": "Ток-шоу Университета Тилбурга с исследователями, музыкой и иллюстрациями"
+        "en": "Interactive lecture by Jan Verweij on power, inspired by the theater season",
+        "ru": "Интерактивная лекция Яна Вервейя о власти, вдохновленная театральным сезоном"
       },
-      "url": "https://www.schouwburgconcertzaaltilburg.nl/nl/agenda/wetenschapstalkshow-de-tafel-van-martinus-9dec"
+      "url": "https://www.schouwburgconcertzaaltilburg.nl/nl/agenda/filosofische-gesprekken-macht-jan-verweij"
     },
     {
-      "id": "romeo-julia-oostpool-2026-12-09",
+      "id": "hadewych-van-gent-resonanties-2026-12-10",
       "title": {
-        "en": "Romeo & Julia",
-        "ru": "Ромео и Джульетта"
+        "en": "Resonances",
+        "ru": "Резонансы"
       },
-      "date": "2026-12-09",
+      "date": "2026-12-10",
+      "time": "20:00",
+      "venue": {
+        "en": "Schouwburg & Concertzaal Tilburg",
+        "ru": "Схаубург и концертный зал Тилбурга"
+      },
+      "city": {
+        "en": "Tilburg",
+        "ru": "Тилбург"
+      },
+      "category": "church",
+      "status": "on-sale",
+      "price": {
+        "en": "€12.50",
+        "ru": "€12.50"
+      },
+      "note": {
+        "en": "Intimate cello and voice by Hadewych van Gent with guitar and piano",
+        "ru": "Интимный концерт виолончели и голоса Хадевейх ван Гент с гитарой и фортепиано"
+      },
+      "url": "https://www.schouwburgconcertzaaltilburg.nl/nl/agenda/hadewych-van-gent-resonanties"
+    },
+    {
+      "id": "ice-live-in-theater-2026-12-10",
+      "title": {
+        "en": "Live in Theater",
+        "ru": "Живой театр"
+      },
+      "date": "2026-12-10",
       "time": "20:15",
-      "end": "23:05",
+      "end": "21:55",
       "venue": {
         "en": "Schouwburg & Concertzaal Tilburg",
         "ru": "Схаубург и концертный зал Тилбурга"
@@ -85,79 +85,46 @@
       "category": "theater",
       "status": "on-sale",
       "price": {
-        "en": "from €25",
-        "ru": "от €25"
+        "en": "from €24.50",
+        "ru": "от €24.50"
       },
       "note": {
-        "en": "Theater Oostpool production with audio description; intro at 19:15",
-        "ru": "Постановка Theater Oostpool с аудиодескрипцией; введение в 19:15"
+        "en": "ICE's first theater show blending humor and personal stories; last tickets",
+        "ru": "Первое театральное шоу ICE с юмором и личными историями; последние билеты"
       },
-      "url": "https://www.schouwburgconcertzaaltilburg.nl/nl/agenda/romeo-julia-theater-oostpool"
+      "url": "https://www.schouwburgconcertzaaltilburg.nl/nl/agenda/live-in-theater-ice"
     },
     {
-      "id": "sons-hall-of-fame-2026-12-09",
+      "id": "ronald-snijders-leven-met-humor-2026-12-10",
       "title": {
-        "en": "SONS",
-        "ru": "SONS"
+        "en": "Life with Humor",
+        "ru": "Жизнь с юмором"
       },
-      "date": "2026-12-09",
-      "time": "20:00",
-      "end": "21:30",
-      "venue": {
-        "en": "Hall of Fame",
-        "ru": "Hall of Fame"
-      },
-      "city": {
-        "en": "Tilburg",
-        "ru": "Тилбург"
-      },
-      "category": "music",
-      "status": "on-sale",
-      "price": {
-        "en": "€20.80",
-        "ru": "€20.80"
-      },
-      "note": {
-        "en": "Belgian high-energy garage punk; 013 on location",
-        "ru": "Бельгийский высокоэнергетичный гаражный панк; 013 на локации"
-      },
-      "url": "https://www.013.nl/en/events/126692/sons"
-    },
-    {
-      "id": "jasper-hoiby-3elements-paradox-2026-12-09",
-      "title": {
-        "en": "Jasper Høiby's 3Elements",
-        "ru": "Jasper Høiby's 3Elements"
-      },
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "time": "20:30",
       "venue": {
-        "en": "Paradox",
-        "ru": "Paradox"
+        "en": "Schouwburg & Concertzaal Tilburg",
+        "ru": "Схаубург и концертный зал Тилбурга"
       },
       "city": {
         "en": "Tilburg",
         "ru": "Тилбург"
       },
-      "category": "music",
-      "status": "on-sale",
-      "price": {
-        "en": "€18",
-        "ru": "€18"
-      },
+      "category": "theater",
+      "status": "sold-out",
       "note": {
-        "en": "Electronics and modern creative jazz with Xavi Torres & Naíma Acuña",
-        "ru": "Электроника и современный креативный джаз с Xavi Torres и Naíma Acuña"
+        "en": "Cabaret by Ronald Snijders; waiting list",
+        "ru": "Кабаре Рональда Снейдерса; лист ожидания"
       },
-      "url": "https://www.paradoxtilburg.nl/agenda/"
+      "url": "https://www.schouwburgconcertzaaltilburg.nl/nl/agenda/ronald-snijders-leven-met-humor"
     },
     {
-      "id": "biotopia-shifft-nieuwe-vorst-2026-12-09",
+      "id": "enfin-barbin-nieuwe-vorst-2026-12-10",
       "title": {
-        "en": "Biotopia",
-        "ru": "Биотопия"
+        "en": "Finally, Barbin.",
+        "ru": "Наконец, Барбин."
       },
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "time": "20:30",
       "venue": {
         "en": "De Nieuwe Vorst",
@@ -170,34 +137,39 @@
       "category": "theater",
       "status": "on-sale",
       "note": {
-        "en": "Dance performance by SHIFFT",
-        "ru": "Танцевальное выступление SHIFFT"
+        "en": "Multimedia theater by Marleen Hendrickx on intersex Herculine Barbin",
+        "ru": "Мультимедийный театр Марлен Хендрикс о интерсекс Эркюлин Барбен"
       },
       "url": "https://denieuwevorst.nl/programma"
     },
     {
-      "id": "filosofische-gesprekken-macht-2026-12-10",
+      "id": "cest-qui-hall-of-fame-2026-12-10",
       "title": {
-        "en": "Philosophical Conversations: Power",
-        "ru": "Философские беседы: Власть"
+        "en": "C’est Qui?",
+        "ru": "C’est Qui?"
       },
       "date": "2026-12-10",
-      "time": "11:00",
+      "time": "20:00",
+      "end": "23:55",
       "venue": {
-        "en": "Schouwburg & Concertzaal Tilburg",
-        "ru": "Схаубург и концертный зал Тилбурга"
+        "en": "Hall of Fame",
+        "ru": "Hall of Fame"
       },
       "city": {
         "en": "Tilburg",
         "ru": "Тилбург"
       },
-      "category": "theater",
+      "category": "music",
       "status": "on-sale",
-      "note": {
-        "en": "Series with Jan Verweij on power",
-        "ru": "Серия с Яном Вервейем о власти"
+      "price": {
+        "en": "€15.50",
+        "ru": "€15.50"
       },
-      "url": "https://www.schouwburgconcertzaaltilburg.nl/nl/agenda"
+      "note": {
+        "en": "Groovy garage glam punk band at Hall of Fame",
+        "ru": "Груви гаражный глэм-панк в Hall of Fame"
+      },
+      "url": "https://www.podiuminfo.nl/concert/459807/Cest-Qui-/Hall-Of-Fame/"
     },
     {
       "id": "brabant-sinfonia-cenakel-2026-12-11",
@@ -217,13 +189,9 @@
       },
       "category": "church",
       "status": "on-sale",
-      "price": {
-        "en": "€20",
-        "ru": "€20"
-      },
       "note": {
-        "en": "Final concert under Joost Smeets; Mozart, Respighi, Dvořák, Schubert Unfinished",
-        "ru": "Последний концерт под руководством Йооста Смитса; Моцарт, Респиги, Дворжак, Незавершённая Шуберта"
+        "en": "Final concert under Joost Smeets at intimate Cenakel chapel",
+        "ru": "Последний концерт под руководством Йооста Смитса в интимной часовне Cenakel"
       },
       "url": "https://www.cenakel.nl/agenda/565-brabant-sinfonia-2/2026-12-11-20-00"
     },
@@ -245,13 +213,9 @@
       },
       "category": "church",
       "status": "on-sale",
-      "price": {
-        "en": "€18",
-        "ru": "€18"
-      },
       "note": {
-        "en": "Helder/Hoeben/Van de Laar; Brahms, Bartók, Ligeti",
-        "ru": "Хелдер/Хубен/Ван де Лаар; Брамс, Барток, Лигети"
+        "en": "Sunday midday chamber music: Helder/Hoeben/Van de Laar horn trio",
+        "ru": "Воскресный полуденный камерный концерт: трио с валторной Хелдер/Хубен/Ван де Лаар"
       },
       "url": "https://www.cenakel.nl/agenda/546-s-m-e-t-kamermuziek-21/2026-12-13-12-30"
     }
