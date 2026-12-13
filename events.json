@@ -1,250 +1,18 @@
 {
   "schema": "tilburg.agenda.v1",
-  "deliveryId": "4ace0bbd-aab1-41d3-9fa6-c53c56ad4741",
-  "generatedAt": "2026-12-12T08:00:00+01:00",
+  "deliveryId": "a5dc7dff-75cf-4e3a-af5a-9e767bfd0149",
+  "generatedAt": "2026-12-13T08:07:00+01:00",
   "source": "Grok daily automation 08:00 Amsterdam",
   "headline": {
-    "en": "Uptempo hardstyle fills 013 all afternoon while local techno takes Hall of Fame and youth orchestra brings Balkan Moods to the Concertzaal",
-    "ru": "Аптемпо хардстайл заполняет 013 весь день, локальное техно захватывает Hall of Fame, а молодёжный оркестр привозит Balkan Moods в Концертзал"
+    "en": "Sunday chamber music at Het Cenakel and youth theater at De Nieuwe Vorst open a packed mid-December week under the ongoing Winterparadijs.",
+    "ru": "Воскресная камерная музыка в Хет Сенакел и молодёжный театр в Де Ньиве Ворст открывают насыщенную середину декабря на фоне продолжающегося Винтерпарадейса."
   },
   "events": [
     {
-      "id": "gezellige-clubtempo-xxl-2026-12-12",
-      "title": {
-        "en": "Gezellige Clubtempo XXL 2026: SH!T, HERE WE GO AGAIN!",
-        "ru": "Gezellige Clubtempo XXL 2026: SH!T, HERE WE GO AGAIN!"
-      },
-      "date": "2026-12-12",
-      "time": "14:00",
-      "end": "23:00",
-      "venue": {
-        "en": "013",
-        "ru": "013"
-      },
-      "city": {
-        "en": "Tilburg",
-        "ru": "Тилбург"
-      },
-      "category": "nightlife",
-      "status": "on-sale",
-      "price": {
-        "en": "€47",
-        "ru": "€47"
-      },
-      "note": {
-        "en": "Nine hours of non-stop uptempo hardstyle with Gezellige Uptempo, Revealer, The Dark Horror and more. 18+. Main + Next.",
-        "ru": "Девять часов без остановок аптемпо хардстайла с Gezellige Uptempo, Revealer, The Dark Horror и другими. 18+. Main + Next."
-      },
-      "url": "https://www.013.nl/programma/160082/gezellige-clubtempo-xxl-2026"
-    },
-    {
-      "id": "het-binnenhof-2026-12-12",
-      "title": {
-        "en": "Het Binnenhof: local techno night",
-        "ru": "Het Binnenhof: локальная техно-ночь"
-      },
-      "date": "2026-12-12",
-      "time": "19:00",
-      "end": "03:00",
-      "venue": {
-        "en": "Hall of Fame",
-        "ru": "Hall of Fame"
-      },
-      "city": {
-        "en": "Tilburg",
-        "ru": "Тилбург"
-      },
-      "category": "nightlife",
-      "status": "on-sale",
-      "price": {
-        "en": "€21.75",
-        "ru": "€21.75"
-      },
-      "note": {
-        "en": "Tilburg talent only: UK garage to minimal techno. On The Flo, DJ Gotu, BortX, Kaufmann, Mmoan Alisa. No-camera policy.",
-        "ru": "Только тилбургские таланты: от UK garage до минимал-техно. On The Flo, DJ Gotu, BortX, Kaufmann, Mmoan Alisa. Без камер."
-      },
-      "url": "https://tilburg.com/agenda/het-binnenhof-brengt-techno-met-tilburgse-roots-naar-de-concertzaal/"
-    },
-    {
-      "id": "balkan-moods-bjpo-2026-12-12",
-      "title": {
-        "en": "Balkan Moods by Brabants Youth Project Orchestra",
-        "ru": "Balkan Moods от Брабантского молодёжного проектного оркестра"
-      },
-      "date": "2026-12-12",
-      "time": "20:00",
-      "end": "21:45",
-      "venue": {
-        "en": "Schouwburg & Concertzaal Tilburg",
-        "ru": "Схаубург и концертный зал Тилбурга"
-      },
-      "city": {
-        "en": "Tilburg",
-        "ru": "Тилбург"
-      },
-      "category": "church",
-      "status": "on-sale",
-      "price": {
-        "en": "€22.50",
-        "ru": "€22.50"
-      },
-      "note": {
-        "en": "Over 100 young Brabant musicians under Johan Smeulders. Balkan rhythms with darbuka, davul and more. Youth talent.",
-        "ru": "Более 100 молодых брабантских музыкантов под руководством Йохана Смеулдерса. Балканские ритмы с дарбукой, давулом и другим. Молодёжный талант."
-      },
-      "url": "https://www.schouwburgconcertzaaltilburg.nl/nl/agenda/brabants-jeugd-project-orkest-balkan-moods"
-    },
-    {
-      "id": "wishamalii-2026-12-12",
-      "title": {
-        "en": "Wishamalii",
-        "ru": "Wishamalii"
-      },
-      "date": "2026-12-12",
-      "time": "20:30",
-      "venue": {
-        "en": "Paradox",
-        "ru": "Парадокс"
-      },
-      "city": {
-        "en": "Tilburg",
-        "ru": "Тилбург"
-      },
-      "category": "music",
-      "status": "on-sale",
-      "price": {
-        "en": "€16",
-        "ru": "€16"
-      },
-      "note": {
-        "en": "Nemat Battah (oud, voice), Kari Ikonen (piano with maqam), Abdissa Assefa (percussion). Global jazz from Al-Bahr album.",
-        "ru": "Немат Батта (уд, вокал), Кари Иконен (пианино с макамами), Абдисса Ассефа (перкуссия). Глобальный джаз с альбома Al-Bahr."
-      },
-      "url": "https://www.paradoxtilburg.nl/programma/wishamalii/"
-    },
-    {
-      "id": "kuco-nachtzuster-2026-12-12",
-      "title": {
-        "en": "KUCO album release: Kubus & Cintasoul",
-        "ru": "Релиз альбома KUCO: Kubus & Cintasoul"
-      },
-      "date": "2026-12-12",
-      "time": "19:15",
-      "end": "23:30",
-      "venue": {
-        "en": "De Nachtzuster",
-        "ru": "Де Нахтзустер"
-      },
-      "city": {
-        "en": "Tilburg",
-        "ru": "Тилбург"
-      },
-      "category": "music",
-      "status": "on-sale",
-      "price": {
-        "en": "€10",
-        "ru": "€10"
-      },
-      "note": {
-        "en": "Instrumental hip-hop and electronic live show for joint album KUCO. Opened by deMaas.",
-        "ru": "Инструментальный хип-хоп и электронный лайв для совместного альбома KUCO. Открывает deMaas."
-      },
-      "url": "https://tilburg.com/agenda/club-ambush-bij-de-nachtzuster-2/"
-    },
-    {
-      "id": "hot-stuff-waldolala-2026-12-12",
-      "title": {
-        "en": "HOT STUFF IN WALDOLALA: Donna Summer tribute",
-        "ru": "HOT STUFF IN WALDOLALA: трибьют Donna Summer"
-      },
-      "date": "2026-12-12",
-      "time": "20:00",
-      "end": "22:30",
-      "venue": {
-        "en": "Stadstheater De Boemel",
-        "ru": "Стадстеатер Де Бумел"
-      },
-      "city": {
-        "en": "Tilburg",
-        "ru": "Тилбург"
-      },
-      "category": "theater",
-      "status": "on-sale",
-      "price": {
-        "en": "€20",
-        "ru": "€20"
-      },
-      "note": {
-        "en": "Simone Swift as Donna Summer with Gerard Korthout as Sjef van Oekel. Disco, humor and 70s glamour in Spoorzone.",
-        "ru": "Симона Свифт в роли Donna Summer с Герардом Кортхаутом как Sjef van Oekel. Диско, юмор и глямур 70-х в Спурзоне."
-      },
-      "url": "https://tilburg.com/agenda/hot-stuff-in-waldolala-een-spectaculaire-donna-summer-tribute-theater-show/"
-    },
-    {
-      "id": "meet-the-maker-kerstmarkt-2026-12-12",
-      "title": {
-        "en": "Meet The Maker Christmas Market",
-        "ru": "Рождественский рынок Meet The Maker"
-      },
-      "date": "2026-12-12",
-      "endDate": "2026-12-13",
-      "time": "12:00",
-      "end": "17:00",
-      "venue": {
-        "en": "De Zeven Geitjes",
-        "ru": "Де Зевен Гейтьес"
-      },
-      "city": {
-        "en": "Tilburg",
-        "ru": "Тилбург"
-      },
-      "category": "family",
-      "status": "free",
-      "price": {
-        "en": "Free",
-        "ru": "Бесплатно"
-      },
-      "note": {
-        "en": "Handmade goods, Christmas decorations, food and live music by Brabant makers.",
-        "ru": "Ручная работа, рождественские украшения, еда и живая музыка брабантских мастеров."
-      },
-      "url": "https://infointilburg.com/en/event/meet-the-maker-christmas-market"
-    },
-    {
-      "id": "graphic-xmas-art-market-2026-12-12",
-      "title": {
-        "en": "Graphic X-mas Art Market",
-        "ru": "Graphic X-mas Art Market"
-      },
-      "date": "2026-12-12",
-      "time": "10:00",
-      "end": "17:00",
-      "venue": {
-        "en": "Frederikstraat",
-        "ru": "Фредерикстрат"
-      },
-      "city": {
-        "en": "Tilburg",
-        "ru": "Тилбург"
-      },
-      "category": "family",
-      "status": "free",
-      "price": {
-        "en": "Free",
-        "ru": "Бесплатно"
-      },
-      "note": {
-        "en": "Christmas edition with posters, buttons, tote bags and local illustrators.",
-        "ru": "Рождественское издание с постерами, значками, сумками и местными иллюстраторами."
-      },
-      "url": "https://tilburg.com/agenda/graphic-x-mas-art-market-in-frederikstaat-te-tilburg/"
-    },
-    {
-      "id": "smet-kamermuziek-2026-12-13",
+      "id": "smet-horn-trio-cenakel-2026-12-13",
       "title": {
         "en": "S.M.E.T. Chamber Music: Horn Trio",
-        "ru": "S.M.E.T. Камерная музыка: трио с валторной"
+        "ru": "S.M.E.T. Камерная музыка: Трио с валторной"
       },
       "date": "2026-12-13",
       "time": "12:30",
@@ -258,17 +26,146 @@
       },
       "category": "church",
       "status": "on-sale",
+      "price": {
+        "en": "€18 incl. coffee",
+        "ru": "€18 включая кофе"
+      },
       "note": {
-        "en": "Helder/Hoeben/Van de Laar horn trio. Sunday lunchtime series at Cenakel.",
-        "ru": "Трио с валторной Helder/Hoeben/Van de Laar. Воскресная серия в Сенакеле."
+        "en": "Brahms Op.40, Bartók Romanian Dances, Ligeti Hommage à Brahms with Helder/Hoeben/van de Laar",
+        "ru": "Брамс оп.40, румынские танцы Бартока, Лигети Hommage à Brahms — Хелдер/Хубен/ван де Лаар"
       },
       "url": "https://www.cenakel.nl/agenda/546-s-m-e-t-kamermuziek-21/2026-12-13-12-30"
     },
     {
-      "id": "de-link-blindman-2026-12-15",
+      "id": "skeletje-nieuwe-vorst-2026-12-13",
+      "title": {
+        "en": "Skeletje (5+)",
+        "ru": "Скелетик (5+)"
+      },
+      "date": "2026-12-13",
+      "time": "15:00",
+      "venue": {
+        "en": "De Nieuwe Vorst",
+        "ru": "Де Ньиве Ворст"
+      },
+      "city": {
+        "en": "Tilburg",
+        "ru": "Тилбург"
+      },
+      "category": "theater",
+      "status": "on-sale",
+      "note": {
+        "en": "Maas theater en dans youth performance",
+        "ru": "Детский спектакль Maas theater en dans"
+      },
+      "url": "https://denieuwevorst.nl/programma"
+    },
+    {
+      "id": "voorspeelmoment-piano-factorium-2026-12-13",
+      "title": {
+        "en": "Piano and Keyboard Student Recital",
+        "ru": "Выступление учеников по фортепиано и клавишным"
+      },
+      "date": "2026-12-13",
+      "time": "14:00",
+      "end": "16:00",
+      "venue": {
+        "en": "Factorium",
+        "ru": "Факториум"
+      },
+      "city": {
+        "en": "Tilburg",
+        "ru": "Тилбург"
+      },
+      "category": "church",
+      "status": "free",
+      "note": {
+        "en": "Youth talent recital",
+        "ru": "Выступление молодых талантов"
+      },
+      "url": "https://www.factorium.nl/agenda"
+    },
+    {
+      "id": "beatrice-van-der-poel-paradox-2026-12-13",
+      "title": {
+        "en": "Beatrice van der Poel & Tim Eijmaal: Na De Stilte",
+        "ru": "Беатрисе ван дер Пул и Тим Аймаал: После тишины"
+      },
+      "date": "2026-12-13",
+      "time": "15:00",
+      "venue": {
+        "en": "PaRaDoX",
+        "ru": "PaRaDoX"
+      },
+      "city": {
+        "en": "Tilburg",
+        "ru": "Тилбург"
+      },
+      "category": "music",
+      "status": "on-sale",
+      "price": {
+        "en": "€16",
+        "ru": "€16"
+      },
+      "note": {
+        "en": "Chamber / singer-songwriter / vocal jazz",
+        "ru": "Камерная / сонграйтер / вокальный джаз"
+      },
+      "url": "https://www.paradoxtilburg.nl/"
+    },
+    {
+      "id": "handpan-heal-yourself-zonnelicht-2026-12-13",
+      "title": {
+        "en": "Handpan Concert: Heal Yourself",
+        "ru": "Концерт на хэндпане: Heal Yourself"
+      },
+      "date": "2026-12-13",
+      "time": "14:30",
+      "venue": {
+        "en": "Het Zonnelicht",
+        "ru": "Хет Зоннелихт"
+      },
+      "city": {
+        "en": "Tilburg",
+        "ru": "Тилбург"
+      },
+      "category": "music",
+      "status": "sold-out",
+      "note": {
+        "en": "Public silence concert with Tobias Hamer",
+        "ru": "Публичный концерт тишины с Тобиасом Хамером"
+      },
+      "url": "https://hipsy.nl/event/260637-handpan-concert-heal-yourself"
+    },
+    {
+      "id": "winterparadijs-tilburg-2026-11-20",
+      "title": {
+        "en": "Tilburgs Winterparadijs",
+        "ru": "Тилбургский Винтерпарадейс"
+      },
+      "date": "2026-11-20",
+      "endDate": "2027-01-03",
+      "venue": {
+        "en": "Heuvel",
+        "ru": "Хейвел"
+      },
+      "city": {
+        "en": "Tilburg",
+        "ru": "Тилбург"
+      },
+      "category": "family",
+      "status": "on-sale",
+      "note": {
+        "en": "Illuminated ice rink and Christmas lights in city centre",
+        "ru": "Освещённый каток и рождественские огни в центре города"
+      },
+      "url": "https://www.visit-tilburg.com/events"
+    },
+    {
+      "id": "de-link-blindman-cenakel-2026-12-15",
       "title": {
         "en": "De Link: BL!NDMAN [drums]",
-        "ru": "De Link: BL!NDMAN [барабаны]"
+        "ru": "Де Линк: BL!NDMAN [ударные]"
       },
       "date": "2026-12-15",
       "time": "20:00",
@@ -280,19 +177,19 @@
         "en": "Tilburg",
         "ru": "Тилбург"
       },
-      "category": "music",
+      "category": "church",
       "status": "on-sale",
       "note": {
-        "en": "Flemish percussion quartet with Tilburg composer Anthony Fiumara. Contemporary music Tuesday series.",
-        "ru": "Фламандский перкуссионный квартет с тилбургским композитором Энтони Фиумарой. Современная музыка, вторничная серия."
+        "en": "Flemish percussion quartet with Anthony Fiumara – Echoes of Erasure",
+        "ru": "Фламандский ударный квартет с Энтони Фиюмара – Echoes of Erasure"
       },
       "url": "https://www.cenakel.nl/agenda/560-de-link-64/2026-12-15-20-00"
     },
     {
-      "id": "betoverende-pianisten-2026-12-20",
+      "id": "betoverende-pianisten-scholtes-janssens-2026-12-20",
       "title": {
         "en": "Enchanting Pianists: Scholtes & Janssens",
-        "ru": "Завораживающие пианисты: Шолтес и Янссенс"
+        "ru": "Волшебные пианисты: Шолтес и Янссенс"
       },
       "date": "2026-12-20",
       "time": "16:00",
@@ -307,42 +204,14 @@
       "category": "church",
       "status": "on-sale",
       "price": {
-        "en": "from €10",
-        "ru": "от €10"
+        "en": "€25",
+        "ru": "€25"
       },
       "note": {
-        "en": "Piano duo Lestari Scholtes & Gwylim Janssens: Debussy, Rimsky-Korsakov, Bach, Tchaikovsky Nutcracker.",
-        "ru": "Фортепианный дуэт Лестари Шолтес и Гвилим Янссенс: Дебюсси, Римский-Корсаков, Бах, Щелкунчик Чайковского."
+        "en": "Debussy, Rimsky-Korsakov, Bach, Tchaikovsky Nutcracker Suite",
+        "ru": "Дебюсси, Римский-Корсаков, Бах, Сюита щелкунчика Чайковского"
       },
-      "url": "https://www.cenakel.nl/agenda/552-betoverende-pianisten-21/2026-12-20-16-00"
-    },
-    {
-      "id": "orgel-waalwijk-2026-12-12",
-      "title": {
-        "en": "Organ concert with brass ensemble",
-        "ru": "Органный концерт с медным ансамблем"
-      },
-      "date": "2026-12-12",
-      "time": "15:45",
-      "venue": {
-        "en": "Sint Jan de Doperkerk",
-        "ru": "Церковь Св. Иоанна Крестителя"
-      },
-      "city": {
-        "en": "Waalwijk",
-        "ru": "Ваалвейк"
-      },
-      "category": "church",
-      "status": "free",
-      "price": {
-        "en": "Free (voluntary)",
-        "ru": "Бесплатно (добровольно)"
-      },
-      "note": {
-        "en": "Ben de Rooij organ with Stuiver brass ensemble from Breda. Dukas, Gabrieli, Bach and more.",
-        "ru": "Орган Бена де Руй с медным ансамблем Stuiver из Бреды. Дюка, Габриели, Бах и другое."
-      },
-      "url": "https://www.brabantorgel.nl/concertagenda/"
+      "url": "https://www.cenakel.nl/agenda/552-betoverende-pianisten-21"
     }
   ]
 }
