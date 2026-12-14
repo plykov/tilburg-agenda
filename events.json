@@ -1,291 +1,93 @@
 {
   "schema": "tilburg.agenda.v1",
-  "deliveryId": "c50c8e0b-60db-43fc-b7f1-877b2a62c49f",
-  "generatedAt": "2026-12-13T08:07:00+01:00",
+  "deliveryId": "b59aeda5-99df-4256-b6d6-80ea09d582dd",
+  "generatedAt": "2026-12-14T08:09:00+01:00",
   "source": "Grok daily automation 08:00 Amsterdam",
   "headline": {
-    "en": "Sunday chamber music at Het Cenakel and rock at 013, with Christmas markets and youth theater",
-    "ru": "Воскресная камерная музыка в Хет Сенакел и рок в 013, с рождественскими ярмарками и детским театром"
+    "en": "Quiet Monday with free Rockacademie showcase at Paradox and free mourning-and-celebrating program at the Schouwburg; winter vibes continue.",
+    "ru": "Спокойный понедельник с бесплатным показом Rockacademie в Paradox и бесплатной программой «Скорбь и празднование» в Схаубурге; зимняя атмосфера продолжается."
   },
   "events": [
     {
-      "id": "smet-horn-trio-cenakel-2026-12-13",
+      "id": "performing-night-paradox-2026-12-14",
       "title": {
-        "en": "S.M.E.T. Chamber Music: Horn Trio (Brahms, Bartók, Ligeti)",
-        "ru": "S.M.E.T. Камерная музыка: Трио для валторны (Брамс, Барток, Лигети)"
+        "en": "Performing Night #1: Rockacademie First-Years",
+        "ru": "Performing Night #1: первокурсники Rockacademie"
       },
-      "date": "2026-12-13",
-      "time": "12:30",
+      "date": "2026-12-14",
+      "time": "19:00",
       "venue": {
-        "en": "Het Cenakel",
-        "ru": "Хет Сенакел"
+        "en": "Paradox",
+        "ru": "Paradox"
       },
       "city": {
         "en": "Tilburg",
         "ru": "Тилбург"
       },
-      "category": "church",
-      "status": "on-sale",
+      "category": "music",
+      "status": "free",
       "price": {
-        "en": "€18 (incl. coffee/tea)",
-        "ru": "€18 (включая кофе/чай)"
+        "en": "Free",
+        "ru": "Бесплатно"
       },
       "note": {
-        "en": "Myrthe Helder violin, Peter Hoeben horn, Frank van de Laar piano. Brahms Trio Op.40, Bartók Romanian Dances, Ligeti Hommage à Brahms.",
-        "ru": "Мирте Хелдер скрипка, Петер Хубен валторна, Франк ван де Лаар фортепиано. Трио Брамса Op.40, Румынские танцы Бартока, Лигети Hommage à Brahms."
+        "en": "First-year Rockacademie students showcase hiphop, singer-songwriter, soul & pop. Doors 18:30.",
+        "ru": "Первокурсники Rockacademie показывают хип-хоп, singer-songwriter, soul & pop. Двери в 18:30."
       },
-      "url": "https://www.cenakel.nl/agenda/546-s-m-e-t-kamermuziek-21/2026-12-13-12-30"
+      "url": "https://www.paradoxtilburg.nl/agenda/"
     },
     {
-      "id": "skeletje-nieuwe-vorst-2026-12-13",
+      "id": "rouwen-en-vieren-schouwburg-2026-12-14",
       "title": {
-        "en": "Little Skeleton (5+)",
-        "ru": "Скелетик (5+)"
+        "en": "Mourning and Celebrating Tilburg",
+        "ru": "Скорбь и празднование Тилбурга"
       },
-      "date": "2026-12-13",
-      "time": "15:00",
+      "date": "2026-12-14",
+      "time": "12:00",
       "venue": {
-        "en": "De Nieuwe Vorst",
-        "ru": "Де Ньюве Ворст"
+        "en": "Schouwburg & Concertzaal Tilburg",
+        "ru": "Схаубург и концертный зал Тилбурга"
       },
       "city": {
         "en": "Tilburg",
         "ru": "Тилбург"
       },
       "category": "theater",
-      "status": "on-sale",
-      "note": {
-        "en": "Youth theater and dance by Maas theater en dans | Grote Mensen.",
-        "ru": "Детский театр и танец от Maas theater en dans | Grote Mensen."
-      },
-      "url": "https://denieuwevorst.nl/programma"
-    },
-    {
-      "id": "voorspeelmoment-factorium-2026-12-13",
-      "title": {
-        "en": "Student Recital: Piano and Keyboard Students",
-        "ru": "Ученический концерт: ученики фортепиано и клавишных"
-      },
-      "date": "2026-12-13",
-      "time": "14:00",
-      "end": "16:00",
-      "venue": {
-        "en": "Factorium",
-        "ru": "Факториум"
-      },
-      "city": {
-        "en": "Tilburg",
-        "ru": "Тилбург"
-      },
-      "category": "church",
       "status": "free",
       "price": {
         "en": "Free",
         "ru": "Бесплатно"
       },
       "note": {
-        "en": "Students showcase what they have learned.",
-        "ru": "Ученики демонстрируют то, чему научились."
+        "en": "Tim Hobbelman, Karin Laureijssen & Janine Cloosterman. Free, no reservation needed. Ongoing daily.",
+        "ru": "Тим Хоббелман, Карин Лаурейссен и Янин Клоостерман. Бесплатно, бронирование не нужно. Ежедневно."
       },
-      "url": "https://www.factorium.nl/agenda"
+      "url": "https://www.schouwburgconcertzaaltilburg.nl/nl/agenda/rouwen-en-vieren-tilburg"
     },
     {
-      "id": "beatrice-van-der-poel-paradox-2026-12-13",
+      "id": "brandpunt-pubquiz-2026-12-14",
       "title": {
-        "en": "Beatrice van der Poel & Tim Eijmaal: After the Silence",
-        "ru": "Беатрис ван дер Пул и Тим Эймаал: После тишины"
+        "en": "Brandpunt Pubquiz",
+        "ru": "Пабквиз Brandpunt"
       },
-      "date": "2026-12-13",
-      "time": "15:00",
-      "venue": {
-        "en": "Paradox",
-        "ru": "Парадокс"
-      },
-      "city": {
-        "en": "Tilburg",
-        "ru": "Тилбург"
-      },
-      "category": "music",
-      "status": "on-sale",
-      "price": {
-        "en": "€16",
-        "ru": "€16"
-      },
-      "note": {
-        "en": "Theater concert mixing blues, soul, folk and chansons; new Dutch album 'Na De Stilte'.",
-        "ru": "Театральный концерт с блюзом, соулом, фолком и шансоном; новый голландский альбом 'Na De Stilte'."
-      },
-      "url": "https://www.paradoxtilburg.nl/"
-    },
-    {
-      "id": "handpan-zonnelicht-2026-12-13",
-      "title": {
-        "en": "Handpan Concert: Heal Yourself",
-        "ru": "Концерт на ханг-драме: Исцели себя"
-      },
-      "date": "2026-12-13",
-      "time": "15:00",
-      "venue": {
-        "en": "Meditatiehuis Het Zonnelicht",
-        "ru": "Медитационный дом Хет Зоннелихт"
-      },
-      "city": {
-        "en": "Tilburg",
-        "ru": "Тилбург"
-      },
-      "category": "music",
-      "status": "sold-out",
-      "price": {
-        "en": "Sold out (€18.80)",
-        "ru": "Распродано (€18.80)"
-      },
-      "note": {
-        "en": "Silent handpan concert with Tobias and guest singer Isabelle Hamer. Via HipSy.",
-        "ru": "Тихий концерт на ханг-драме с Тобиасом и гостевой певицей Изабель Хамер. Через HipSy."
-      },
-      "url": "https://hipsy.nl/event/260637-handpan-concert-heal-yourself"
-    },
-    {
-      "id": "green-lung-013-2026-12-13",
-      "title": {
-        "en": "Green Lung with High On Fire and Gnome",
-        "ru": "Green Lung с High On Fire и Gnome"
-      },
-      "date": "2026-12-13",
-      "time": "19:00",
-      "venue": {
-        "en": "013",
-        "ru": "013"
-      },
-      "city": {
-        "en": "Tilburg",
-        "ru": "Тилбург"
-      },
-      "category": "music",
-      "status": "on-sale",
-      "price": {
-        "en": "€37.30",
-        "ru": "€37.30"
-      },
-      "note": {
-        "en": "Heavy rock / stoner metal; only NL show. Doors 18:00.",
-        "ru": "Тяжёлый рок / стоунер-метал; единственное шоу в Нидерландах. Двери в 18:00."
-      },
-      "url": "https://www.013.nl/programma/132513/green-lung"
-    },
-    {
-      "id": "moving-pictures-013-2026-12-13",
-      "title": {
-        "en": "Moving Pictures: Celebrating 50th Anniversary of 2112",
-        "ru": "Moving Pictures: 50-летие 2112"
-      },
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "time": "20:00",
+      "end": "23:00",
       "venue": {
-        "en": "013",
-        "ru": "013"
+        "en": "Café Brandpunt",
+        "ru": "Кафе Brandpunt"
       },
       "city": {
         "en": "Tilburg",
         "ru": "Тилбург"
       },
-      "category": "music",
+      "category": "nightlife",
       "status": "on-sale",
-      "price": {
-        "en": "€25",
-        "ru": "€25"
-      },
       "note": {
-        "en": "Rush tribute band performing the full 2112 suite plus classics.",
-        "ru": "Трибьют-группа Rush, исполняющая полную сюиту 2112 и классику."
+        "en": "Weekly pub quiz.",
+        "ru": "Еженедельный пабквиз."
       },
-      "url": "https://www.013.nl/programma/125403/moving-pictures"
-    },
-    {
-      "id": "widowspeak-hall-of-fame-2026-12-13",
-      "title": {
-        "en": "Widowspeak with John Andrews & The Yawns",
-        "ru": "Widowspeak с John Andrews & The Yawns"
-      },
-      "date": "2026-12-13",
-      "time": "20:30",
-      "venue": {
-        "en": "Hall of Fame (013)",
-        "ru": "Hall of Fame (013)"
-      },
-      "city": {
-        "en": "Tilburg",
-        "ru": "Тилбург"
-      },
-      "category": "music",
-      "status": "on-sale",
-      "price": {
-        "en": "€18.30",
-        "ru": "€18.30"
-      },
-      "note": {
-        "en": "Dream-pop and indie-rock. Organized with Hall of Fame.",
-        "ru": "Дрим-поп и инди-рок. Организовано с Hall of Fame."
-      },
-      "url": "https://www.013.nl/en/events/128421/widowspeak"
-    },
-    {
-      "id": "tve-kerstconcert-schalm-2026-12-13",
-      "title": {
-        "en": "Tilburg Vocal Ensemble Christmas Concert",
-        "ru": "Рождественский концерт Тилбургского вокального ансамбля"
-      },
-      "date": "2026-12-13",
-      "time": "14:00",
-      "end": "16:00",
-      "venue": {
-        "en": "Cultureel Centrum De Schalm",
-        "ru": "Культурный центр Де Схалм"
-      },
-      "city": {
-        "en": "Berkel-Enschot",
-        "ru": "Беркел-Энсхот"
-      },
-      "category": "church",
-      "status": "on-sale",
-      "price": {
-        "en": "€10 (free under 18)",
-        "ru": "€10 (бесплатно до 18 лет)"
-      },
-      "note": {
-        "en": "Chamber choir Christmas concert focused on Chants de Noël.",
-        "ru": "Рождественский концерт камерного хора, посвящённый Chants de Noël."
-      },
-      "url": "https://www.eventbrite.nl/e/tickets-tilburgs-vocaal-ensemble-kerstconcert-1991187634817"
-    },
-    {
-      "id": "kei-knusse-kerstmarkt-2026-12-13",
-      "title": {
-        "en": "Kei Knusse Christmas Market",
-        "ru": "Уютная рождественская ярмарка Kei Knusse"
-      },
-      "date": "2026-12-13",
-      "time": "12:00",
-      "end": "18:00",
-      "venue": {
-        "en": "Giardino d’Italia / Reeshofplein",
-        "ru": "Джардино д’Италия / Реесхофплейн"
-      },
-      "city": {
-        "en": "Tilburg",
-        "ru": "Тилбург"
-      },
-      "category": "family",
-      "status": "free",
-      "price": {
-        "en": "Free",
-        "ru": "Бесплатно"
-      },
-      "note": {
-        "en": "Local craftspeople, handmade gifts, festive music and treats.",
-        "ru": "Местные ремесленники, handmade подарки, праздничная музыка и угощения."
-      },
-      "url": "https://infointilburg.com/en/event/kei-knusse-christmas-market"
+      "url": "https://tilburg.com/agenda-tilburg/"
     },
     {
       "id": "de-link-blindman-cenakel-2026-12-15",
@@ -297,7 +99,7 @@
       "time": "20:00",
       "venue": {
         "en": "Het Cenakel",
-        "ru": "Хет Сенакел"
+        "ru": "Het Cenakel"
       },
       "city": {
         "en": "Tilburg",
@@ -306,10 +108,174 @@
       "category": "music",
       "status": "on-sale",
       "note": {
-        "en": "Flemish percussion quartet with Anthony Fiumara: Echoes of Erasure.",
-        "ru": "Фламандский перкуссионный квартет с Энтони Фиумарой: Echoes of Erasure."
+        "en": "Flemish percussion quartet with Anthony Fiumara on Echoes of Erasure (transience theme).",
+        "ru": "Фламандский перкуссионный квартет с Энтони Фиумарой на тему бренности Echoes of Erasure."
       },
       "url": "https://www.cenakel.nl/agenda/560-de-link-64/2026-12-15-20-00"
+    },
+    {
+      "id": "jazzsessie-paradox-2026-12-15",
+      "title": {
+        "en": "Jazz Session led by Bumjun Yim (piano & keyboard)",
+        "ru": "Джаз-сессия под руководством Bumjun Yim (фортепиано и клавишные)"
+      },
+      "date": "2026-12-15",
+      "time": "20:30",
+      "venue": {
+        "en": "Paradox",
+        "ru": "Paradox"
+      },
+      "city": {
+        "en": "Tilburg",
+        "ru": "Тилбург"
+      },
+      "category": "music",
+      "status": "free",
+      "price": {
+        "en": "Free",
+        "ru": "Бесплатно"
+      },
+      "note": {
+        "en": "Funk & jazzrock / modern creative. Doors 19:30.",
+        "ru": "Funk & jazzrock / modern creative. Двери в 19:30."
+      },
+      "url": "https://www.paradoxtilburg.nl/agenda/"
+    },
+    {
+      "id": "quiz-m-013-2026-12-15",
+      "title": {
+        "en": "Quiz'm - Top 2000 Edition",
+        "ru": "Quiz'm - издание Top 2000"
+      },
+      "date": "2026-12-15",
+      "venue": {
+        "en": "013",
+        "ru": "013"
+      },
+      "city": {
+        "en": "Tilburg",
+        "ru": "Тилбург"
+      },
+      "category": "nightlife",
+      "status": "sold-out",
+      "price": {
+        "en": "Sold out",
+        "ru": "Распродано"
+      },
+      "note": {
+        "en": "Year-end quiz on 'De Lijst der Lijsten'.",
+        "ru": "Новогодняя викторина по 'Списку списков'."
+      },
+      "url": "https://www.013.nl/"
+    },
+    {
+      "id": "fusion-fest-conservatorium-2026-12-16",
+      "title": {
+        "en": "Fusion Fest 2026 at Conservatorium Tilburg",
+        "ru": "Fusion Fest 2026 в Conservatorium Tilburg"
+      },
+      "date": "2026-12-16",
+      "time": "15:00",
+      "end": "22:00",
+      "venue": {
+        "en": "Conservatorium Tilburg / Fontys Academy of the Arts",
+        "ru": "Conservatorium Tilburg / Fontys Academy of the Arts"
+      },
+      "city": {
+        "en": "Tilburg",
+        "ru": "Тилбург"
+      },
+      "category": "music",
+      "status": "free",
+      "price": {
+        "en": "Free",
+        "ru": "Бесплатно"
+      },
+      "note": {
+        "en": "Young musicians from Young Musicians Academy, classical prep, bachelor/master and Rockacademie. Separate ticket for Winterreise. Ends with Bigband.",
+        "ru": "Молодые музыканты Young Musicians Academy, классической подготовки, bachelor/master и Rockacademie. Отдельный билет на Winterreise. Завершается Bigband."
+      },
+      "url": "https://tilburg.com/agenda/fusion-fest-2026-bij-conservatorium-tilburg/"
+    },
+    {
+      "id": "accept-013-2026-12-16",
+      "title": {
+        "en": "Accept: 50th Anniversary Tour",
+        "ru": "Accept: тур к 50-летию"
+      },
+      "date": "2026-12-16",
+      "venue": {
+        "en": "013",
+        "ru": "013"
+      },
+      "city": {
+        "en": "Tilburg",
+        "ru": "Тилбург"
+      },
+      "category": "music",
+      "status": "on-sale",
+      "note": {
+        "en": "German metal legends; only NL show.",
+        "ru": "Немецкие metal-легенды; единственное шоу в Нидерландах."
+      },
+      "url": "https://www.013.nl/"
+    },
+    {
+      "id": "clean-petes-kerstshow-013-2026-12-16",
+      "title": {
+        "en": "Clean Pete's Christmas Show",
+        "ru": "Рождественское шоу Clean Pete"
+      },
+      "date": "2026-12-16",
+      "time": "20:00",
+      "venue": {
+        "en": "013",
+        "ru": "013"
+      },
+      "city": {
+        "en": "Tilburg",
+        "ru": "Тилбург"
+      },
+      "category": "music",
+      "status": "on-sale",
+      "price": {
+        "en": "€29.80",
+        "ru": "€29.80"
+      },
+      "note": {
+        "en": "With guests including Elmer, Remy van Kesteren and others.",
+        "ru": "С гостями, включая Elmer, Remy van Kesteren и другими."
+      },
+      "url": "https://www.013.nl/en/events/124497/clean-petes-kerstshow"
+    },
+    {
+      "id": "kerstconcert-heuvelse-kerk-2026-12-19",
+      "title": {
+        "en": "Christmas Concert in the Heuvelse Church",
+        "ru": "Рождественский концерт в Хейвельсе керк"
+      },
+      "date": "2026-12-19",
+      "time": "19:30",
+      "end": "21:15",
+      "venue": {
+        "en": "Heuvelse Kerk (St. Josephkerk)",
+        "ru": "Хейвельсе керк (St. Josephkerk)"
+      },
+      "city": {
+        "en": "Tilburg",
+        "ru": "Тилбург"
+      },
+      "category": "church",
+      "status": "free",
+      "price": {
+        "en": "Free",
+        "ru": "Бесплатно"
+      },
+      "note": {
+        "en": "Youth choir Uit der kinderen mond and Christelijk Orkest Euphonia Talenta. Communal singing and talk.",
+        "ru": "Детский хор Uit der kinderen mond и Christelijk Orkest Euphonia Talenta. Совместное пение и речь."
+      },
+      "url": "https://tilburg.com/agenda/kerstconcert-in-de-heuvelse-kerk/"
     },
     {
       "id": "betoverende-pianisten-scholtes-janssens-2026-12-20",
@@ -318,9 +284,10 @@
         "ru": "Очаровательные пианисты: фортепианный дуэт Схолтес и Янссенс"
       },
       "date": "2026-12-20",
+      "time": "16:00",
       "venue": {
         "en": "Het Cenakel",
-        "ru": "Хет Сенакел"
+        "ru": "Het Cenakel"
       },
       "city": {
         "en": "Tilburg",
@@ -328,7 +295,35 @@
       },
       "category": "church",
       "status": "on-sale",
+      "note": {
+        "en": "Lestari Scholtes and Gwylim Janssens: Debussy, Rimsky-Korsakov, Bach, Tchaikovsky.",
+        "ru": "Лестари Схолтес и Гвилим Янссенс: Дебюсси, Римский-Корсаков, Бах, Чайковский."
+      },
       "url": "https://www.cenakel.nl/agenda"
+    },
+    {
+      "id": "winterparadijs-heuvel-2026-12-14",
+      "title": {
+        "en": "Tilburg Winter Paradise (ice rink)",
+        "ru": "Зимний рай Тилбурга (каток)"
+      },
+      "date": "2026-12-14",
+      "endDate": "2027-01-03",
+      "venue": {
+        "en": "De Heuvel",
+        "ru": "De Heuvel"
+      },
+      "city": {
+        "en": "Tilburg",
+        "ru": "Тилбург"
+      },
+      "category": "family",
+      "status": "on-sale",
+      "note": {
+        "en": "Indoor and outdoor ice rinks plus winter pavilion, open until 3 January.",
+        "ru": "Крытый и открытый катки плюс зимний павильон, до 3 января."
+      },
+      "url": "https://www.tilburg.nl/ondernemers/evenementen/evenementenkalender-2026/"
     }
   ]
 }
