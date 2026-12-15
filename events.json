@@ -1,49 +1,50 @@
 {
   "schema": "tilburg.agenda.v1",
-  "deliveryId": "b59aeda5-99df-4256-b6d6-80ea09d582dd",
-  "generatedAt": "2026-12-14T08:09:00+01:00",
+  "deliveryId": "28333058-7190-4303-b03f-ddeca925df46",
+  "generatedAt": "2026-12-15T08:08:00+01:00",
   "source": "Grok daily automation 08:00 Amsterdam",
   "headline": {
-    "en": "Quiet Monday with free Rockacademie showcase at Paradox and free mourning-and-celebrating program at the Schouwburg; winter vibes continue.",
-    "ru": "Спокойный понедельник с бесплатным показом Rockacademie в Paradox и бесплатной программой «Скорбь и празднование» в Схаубурге; зимняя атмосфера продолжается."
+    "en": "Sold-out Top 2000 quiz at 013, BL!NDMAN percussion premiere at Het Cenakel, and Ghosts dance at Schouwburg mark a busy Tuesday in Tilburg.",
+    "ru": "Распроданная викторина Top 2000 в 013, премьера перкуссии BL!NDMAN в Het Cenakel и танец Ghosts в Схаубурге отмечают насыщенный вторник в Тилбурге."
   },
   "events": [
     {
-      "id": "performing-night-paradox-2026-12-14",
+      "id": "blndman-drums-cenakel-2026-12-15",
       "title": {
-        "en": "Performing Night #1: Rockacademie First-Years",
-        "ru": "Performing Night #1: первокурсники Rockacademie"
+        "en": "BL!NDMAN [drums]: Echoes of Erasure",
+        "ru": "BL!NDMAN [drums]: Echoes of Erasure"
       },
-      "date": "2026-12-14",
-      "time": "19:00",
+      "date": "2026-12-15",
+      "time": "20:00",
       "venue": {
-        "en": "Paradox",
-        "ru": "Paradox"
+        "en": "Het Cenakel / De Link",
+        "ru": "Het Cenakel / De Link"
       },
       "city": {
         "en": "Tilburg",
         "ru": "Тилбург"
       },
-      "category": "music",
-      "status": "free",
+      "category": "church",
+      "status": "on-sale",
       "price": {
-        "en": "Free",
-        "ru": "Бесплатно"
+        "en": "from €18",
+        "ru": "от €18"
       },
       "note": {
-        "en": "First-year Rockacademie students showcase hiphop, singer-songwriter, soul & pop. Doors 18:30.",
-        "ru": "Первокурсники Rockacademie показывают хип-хоп, singer-songwriter, soul & pop. Двери в 18:30."
+        "en": "World premiere of Anthony Fiumara's auditory meditation with Belgian percussion quartet in the chapel.",
+        "ru": "Мировая премьера аудиальной медитации Энтони Фиумары с бельгийским перкуссионным квартетом в капелле."
       },
-      "url": "https://www.paradoxtilburg.nl/agenda/"
+      "url": "https://delink.nl/concert/blindman-drums/"
     },
     {
-      "id": "rouwen-en-vieren-schouwburg-2026-12-14",
+      "id": "ghosts-schouwburg-2026-12-15",
       "title": {
-        "en": "Mourning and Celebrating Tilburg",
-        "ru": "Скорбь и празднование Тилбурга"
+        "en": "Ghosts",
+        "ru": "Ghosts"
       },
-      "date": "2026-12-14",
-      "time": "12:00",
+      "date": "2026-12-15",
+      "time": "20:15",
+      "end": "21:15",
       "venue": {
         "en": "Schouwburg & Concertzaal Tilburg",
         "ru": "Схаубург и концертный зал Тилбурга"
@@ -53,71 +54,51 @@
         "ru": "Тилбург"
       },
       "category": "theater",
-      "status": "free",
-      "price": {
-        "en": "Free",
-        "ru": "Бесплатно"
-      },
-      "note": {
-        "en": "Tim Hobbelman, Karin Laureijssen & Janine Cloosterman. Free, no reservation needed. Ongoing daily.",
-        "ru": "Тим Хоббелман, Карин Лаурейссен и Янин Клоостерман. Бесплатно, бронирование не нужно. Ежедневно."
-      },
-      "url": "https://www.schouwburgconcertzaaltilburg.nl/nl/agenda/rouwen-en-vieren-tilburg"
-    },
-    {
-      "id": "brandpunt-pubquiz-2026-12-14",
-      "title": {
-        "en": "Brandpunt Pubquiz",
-        "ru": "Пабквиз Brandpunt"
-      },
-      "date": "2026-12-14",
-      "time": "20:00",
-      "end": "23:00",
-      "venue": {
-        "en": "Café Brandpunt",
-        "ru": "Кафе Brandpunt"
-      },
-      "city": {
-        "en": "Tilburg",
-        "ru": "Тилбург"
-      },
-      "category": "nightlife",
       "status": "on-sale",
-      "note": {
-        "en": "Weekly pub quiz.",
-        "ru": "Еженедельный пабквиз."
+      "price": {
+        "en": "€27.50",
+        "ru": "€27,50"
       },
-      "url": "https://tilburg.com/agenda-tilburg/"
+      "note": {
+        "en": "New co-production by Zero Dance Theatre and Amsterdam Andalusian Orchestra exploring ritual and memory.",
+        "ru": "Новая совместная постановка Zero Dance Theatre и Амстердамского андалузского оркестра о ритуале и памяти."
+      },
+      "url": "https://www.schouwburgconcertzaaltilburg.nl/nl/agenda/ghosts-zero-dance-theatre-aao"
     },
     {
-      "id": "de-link-blindman-cenakel-2026-12-15",
+      "id": "quizm-top2000-013-2026-12-15",
       "title": {
-        "en": "De Link: BL!NDMAN (drums)",
-        "ru": "Де Линк: BL!NDMAN (барабаны)"
+        "en": "Quiz'm - Top 2000 Edition",
+        "ru": "Quiz'm - издание Top 2000"
       },
       "date": "2026-12-15",
       "time": "20:00",
+      "end": "23:00",
       "venue": {
-        "en": "Het Cenakel",
-        "ru": "Het Cenakel"
+        "en": "013",
+        "ru": "013"
       },
       "city": {
         "en": "Tilburg",
         "ru": "Тилбург"
       },
       "category": "music",
-      "status": "on-sale",
-      "note": {
-        "en": "Flemish percussion quartet with Anthony Fiumara on Echoes of Erasure (transience theme).",
-        "ru": "Фламандский перкуссионный квартет с Энтони Фиумарой на тему бренности Echoes of Erasure."
+      "status": "sold-out",
+      "price": {
+        "en": "Sold out",
+        "ru": "Распродано"
       },
-      "url": "https://www.cenakel.nl/agenda/560-de-link-64/2026-12-15-20-00"
+      "note": {
+        "en": "Music quiz focused on the Top 2000; one ticket covers a team of four.",
+        "ru": "Музыкальная викторина по Top 2000; один билет на команду из четырёх."
+      },
+      "url": "https://www.013.nl/en/events/156627/quizm-top-2000-editie"
     },
     {
       "id": "jazzsessie-paradox-2026-12-15",
       "title": {
-        "en": "Jazz Session led by Bumjun Yim (piano & keyboard)",
-        "ru": "Джаз-сессия под руководством Bumjun Yim (фортепиано и клавишные)"
+        "en": "Jazz Session led by Bumjun Yim",
+        "ru": "Джазовая сессия под руководством Бумджуна Има"
       },
       "date": "2026-12-15",
       "time": "20:30",
@@ -136,50 +117,47 @@
         "ru": "Бесплатно"
       },
       "note": {
-        "en": "Funk & jazzrock / modern creative. Doors 19:30.",
-        "ru": "Funk & jazzrock / modern creative. Двери в 19:30."
+        "en": "Weekly free jazz session opening with Bumjun Yim on piano and keyboard, then open jam.",
+        "ru": "Еженедельная бесплатная джазовая сессия с открытием Бумджуна Има на фортепиано и клавишах, затем открытый джем."
       },
       "url": "https://www.paradoxtilburg.nl/agenda/"
     },
     {
-      "id": "quiz-m-013-2026-12-15",
+      "id": "swiping-right-schouwburg-2026-12-15",
       "title": {
-        "en": "Quiz'm - Top 2000 Edition",
-        "ru": "Quiz'm - издание Top 2000"
+        "en": "Swiping Right",
+        "ru": "Swiping Right"
       },
       "date": "2026-12-15",
+      "time": "20:30",
       "venue": {
-        "en": "013",
-        "ru": "013"
+        "en": "Schouwburg & Concertzaal Tilburg (Studio)",
+        "ru": "Схаубург и концертный зал Тилбурга (Студия)"
       },
       "city": {
         "en": "Tilburg",
         "ru": "Тилбург"
       },
-      "category": "nightlife",
-      "status": "sold-out",
-      "price": {
-        "en": "Sold out",
-        "ru": "Распродано"
-      },
+      "category": "theater",
+      "status": "on-sale",
       "note": {
-        "en": "Year-end quiz on 'De Lijst der Lijsten'.",
-        "ru": "Новогодняя викторина по 'Списку списков'."
+        "en": "Sophie Anna Veelenturf | BERLIN performance in the intimate Studio.",
+        "ru": "Выступление Sophie Anna Veelenturf | BERLIN в интимной Студии."
       },
-      "url": "https://www.013.nl/"
+      "url": "https://www.schouwburgconcertzaaltilburg.nl/nl/agenda/swiping-right-sophie-anna-veelenturf-berlin"
     },
     {
       "id": "fusion-fest-conservatorium-2026-12-16",
       "title": {
-        "en": "Fusion Fest 2026 at Conservatorium Tilburg",
-        "ru": "Fusion Fest 2026 в Conservatorium Tilburg"
+        "en": "Fusion Fest 2026",
+        "ru": "Fusion Fest 2026"
       },
       "date": "2026-12-16",
       "time": "15:00",
       "end": "22:00",
       "venue": {
-        "en": "Conservatorium Tilburg / Fontys Academy of the Arts",
-        "ru": "Conservatorium Tilburg / Fontys Academy of the Arts"
+        "en": "Conservatorium Tilburg",
+        "ru": "Консерватория Тилбурга"
       },
       "city": {
         "en": "Tilburg",
@@ -192,16 +170,16 @@
         "ru": "Бесплатно"
       },
       "note": {
-        "en": "Young musicians from Young Musicians Academy, classical prep, bachelor/master and Rockacademie. Separate ticket for Winterreise. Ends with Bigband.",
-        "ru": "Молодые музыканты Young Musicians Academy, классической подготовки, bachelor/master и Rockacademie. Отдельный билет на Winterreise. Завершается Bigband."
+        "en": "Young musicians from Fontys and Rockacademie; separate ticket for Winterreise opera adaptation.",
+        "ru": "Молодые музыканты Fontys и Rockacademie; отдельный билет на оперную адаптацию Winterreise."
       },
       "url": "https://tilburg.com/agenda/fusion-fest-2026-bij-conservatorium-tilburg/"
     },
     {
       "id": "accept-013-2026-12-16",
       "title": {
-        "en": "Accept: 50th Anniversary Tour",
-        "ru": "Accept: тур к 50-летию"
+        "en": "Accept - 50th Anniversary Tour",
+        "ru": "Accept - тур к 50-летию"
       },
       "date": "2026-12-16",
       "venue": {
@@ -215,73 +193,16 @@
       "category": "music",
       "status": "on-sale",
       "note": {
-        "en": "German metal legends; only NL show.",
-        "ru": "Немецкие metal-легенды; единственное шоу в Нидерландах."
+        "en": "German metal legends, sole Netherlands show of the anniversary tour.",
+        "ru": "Немецкие метал-легенды, единственное шоу в Нидерландах в рамках юбилейного тура."
       },
       "url": "https://www.013.nl/"
     },
     {
-      "id": "clean-petes-kerstshow-013-2026-12-16",
+      "id": "betoverende-pianisten-cenakel-2026-12-20",
       "title": {
-        "en": "Clean Pete's Christmas Show",
-        "ru": "Рождественское шоу Clean Pete"
-      },
-      "date": "2026-12-16",
-      "time": "20:00",
-      "venue": {
-        "en": "013",
-        "ru": "013"
-      },
-      "city": {
-        "en": "Tilburg",
-        "ru": "Тилбург"
-      },
-      "category": "music",
-      "status": "on-sale",
-      "price": {
-        "en": "€29.80",
-        "ru": "€29.80"
-      },
-      "note": {
-        "en": "With guests including Elmer, Remy van Kesteren and others.",
-        "ru": "С гостями, включая Elmer, Remy van Kesteren и другими."
-      },
-      "url": "https://www.013.nl/en/events/124497/clean-petes-kerstshow"
-    },
-    {
-      "id": "kerstconcert-heuvelse-kerk-2026-12-19",
-      "title": {
-        "en": "Christmas Concert in the Heuvelse Church",
-        "ru": "Рождественский концерт в Хейвельсе керк"
-      },
-      "date": "2026-12-19",
-      "time": "19:30",
-      "end": "21:15",
-      "venue": {
-        "en": "Heuvelse Kerk (St. Josephkerk)",
-        "ru": "Хейвельсе керк (St. Josephkerk)"
-      },
-      "city": {
-        "en": "Tilburg",
-        "ru": "Тилбург"
-      },
-      "category": "church",
-      "status": "free",
-      "price": {
-        "en": "Free",
-        "ru": "Бесплатно"
-      },
-      "note": {
-        "en": "Youth choir Uit der kinderen mond and Christelijk Orkest Euphonia Talenta. Communal singing and talk.",
-        "ru": "Детский хор Uit der kinderen mond и Christelijk Orkest Euphonia Talenta. Совместное пение и речь."
-      },
-      "url": "https://tilburg.com/agenda/kerstconcert-in-de-heuvelse-kerk/"
-    },
-    {
-      "id": "betoverende-pianisten-scholtes-janssens-2026-12-20",
-      "title": {
-        "en": "Enchanting Pianists: Piano Duo Scholtes & Janssens",
-        "ru": "Очаровательные пианисты: фортепианный дуэт Схолтес и Янссенс"
+        "en": "Enchanting Pianists: Pianoduo Scholtes & Janssens",
+        "ru": "Завораживающие пианисты: Pianoduo Scholtes & Janssens"
       },
       "date": "2026-12-20",
       "time": "16:00",
@@ -296,34 +217,67 @@
       "category": "church",
       "status": "on-sale",
       "note": {
-        "en": "Lestari Scholtes and Gwylim Janssens: Debussy, Rimsky-Korsakov, Bach, Tchaikovsky.",
-        "ru": "Лестари Схолтес и Гвилим Янссенс: Дебюсси, Римский-Корсаков, Бах, Чайковский."
+        "en": "Piano duo with works by Debussy, Bach, Tchaikovsky and more in the chapel.",
+        "ru": "Фортепианный дуэт с произведениями Дебюсси, Баха, Чайковского и других в капелле."
       },
       "url": "https://www.cenakel.nl/agenda"
     },
     {
-      "id": "winterparadijs-heuvel-2026-12-14",
+      "id": "winter-zingt-stadhuisstraat-2026-12-19",
       "title": {
-        "en": "Tilburg Winter Paradise (ice rink)",
-        "ru": "Зимний рай Тилбурга (каток)"
+        "en": "Winter Zingt",
+        "ru": "Winter Zingt"
       },
-      "date": "2026-12-14",
-      "endDate": "2027-01-03",
+      "date": "2026-12-19",
+      "time": "17:00",
+      "end": "23:00",
       "venue": {
-        "en": "De Heuvel",
-        "ru": "De Heuvel"
+        "en": "Stadhuisstraat",
+        "ru": "Stadhuisstraat"
       },
       "city": {
         "en": "Tilburg",
         "ru": "Тилбург"
       },
+      "category": "festival",
+      "status": "free",
+      "price": {
+        "en": "Free",
+        "ru": "Бесплатно"
+      },
+      "note": {
+        "en": "Choirs and communal winter singing from 19:00 under the lights.",
+        "ru": "Хоры и совместное зимнее пение с 19:00 под огнями."
+      },
+      "url": "https://tilburg.com/agenda/winter-zingt-keert-terug-naar-de-stadhuisstraat/"
+    },
+    {
+      "id": "winterparadijs-udenhout-2026-12-11",
+      "title": {
+        "en": "Winterparadijs Udenhout",
+        "ru": "Зимний рай Уденхаут"
+      },
+      "date": "2026-12-11",
+      "endDate": "2027-01-03",
+      "venue": {
+        "en": "Udenhout (De Peppel)",
+        "ru": "Уденхаут (De Peppel)"
+      },
+      "city": {
+        "en": "Udenhout",
+        "ru": "Уденхаут"
+      },
       "category": "family",
       "status": "on-sale",
-      "note": {
-        "en": "Indoor and outdoor ice rinks plus winter pavilion, open until 3 January.",
-        "ru": "Крытый и открытый катки плюс зимний павильон, до 3 января."
+      "price": {
+        "en": "€3 ice rink",
+        "ru": "€3 каток"
       },
-      "url": "https://www.tilburg.nl/ondernemers/evenementen/evenementenkalender-2026/"
+      "note": {
+        "en": "Outdoor ice rink, winter café and activities until 3 January.",
+        "ru": "Каток на открытом воздухе, зимнее кафе и мероприятия до 3 января."
+      },
+      "url": "https://tilburg.com/agenda/winterparadijs-udenhout-keert-terug-met-ijsbaan-en-winterse-activiteiten/"
     }
   ]
 }
