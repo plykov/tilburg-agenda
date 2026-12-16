@@ -1,50 +1,109 @@
 {
   "schema": "tilburg.agenda.v1",
-  "deliveryId": "28333058-7190-4303-b03f-ddeca925df46",
-  "generatedAt": "2026-12-15T08:08:00+01:00",
+  "deliveryId": "9293f3bf-1dd5-4f49-8b98-680f429e2443",
+  "generatedAt": "2026-12-16T08:00:00+01:00",
   "source": "Grok daily automation 08:00 Amsterdam",
   "headline": {
-    "en": "Sold-out Top 2000 quiz at 013, BL!NDMAN percussion premiere at Het Cenakel, and Ghosts dance at Schouwburg mark a busy Tuesday in Tilburg.",
-    "ru": "Распроданная викторина Top 2000 в 013, премьера перкуссии BL!NDMAN в Het Cenakel и танец Ghosts в Схаубурге отмечают насыщенный вторник в Тилбурге."
+    "en": "Accept's 50th anniversary metal night and Clean Pete's Christmas show dominate 013, with improvisation and free jazz filling the Schouwburg.",
+    "ru": "50-летие Accept и рождественское шоу Clean Pete доминируют в 013, а импровизация и бесплатный джаз наполняют Схаубург."
   },
   "events": [
     {
-      "id": "blndman-drums-cenakel-2026-12-15",
+      "id": "accept-013-2026-12-16",
       "title": {
-        "en": "BL!NDMAN [drums]: Echoes of Erasure",
-        "ru": "BL!NDMAN [drums]: Echoes of Erasure"
+        "en": "Accept 50th Anniversary Tour",
+        "ru": "Accept: тур к 50-летию"
       },
-      "date": "2026-12-15",
-      "time": "20:00",
+      "date": "2026-12-16",
+      "time": "19:00",
+      "end": "22:40",
       "venue": {
-        "en": "Het Cenakel / De Link",
-        "ru": "Het Cenakel / De Link"
+        "en": "013",
+        "ru": "013"
       },
       "city": {
         "en": "Tilburg",
         "ru": "Тилбург"
       },
-      "category": "church",
+      "category": "music",
       "status": "on-sale",
       "price": {
-        "en": "from €18",
-        "ru": "от €18"
+        "en": "€65.80",
+        "ru": "€65.80"
       },
       "note": {
-        "en": "World premiere of Anthony Fiumara's auditory meditation with Belgian percussion quartet in the chapel.",
-        "ru": "Мировая премьера аудиальной медитации Энтони Фиумары с бельгийским перкуссионным квартетом в капелле."
+        "en": "German metal veterans with Enforcer and Dynazty; only NL show.",
+        "ru": "Немецкие метал-ветераны с Enforcer и Dynazty; единственное шоу в Нидерландах."
       },
-      "url": "https://delink.nl/concert/blindman-drums/"
+      "url": "https://www.013.nl/programma/126408/accept"
     },
     {
-      "id": "ghosts-schouwburg-2026-12-15",
+      "id": "clean-pete-kerstshow-013-2026-12-16",
       "title": {
-        "en": "Ghosts",
-        "ru": "Ghosts"
+        "en": "Clean Pete's Christmas Show",
+        "ru": "Рождественское шоу Clean Pete"
       },
-      "date": "2026-12-15",
+      "date": "2026-12-16",
+      "time": "20:00",
+      "end": "21:50",
+      "venue": {
+        "en": "013",
+        "ru": "013"
+      },
+      "city": {
+        "en": "Tilburg",
+        "ru": "Тилбург"
+      },
+      "category": "music",
+      "status": "on-sale",
+      "price": {
+        "en": "€29.80",
+        "ru": "€29.80"
+      },
+      "note": {
+        "en": "Beloved Christmas tradition with guest artists.",
+        "ru": "Любимая рождественская традиция с приглашёнными артистами."
+      },
+      "url": "https://www.013.nl/programma/124497/clean-petes-kerstshow"
+    },
+    {
+      "id": "de-niemanders-cafe-habibi-schouwburg-2026-12-16",
+      "title": {
+        "en": "De Niemanders: Café Habibi",
+        "ru": "De Niemanders: Café Habibi"
+      },
+      "date": "2026-12-16",
+      "time": "20:00",
+      "end": "21:45",
+      "venue": {
+        "en": "Schouwburg & Concertzaal Tilburg",
+        "ru": "Схаубург и концертный зал Тилбурга"
+      },
+      "city": {
+        "en": "Tilburg",
+        "ru": "Тилбург"
+      },
+      "category": "music",
+      "status": "on-sale",
+      "price": {
+        "en": "from €22",
+        "ru": "от €22"
+      },
+      "note": {
+        "en": "Asylum seekers on stage in a rousing multicultural mix.",
+        "ru": "Ищущие убежища на сцене в зажигательном мультикультурном миксе."
+      },
+      "url": "https://www.schouwburgconcertzaaltilburg.nl/en/agenda/de-niemanders-cafe-habibi"
+    },
+    {
+      "id": "tilburgse-oudejaars-improvisatie-schouwburg-2026-12-16",
+      "title": {
+        "en": "The Rather Hyper-Special Tilburg New Year's Eve Improvisation Extravaganza 2026",
+        "ru": "Довольно гипер-особенная тилбургская новогодняя импровизационная экстраваганза 2026"
+      },
+      "date": "2026-12-16",
       "time": "20:15",
-      "end": "21:15",
+      "end": "22:05",
       "venue": {
         "en": "Schouwburg & Concertzaal Tilburg",
         "ru": "Схаубург и концертный зал Тилбурга"
@@ -56,55 +115,26 @@
       "category": "theater",
       "status": "on-sale",
       "price": {
-        "en": "€27.50",
-        "ru": "€27,50"
+        "en": "€28",
+        "ru": "€28"
       },
       "note": {
-        "en": "New co-production by Zero Dance Theatre and Amsterdam Andalusian Orchestra exploring ritual and memory.",
-        "ru": "Новая совместная постановка Zero Dance Theatre и Амстердамского андалузского оркестра о ритуале и памяти."
+        "en": "Andries Tunru & Stefan Hendrikx improvise the year from local news.",
+        "ru": "Andries Tunru и Stefan Hendrikx импровизируют год по местным новостям."
       },
-      "url": "https://www.schouwburgconcertzaaltilburg.nl/nl/agenda/ghosts-zero-dance-theatre-aao"
+      "url": "https://www.schouwburgconcertzaaltilburg.nl/en/agenda/andries-tunru-stefan-hendrikx-tilburgse-oudejaars"
     },
     {
-      "id": "quizm-top2000-013-2026-12-15",
+      "id": "live-jazz-night-benee-2026-12-16",
       "title": {
-        "en": "Quiz'm - Top 2000 Edition",
-        "ru": "Quiz'm - издание Top 2000"
+        "en": "Live Jazz Night at Benee",
+        "ru": "Живой джазовый вечер в Benee"
       },
-      "date": "2026-12-15",
-      "time": "20:00",
-      "end": "23:00",
+      "date": "2026-12-16",
+      "time": "21:00",
       "venue": {
-        "en": "013",
-        "ru": "013"
-      },
-      "city": {
-        "en": "Tilburg",
-        "ru": "Тилбург"
-      },
-      "category": "music",
-      "status": "sold-out",
-      "price": {
-        "en": "Sold out",
-        "ru": "Распродано"
-      },
-      "note": {
-        "en": "Music quiz focused on the Top 2000; one ticket covers a team of four.",
-        "ru": "Музыкальная викторина по Top 2000; один билет на команду из четырёх."
-      },
-      "url": "https://www.013.nl/en/events/156627/quizm-top-2000-editie"
-    },
-    {
-      "id": "jazzsessie-paradox-2026-12-15",
-      "title": {
-        "en": "Jazz Session led by Bumjun Yim",
-        "ru": "Джазовая сессия под руководством Бумджуна Има"
-      },
-      "date": "2026-12-15",
-      "time": "20:30",
-      "venue": {
-        "en": "Paradox",
-        "ru": "Paradox"
+        "en": "Benee, Schouwburg & Concertzaal Tilburg",
+        "ru": "Benee, Схаубург и концертный зал Тилбурга"
       },
       "city": {
         "en": "Tilburg",
@@ -117,34 +147,10 @@
         "ru": "Бесплатно"
       },
       "note": {
-        "en": "Weekly free jazz session opening with Bumjun Yim on piano and keyboard, then open jam.",
-        "ru": "Еженедельная бесплатная джазовая сессия с открытием Бумджуна Има на фортепиано и клавишах, затем открытый джем."
+        "en": "Free evening of live jazz, no reservation needed.",
+        "ru": "Бесплатный вечер живого джаза, бронь не нужна."
       },
-      "url": "https://www.paradoxtilburg.nl/agenda/"
-    },
-    {
-      "id": "swiping-right-schouwburg-2026-12-15",
-      "title": {
-        "en": "Swiping Right",
-        "ru": "Swiping Right"
-      },
-      "date": "2026-12-15",
-      "time": "20:30",
-      "venue": {
-        "en": "Schouwburg & Concertzaal Tilburg (Studio)",
-        "ru": "Схаубург и концертный зал Тилбурга (Студия)"
-      },
-      "city": {
-        "en": "Tilburg",
-        "ru": "Тилбург"
-      },
-      "category": "theater",
-      "status": "on-sale",
-      "note": {
-        "en": "Sophie Anna Veelenturf | BERLIN performance in the intimate Studio.",
-        "ru": "Выступление Sophie Anna Veelenturf | BERLIN в интимной Студии."
-      },
-      "url": "https://www.schouwburgconcertzaaltilburg.nl/nl/agenda/swiping-right-sophie-anna-veelenturf-berlin"
+      "url": "https://www.schouwburgconcertzaaltilburg.nl/en/agenda/live-jazz-night-bij-benee"
     },
     {
       "id": "fusion-fest-conservatorium-2026-12-16",
@@ -170,21 +176,22 @@
         "ru": "Бесплатно"
       },
       "note": {
-        "en": "Young musicians from Fontys and Rockacademie; separate ticket for Winterreise opera adaptation.",
-        "ru": "Молодые музыканты Fontys и Rockacademie; отдельный билет на оперную адаптацию Winterreise."
+        "en": "Young musicians from Conservatorium and Rockacademie; Winterreise ticket separate.",
+        "ru": "Молодые музыканты Консерватории и Rockacademie; билет на Winterreise отдельно."
       },
       "url": "https://tilburg.com/agenda/fusion-fest-2026-bij-conservatorium-tilburg/"
     },
     {
-      "id": "accept-013-2026-12-16",
+      "id": "luis-vicente-trio-paradox-2026-12-16",
       "title": {
-        "en": "Accept - 50th Anniversary Tour",
-        "ru": "Accept - тур к 50-летию"
+        "en": "Luís Vicente Trio: Expanding Horizons",
+        "ru": "Luís Vicente Trio: Expanding Horizons"
       },
       "date": "2026-12-16",
+      "time": "20:30",
       "venue": {
-        "en": "013",
-        "ru": "013"
+        "en": "Paradox",
+        "ru": "Paradox"
       },
       "city": {
         "en": "Tilburg",
@@ -192,11 +199,15 @@
       },
       "category": "music",
       "status": "on-sale",
-      "note": {
-        "en": "German metal legends, sole Netherlands show of the anniversary tour.",
-        "ru": "Немецкие метал-легенды, единственное шоу в Нидерландах в рамках юбилейного тура."
+      "price": {
+        "en": "€18",
+        "ru": "€18"
       },
-      "url": "https://www.013.nl/"
+      "note": {
+        "en": "Free jazz / modern creative.",
+        "ru": "Фри-джаз / современный креатив."
+      },
+      "url": "https://www.paradoxtilburg.nl/agenda/"
     },
     {
       "id": "betoverende-pianisten-cenakel-2026-12-20",
@@ -216,68 +227,43 @@
       },
       "category": "church",
       "status": "on-sale",
-      "note": {
-        "en": "Piano duo with works by Debussy, Bach, Tchaikovsky and more in the chapel.",
-        "ru": "Фортепианный дуэт с произведениями Дебюсси, Баха, Чайковского и других в капелле."
-      },
-      "url": "https://www.cenakel.nl/agenda"
-    },
-    {
-      "id": "winter-zingt-stadhuisstraat-2026-12-19",
-      "title": {
-        "en": "Winter Zingt",
-        "ru": "Winter Zingt"
-      },
-      "date": "2026-12-19",
-      "time": "17:00",
-      "end": "23:00",
-      "venue": {
-        "en": "Stadhuisstraat",
-        "ru": "Stadhuisstraat"
-      },
-      "city": {
-        "en": "Tilburg",
-        "ru": "Тилбург"
-      },
-      "category": "festival",
-      "status": "free",
       "price": {
-        "en": "Free",
-        "ru": "Бесплатно"
+        "en": "€25",
+        "ru": "€25"
       },
       "note": {
-        "en": "Choirs and communal winter singing from 19:00 under the lights.",
-        "ru": "Хоры и совместное зимнее пение с 19:00 под огнями."
+        "en": "Debussy, Rimsky-Korsakov, Bach, Tchaikovsky Nutcracker; includes coffee/tea.",
+        "ru": "Дебюсси, Римский-Корсаков, Бах, Щелкунчик Чайковского; включает кофе/чай."
       },
-      "url": "https://tilburg.com/agenda/winter-zingt-keert-terug-naar-de-stadhuisstraat/"
+      "url": "https://www.cenakel.nl/agenda/552-betoverende-pianisten-21"
     },
     {
-      "id": "winterparadijs-udenhout-2026-12-11",
+      "id": "ricky-koole-deleest-2026-12-16",
       "title": {
-        "en": "Winterparadijs Udenhout",
-        "ru": "Зимний рай Уденхаут"
+        "en": "Ricky Koole: Rare Age",
+        "ru": "Ricky Koole: Редкий возраст"
       },
-      "date": "2026-12-11",
-      "endDate": "2027-01-03",
+      "date": "2026-12-16",
+      "time": "20:30",
       "venue": {
-        "en": "Udenhout (De Peppel)",
-        "ru": "Уденхаут (De Peppel)"
+        "en": "Theater De Leest",
+        "ru": "Theater De Leest"
       },
       "city": {
-        "en": "Udenhout",
-        "ru": "Уденхаут"
+        "en": "Waalwijk",
+        "ru": "Ваалвейк"
       },
-      "category": "family",
+      "category": "theater",
       "status": "on-sale",
       "price": {
-        "en": "€3 ice rink",
-        "ru": "€3 каток"
+        "en": "€23.50",
+        "ru": "€23.50"
       },
       "note": {
-        "en": "Outdoor ice rink, winter café and activities until 3 January.",
-        "ru": "Каток на открытом воздухе, зимнее кафе и мероприятия до 3 января."
+        "en": "Solo show with sharp observations and song.",
+        "ru": "Сольное шоу с острыми наблюдениями и песнями."
       },
-      "url": "https://tilburg.com/agenda/winterparadijs-udenhout-keert-terug-met-ijsbaan-en-winterse-activiteiten/"
+      "url": "https://www.deleest.nl/"
     }
   ]
 }
