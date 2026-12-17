@@ -1,109 +1,21 @@
 {
   "schema": "tilburg.agenda.v1",
-  "deliveryId": "9293f3bf-1dd5-4f49-8b98-680f429e2443",
-  "generatedAt": "2026-12-16T08:00:00+01:00",
+  "deliveryId": "b3090b05-8478-4450-9447-8777648394d5",
+  "generatedAt": "2026-12-17T08:07:00+01:00",
   "source": "Grok daily automation 08:00 Amsterdam",
   "headline": {
-    "en": "Accept's 50th anniversary metal night and Clean Pete's Christmas show dominate 013, with improvisation and free jazz filling the Schouwburg.",
-    "ru": "50-летие Accept и рождественское шоу Clean Pete доминируют в 013, а импровизация и бесплатный джаз наполняют Схаубург."
+    "en": "Kurt Elling swings the Concertzaal tonight while My Baby brings psychedelic roots to 013 and Collective BLUEPRINT stages a foyer ticket duel.",
+    "ru": "Курт Эллинг раскачивает Концертный зал сегодня вечером, My Baby приносит психоделические корни в 013, а Collectief BLAUWDRUK ставит дуэль за билеты в фойе."
   },
   "events": [
     {
-      "id": "accept-013-2026-12-16",
+      "id": "mourning-celebrating-tilburg-schouwburg-2026-12-17",
       "title": {
-        "en": "Accept 50th Anniversary Tour",
-        "ru": "Accept: тур к 50-летию"
+        "en": "Mourning and Celebrating Tilburg",
+        "ru": "Скорбь и празднование Тилбурга"
       },
-      "date": "2026-12-16",
-      "time": "19:00",
-      "end": "22:40",
-      "venue": {
-        "en": "013",
-        "ru": "013"
-      },
-      "city": {
-        "en": "Tilburg",
-        "ru": "Тилбург"
-      },
-      "category": "music",
-      "status": "on-sale",
-      "price": {
-        "en": "€65.80",
-        "ru": "€65.80"
-      },
-      "note": {
-        "en": "German metal veterans with Enforcer and Dynazty; only NL show.",
-        "ru": "Немецкие метал-ветераны с Enforcer и Dynazty; единственное шоу в Нидерландах."
-      },
-      "url": "https://www.013.nl/programma/126408/accept"
-    },
-    {
-      "id": "clean-pete-kerstshow-013-2026-12-16",
-      "title": {
-        "en": "Clean Pete's Christmas Show",
-        "ru": "Рождественское шоу Clean Pete"
-      },
-      "date": "2026-12-16",
-      "time": "20:00",
-      "end": "21:50",
-      "venue": {
-        "en": "013",
-        "ru": "013"
-      },
-      "city": {
-        "en": "Tilburg",
-        "ru": "Тилбург"
-      },
-      "category": "music",
-      "status": "on-sale",
-      "price": {
-        "en": "€29.80",
-        "ru": "€29.80"
-      },
-      "note": {
-        "en": "Beloved Christmas tradition with guest artists.",
-        "ru": "Любимая рождественская традиция с приглашёнными артистами."
-      },
-      "url": "https://www.013.nl/programma/124497/clean-petes-kerstshow"
-    },
-    {
-      "id": "de-niemanders-cafe-habibi-schouwburg-2026-12-16",
-      "title": {
-        "en": "De Niemanders: Café Habibi",
-        "ru": "De Niemanders: Café Habibi"
-      },
-      "date": "2026-12-16",
-      "time": "20:00",
-      "end": "21:45",
-      "venue": {
-        "en": "Schouwburg & Concertzaal Tilburg",
-        "ru": "Схаубург и концертный зал Тилбурга"
-      },
-      "city": {
-        "en": "Tilburg",
-        "ru": "Тилбург"
-      },
-      "category": "music",
-      "status": "on-sale",
-      "price": {
-        "en": "from €22",
-        "ru": "от €22"
-      },
-      "note": {
-        "en": "Asylum seekers on stage in a rousing multicultural mix.",
-        "ru": "Ищущие убежища на сцене в зажигательном мультикультурном миксе."
-      },
-      "url": "https://www.schouwburgconcertzaaltilburg.nl/en/agenda/de-niemanders-cafe-habibi"
-    },
-    {
-      "id": "tilburgse-oudejaars-improvisatie-schouwburg-2026-12-16",
-      "title": {
-        "en": "The Rather Hyper-Special Tilburg New Year's Eve Improvisation Extravaganza 2026",
-        "ru": "Довольно гипер-особенная тилбургская новогодняя импровизационная экстраваганза 2026"
-      },
-      "date": "2026-12-16",
-      "time": "20:15",
-      "end": "22:05",
+      "date": "2026-12-17",
+      "time": "12:00",
       "venue": {
         "en": "Schouwburg & Concertzaal Tilburg",
         "ru": "Схаубург и концертный зал Тилбурга"
@@ -113,101 +25,250 @@
         "ru": "Тилбург"
       },
       "category": "theater",
-      "status": "on-sale",
-      "price": {
-        "en": "€28",
-        "ru": "€28"
-      },
-      "note": {
-        "en": "Andries Tunru & Stefan Hendrikx improvise the year from local news.",
-        "ru": "Andries Tunru и Stefan Hendrikx импровизируют год по местным новостям."
-      },
-      "url": "https://www.schouwburgconcertzaaltilburg.nl/en/agenda/andries-tunru-stefan-hendrikx-tilburgse-oudejaars"
-    },
-    {
-      "id": "live-jazz-night-benee-2026-12-16",
-      "title": {
-        "en": "Live Jazz Night at Benee",
-        "ru": "Живой джазовый вечер в Benee"
-      },
-      "date": "2026-12-16",
-      "time": "21:00",
-      "venue": {
-        "en": "Benee, Schouwburg & Concertzaal Tilburg",
-        "ru": "Benee, Схаубург и концертный зал Тилбурга"
-      },
-      "city": {
-        "en": "Tilburg",
-        "ru": "Тилбург"
-      },
-      "category": "music",
       "status": "free",
       "price": {
         "en": "Free",
         "ru": "Бесплатно"
       },
       "note": {
-        "en": "Free evening of live jazz, no reservation needed.",
-        "ru": "Бесплатный вечер живого джаза, бронь не нужна."
+        "en": "Tim Hobbelman, Karin Laureijssen & Janine Cloosterman; free, no reservation needed.",
+        "ru": "Тим Хоббельман, Карин Лаурейссен и Янин Клоостерман; бесплатно, бронь не нужна."
       },
-      "url": "https://www.schouwburgconcertzaaltilburg.nl/en/agenda/live-jazz-night-bij-benee"
+      "url": "https://www.schouwburgconcertzaaltilburg.nl/nl/agenda/rouwen-en-vieren-tilburg"
     },
     {
-      "id": "fusion-fest-conservatorium-2026-12-16",
+      "id": "laatste-kaarten-blauwdruk-schouwburg-2026-12-17",
       "title": {
-        "en": "Fusion Fest 2026",
-        "ru": "Fusion Fest 2026"
+        "en": "Last Tickets — Collective BLUEPRINT",
+        "ru": "Последние билеты — Collectief BLAUWDRUK"
       },
-      "date": "2026-12-16",
-      "time": "15:00",
-      "end": "22:00",
+      "date": "2026-12-17",
+      "time": "18:30",
       "venue": {
-        "en": "Conservatorium Tilburg",
-        "ru": "Консерватория Тилбурга"
+        "en": "Schouwburg foyer, Schouwburg & Concertzaal Tilburg",
+        "ru": "Фойе Схаубурга, Схаубург и концертный зал Тилбурга"
       },
       "city": {
         "en": "Tilburg",
         "ru": "Тилбург"
       },
-      "category": "music",
-      "status": "free",
-      "price": {
-        "en": "Free",
-        "ru": "Бесплатно"
-      },
-      "note": {
-        "en": "Young musicians from Conservatorium and Rockacademie; Winterreise ticket separate.",
-        "ru": "Молодые музыканты Консерватории и Rockacademie; билет на Winterreise отдельно."
-      },
-      "url": "https://tilburg.com/agenda/fusion-fest-2026-bij-conservatorium-tilburg/"
-    },
-    {
-      "id": "luis-vicente-trio-paradox-2026-12-16",
-      "title": {
-        "en": "Luís Vicente Trio: Expanding Horizons",
-        "ru": "Luís Vicente Trio: Expanding Horizons"
-      },
-      "date": "2026-12-16",
-      "time": "20:30",
-      "venue": {
-        "en": "Paradox",
-        "ru": "Paradox"
-      },
-      "city": {
-        "en": "Tilburg",
-        "ru": "Тилбург"
-      },
-      "category": "music",
+      "category": "theater",
       "status": "on-sale",
       "price": {
         "en": "€18",
         "ru": "€18"
       },
       "note": {
-        "en": "Free jazz / modern creative.",
-        "ru": "Фри-джаз / современный креатив."
+        "en": "Last tickets; sharp escalating duel over a cancelled reservation in the foyer.",
+        "ru": "Последние билеты; острая эскалация дуэли из-за отменённой брони в фойе."
       },
-      "url": "https://www.paradoxtilburg.nl/agenda/"
+      "url": "https://www.schouwburgconcertzaaltilburg.nl/nl/agenda/laatste-kaarten-collectief-blauwdruk"
+    },
+    {
+      "id": "kurt-elling-swinging-holidays-concertzaal-2026-12-17",
+      "title": {
+        "en": "Kurt Elling & Jazz Orchestra of the Concertgebouw: Swinging Holidays",
+        "ru": "Курт Эллинг и Джазовый оркестр Концертгебау: Качающиеся праздники"
+      },
+      "date": "2026-12-17",
+      "time": "20:00",
+      "venue": {
+        "en": "Concertzaal, Schouwburg & Concertzaal Tilburg",
+        "ru": "Концертный зал, Схаубург и концертный зал Тилбурга"
+      },
+      "city": {
+        "en": "Tilburg",
+        "ru": "Тилбург"
+      },
+      "category": "music",
+      "status": "on-sale",
+      "note": {
+        "en": "Vocal jazz holiday program; also listed via Paradox.",
+        "ru": "Вокально-джазовая праздничная программа; также через Paradox."
+      },
+      "url": "https://www.schouwburgconcertzaaltilburg.nl/nl/agenda/swinging-holidays-kurt-elling-jazz-orchestra"
+    },
+    {
+      "id": "jims-jingle-bells-schouwburg-2026-12-17",
+      "title": {
+        "en": "Jim's Jingle Bells — Jim Bakkum & Royal Netherlands Air Force Orchestra",
+        "ru": "Jim's Jingle Bells — Джим Баккум и Оркестр Королевских ВВС Нидерландов"
+      },
+      "date": "2026-12-17",
+      "time": "20:15",
+      "venue": {
+        "en": "Schouwburg & Concertzaal Tilburg",
+        "ru": "Схаубург и концертный зал Тилбурга"
+      },
+      "city": {
+        "en": "Tilburg",
+        "ru": "Тилбург"
+      },
+      "category": "music",
+      "status": "sold-out",
+      "note": {
+        "en": "Waitlist only; Christmas program with military band.",
+        "ru": "Только лист ожидания; рождественская программа с военным оркестром."
+      },
+      "url": "https://www.schouwburgconcertzaaltilburg.nl/nl/agenda/jim-bakkum-jims-jingle-bells"
+    },
+    {
+      "id": "my-baby-013-2026-12-17",
+      "title": {
+        "en": "My Baby",
+        "ru": "My Baby"
+      },
+      "date": "2026-12-17",
+      "time": "20:00",
+      "end": "23:00",
+      "venue": {
+        "en": "013",
+        "ru": "013"
+      },
+      "city": {
+        "en": "Tilburg",
+        "ru": "Тилбург"
+      },
+      "category": "music",
+      "status": "on-sale",
+      "price": {
+        "en": "€30.30",
+        "ru": "€30.30"
+      },
+      "note": {
+        "en": "Danceable psychedelica and new album; support Graeme James. Doors 19:00.",
+        "ru": "Танцевальная психоделика и новый альбом; поддержка Graeme James. Двери 19:00."
+      },
+      "url": "https://www.013.nl/en/events/130610/my-baby"
+    },
+    {
+      "id": "thijs-boontjes-013-2026-12-17",
+      "title": {
+        "en": "Thijs Boontjes",
+        "ru": "Thijs Boontjes"
+      },
+      "date": "2026-12-17",
+      "venue": {
+        "en": "013",
+        "ru": "013"
+      },
+      "city": {
+        "en": "Tilburg",
+        "ru": "Тилбург"
+      },
+      "category": "music",
+      "status": "sold-out",
+      "note": {
+        "en": "Campari Soda, so bitter and sweet.",
+        "ru": "Campari Soda, такой горький и сладкий."
+      },
+      "url": "https://www.013.nl/"
+    },
+    {
+      "id": "dwarsdenkers-nieuwe-vorst-2026-12-17",
+      "title": {
+        "en": "DwarsDenkers: Philosophical Reading Group",
+        "ru": "DwarsDenkers: философская читательская группа"
+      },
+      "date": "2026-12-17",
+      "time": "19:30",
+      "end": "21:00",
+      "venue": {
+        "en": "De Nieuwe Vorst",
+        "ru": "De Nieuwe Vorst"
+      },
+      "city": {
+        "en": "Tilburg",
+        "ru": "Тилбург"
+      },
+      "category": "theater",
+      "status": "free",
+      "price": {
+        "en": "Free",
+        "ru": "Бесплатно"
+      },
+      "note": {
+        "en": "Young-adult philosophical reading group in the Red Salon.",
+        "ru": "Философская читательская группа для молодых взрослых в Красном салоне."
+      },
+      "url": "https://denieuwevorst.nl/programma"
+    },
+    {
+      "id": "kenki-krin-krin-nieuwe-vorst-2026-12-17",
+      "title": {
+        "en": "KENKI KRIN KRIN",
+        "ru": "KENKI KRIN KRIN"
+      },
+      "date": "2026-12-17",
+      "time": "20:30",
+      "venue": {
+        "en": "De Nieuwe Vorst",
+        "ru": "De Nieuwe Vorst"
+      },
+      "city": {
+        "en": "Tilburg",
+        "ru": "Тилбург"
+      },
+      "category": "theater",
+      "status": "on-sale",
+      "note": {
+        "en": "Cherella Gessel | dance, performance, music.",
+        "ru": "Черилла Гессель | танец, перформанс, музыка."
+      },
+      "url": "https://denieuwevorst.nl/programma"
+    },
+    {
+      "id": "delano-duncker-ome-ollie-2026-12-17",
+      "title": {
+        "en": "Delano Duncker",
+        "ru": "Delano Duncker"
+      },
+      "date": "2026-12-17",
+      "time": "16:00",
+      "venue": {
+        "en": "Ome Ollie",
+        "ru": "Ome Ollie"
+      },
+      "city": {
+        "en": "Tilburg",
+        "ru": "Тилбург"
+      },
+      "category": "nightlife",
+      "status": "free",
+      "price": {
+        "en": "Free",
+        "ru": "Бесплатно"
+      },
+      "note": {
+        "en": "Live music evening; free entry.",
+        "ru": "Вечер живой музыки; бесплатный вход."
+      },
+      "url": "https://tilburg.com/nieuws/tilburg-pakt-uit-met-drie-weken-vol-feest-en-evenementen-dit-zijn-de-weekend-uittips-xxxl/"
+    },
+    {
+      "id": "winterse-pubquiz-factorium-2026-12-17",
+      "title": {
+        "en": "Winter Pubquiz",
+        "ru": "Зимняя паб-викторина"
+      },
+      "date": "2026-12-17",
+      "time": "19:00",
+      "end": "22:00",
+      "venue": {
+        "en": "Factorium",
+        "ru": "Factorium"
+      },
+      "city": {
+        "en": "Tilburg",
+        "ru": "Тилбург"
+      },
+      "category": "family",
+      "status": "on-sale",
+      "note": {
+        "en": "Organised by Yonder event students.",
+        "ru": "Организована студентами Yonder."
+      },
+      "url": "https://www.factorium.nl/agenda"
     },
     {
       "id": "betoverende-pianisten-cenakel-2026-12-20",
@@ -232,38 +293,116 @@
         "ru": "€25"
       },
       "note": {
-        "en": "Debussy, Rimsky-Korsakov, Bach, Tchaikovsky Nutcracker; includes coffee/tea.",
-        "ru": "Дебюсси, Римский-Корсаков, Бах, Щелкунчик Чайковского; включает кофе/чай."
+        "en": "Debussy, Rimsky-Korsakov, Bach, Tchaikovsky Nutcracker; coffee/tea included. Intimate chapel.",
+        "ru": "Дебюсси, Римский-Корсаков, Бах, Щелкунчик Чайковского; кофе/чай включены. Интимная капелла."
       },
       "url": "https://www.cenakel.nl/agenda/552-betoverende-pianisten-21"
     },
     {
-      "id": "ricky-koole-deleest-2026-12-16",
+      "id": "kerstconcert-heuvelse-kerk-2026-12-19",
       "title": {
-        "en": "Ricky Koole: Rare Age",
-        "ru": "Ricky Koole: Редкий возраст"
+        "en": "Christmas Concert",
+        "ru": "Рождественский концерт"
       },
-      "date": "2026-12-16",
-      "time": "20:30",
+      "date": "2026-12-19",
+      "time": "19:30",
+      "end": "21:15",
       "venue": {
-        "en": "Theater De Leest",
-        "ru": "Theater De Leest"
+        "en": "Heuvelse Kerk (St. Josephkerk)",
+        "ru": "Хевелсе Керк (Св. Йозефкерк)"
       },
       "city": {
-        "en": "Waalwijk",
-        "ru": "Ваалвейк"
+        "en": "Tilburg",
+        "ru": "Тилбург"
       },
-      "category": "theater",
-      "status": "on-sale",
+      "category": "church",
+      "status": "free",
       "price": {
-        "en": "€23.50",
-        "ru": "€23.50"
+        "en": "Free",
+        "ru": "Бесплатно"
       },
       "note": {
-        "en": "Solo show with sharp observations and song.",
-        "ru": "Сольное шоу с острыми наблюдениями и песнями."
+        "en": "Choir, orchestra and congregational singing; youth choir and Euphonia Talenta.",
+        "ru": "Хор, оркестр и общее пение; молодёжный хор и Euphonia Talenta."
       },
-      "url": "https://www.deleest.nl/"
+      "url": "https://tilburg.com/agenda/kerstconcert-in-de-heuvelse-kerk/"
+    },
+    {
+      "id": "dawn-brothers-last-waltz-schouwburg-2026-12-19",
+      "title": {
+        "en": "Dawn Brothers & Friends: 50 Years The Last Waltz",
+        "ru": "Dawn Brothers & Friends: 50 лет The Last Waltz"
+      },
+      "date": "2026-12-19",
+      "time": "20:15",
+      "venue": {
+        "en": "Schouwburg & Concertzaal Tilburg",
+        "ru": "Схаубург и концертный зал Тилбурга"
+      },
+      "city": {
+        "en": "Tilburg",
+        "ru": "Тилбург"
+      },
+      "category": "music",
+      "status": "on-sale",
+      "note": {
+        "en": "Tribute to The Band's farewell concert.",
+        "ru": "Трибьют прощальному концерту The Band."
+      },
+      "url": "https://www.schouwburgconcertzaaltilburg.nl/nl/agenda/dawn-brothers-the-last-waltz"
+    },
+    {
+      "id": "nederlandse-bachvereniging-magnificat-schouwburg-2026-12-19",
+      "title": {
+        "en": "Netherlands Bach Society: Magnificat",
+        "ru": "Нидерландское общество Баха: Magnificat"
+      },
+      "date": "2026-12-19",
+      "time": "20:00",
+      "venue": {
+        "en": "Schouwburg & Concertzaal Tilburg",
+        "ru": "Схаубург и концертный зал Тилбурга"
+      },
+      "city": {
+        "en": "Tilburg",
+        "ru": "Тилбург"
+      },
+      "category": "church",
+      "status": "on-sale",
+      "note": {
+        "en": "Bach Magnificat.",
+        "ru": "Magnificat Баха."
+      },
+      "url": "https://www.schouwburgconcertzaaltilburg.nl/nl/agenda/nederlandse-bachvereniging-magnificat"
+    },
+    {
+      "id": "tilburg-telt-af-nye-2026-12-31",
+      "title": {
+        "en": "Tilburg Counts Down to 2027 — New Year's Eve Shows",
+        "ru": "Тилбург отсчитывает до 2027 — новогодние шоу"
+      },
+      "date": "2026-12-31",
+      "time": "19:00",
+      "end": "01:00",
+      "venue": {
+        "en": "Reeshofpark & Stadsforum",
+        "ru": "Реесхофпарк и Стадсфорум"
+      },
+      "city": {
+        "en": "Tilburg",
+        "ru": "Тилбург"
+      },
+      "category": "festival",
+      "status": "free",
+      "price": {
+        "en": "Free",
+        "ru": "Бесплатно"
+      },
+      "note": {
+        "en": "Family show Reeshofpark from 19:00; city centre countdown from 20:00 with light/laser and limited theatre fireworks.",
+        "ru": "Семейное шоу в Реесхофпарке с 19:00; отсчёт в центре с 20:00 со световыми/лазерными шоу и ограниченным театральным фейерверком."
+      },
+      "url": "https://tilburg.com/nieuws/3-2-1-tilburg-telt-af-naar-2027-dit-is-het-programma-van-gemeente-tilburg-rondom-de-jaarwisseling/"
     }
   ]
 }
