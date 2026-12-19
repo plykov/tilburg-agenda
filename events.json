@@ -1,131 +1,25 @@
 {
   "schema": "tilburg.agenda.v1",
-  "deliveryId": "dd363865-930f-44eb-a378-b6eadfefdad1",
-  "generatedAt": "2026-12-18T08:08:25+01:00",
+  "deliveryId": "663dfc5f-54fb-45ee-ac5e-feb13a2539ae",
+  "generatedAt": "2026-12-19T08:11:00+01:00",
   "source": "Grok daily automation 08:00 Amsterdam",
   "headline": {
-    "en": "Christmas Big Band swings Kapel Mariëngaarde tonight while Meeuw plays the Schouwburg and Enchanting Pianists return to Het Cenakel Sunday.",
-    "ru": "Рождественский биг-бэнд раскачивает Капель Мариёнгаарде сегодня вечером, пока Meeuw идёт в Схаубурге, а Завораживающие пианисты возвращаются в Het Cenakel в воскресенье."
+    "en": "Christmas markets, Bach Magnificat and De Unie transform Tilburg on 19 December",
+    "ru": "Рождественские рынки, Бах Magnificat и De Unie превращают Тилбург 19 декабря"
   },
   "events": [
     {
-      "id": "tilburg-big-band-kerstconcert-kapel-mariengaarde-2026-12-18",
+      "id": "smeerm-makers-markt-2026-12-19",
       "title": {
-        "en": "Christmas Concert by Tilburg Big Band",
-        "ru": "Рождественский концерт Тилбургского биг-бэнда"
+        "en": "Smeer'm Makers Market Christmas edition",
+        "ru": "Рождественский рынок мастеров Smeer'm"
       },
-      "date": "2026-12-18",
-      "time": "20:00",
-      "end": "21:45",
+      "date": "2026-12-19",
+      "time": "11:00",
+      "end": "16:00",
       "venue": {
-        "en": "Kapel Mariëngaarde",
-        "ru": "Капель Мариёнгаарде"
-      },
-      "city": {
-        "en": "Tilburg",
-        "ru": "Тилбург"
-      },
-      "category": "church",
-      "status": "on-sale",
-      "price": {
-        "en": "€12 / €5 under 25",
-        "ru": "€12 / €5 до 25 лет"
-      },
-      "note": {
-        "en": "Christmas classics and big-band arrangements; Fontys talent guest. Doors 19:00. Via Ticketkantoor.",
-        "ru": "Рождественские классики и аранжировки биг-бэнда; гость талант Fontys. Двери 19:00. Через Ticketkantoor."
-      },
-      "url": "https://www.jazz.nl/agenda/tilburg-big-band-kerstconcert-kapel-mariengaarde-tilburg-2026-12-18/"
-    },
-    {
-      "id": "meeuw-het-nationale-theater-schouwburg-2026-12-18",
-      "title": {
-        "en": "Meeuw (The Seagull)",
-        "ru": "Чайка"
-      },
-      "date": "2026-12-18",
-      "time": "20:15",
-      "venue": {
-        "en": "Schouwburg & Concertzaal Tilburg",
-        "ru": "Схаубург и концертный зал Тилбурга"
-      },
-      "city": {
-        "en": "Tilburg",
-        "ru": "Тилбург"
-      },
-      "category": "theater",
-      "status": "on-sale",
-      "note": {
-        "en": "Het Nationale Theater; speech-to-text interpreter available.",
-        "ru": "Het Nationale Theater; доступен переводчик речи в текст."
-      },
-      "url": "https://www.schouwburgconcertzaaltilburg.nl/nl/agenda/meeuw-het-nationale-theater"
-    },
-    {
-      "id": "tineke-postma-group-paradox-2026-12-18",
-      "title": {
-        "en": "Tineke Postma Group ft. Theo Bleckmann",
-        "ru": "Tineke Postma Group с Theo Bleckmann"
-      },
-      "date": "2026-12-18",
-      "time": "20:30",
-      "venue": {
-        "en": "Paradox",
-        "ru": "Paradox"
-      },
-      "city": {
-        "en": "Tilburg",
-        "ru": "Тилбург"
-      },
-      "category": "music",
-      "status": "on-sale",
-      "price": {
-        "en": "€20",
-        "ru": "€20"
-      },
-      "note": {
-        "en": "Modern creative jazz from album VOYA; doors 19:30.",
-        "ru": "Современный креативный джаз с альбома VOYA; двери 19:30."
-      },
-      "url": "https://www.paradoxtilburg.nl/"
-    },
-    {
-      "id": "vroeg-pieken-013-2026-12-18",
-      "title": {
-        "en": "Vroeg Pieken",
-        "ru": "Vroeg Pieken"
-      },
-      "date": "2026-12-18",
-      "time": "20:00",
-      "end": "00:30",
-      "venue": {
-        "en": "013",
-        "ru": "013"
-      },
-      "city": {
-        "en": "Tilburg",
-        "ru": "Тилбург"
-      },
-      "category": "nightlife",
-      "status": "sold-out",
-      "note": {
-        "en": "Early peak party on your favourite hits. Sold out.",
-        "ru": "Ранний пик на любимых хитах. Распродано."
-      },
-      "url": "https://www.013.nl/"
-    },
-    {
-      "id": "foute-kersttruienborrel-belle-vue-2026-12-18",
-      "title": {
-        "en": "Ugly Christmas Sweater Drinks at Winter bij Belle Vue",
-        "ru": "Вечеринка с уродливыми рождественскими свитерами на Winter bij Belle Vue"
-      },
-      "date": "2026-12-18",
-      "time": "14:00",
-      "end": "18:00",
-      "venue": {
-        "en": "Belle Vueplein / Korte Heuvel",
-        "ru": "Belle Vueplein / Korte Heuvel"
+        "en": "Smeer'm",
+        "ru": "Smeer'm"
       },
       "city": {
         "en": "Tilburg",
@@ -138,95 +32,68 @@
         "ru": "Бесплатно"
       },
       "note": {
-        "en": "Wear your ugliest Christmas sweater for a winter drinks session.",
-        "ru": "Надень самый уродливый рождественский свитер для зимней вечеринки."
+        "en": "Handmade treasures from local makers with coffee and mulled wine",
+        "ru": "Ручная работа местных мастеров с кофе и глинтвейном"
       },
-      "url": "https://tilburg.com/agenda/foute-kersttruienborrel-bij-winter-bij-belle-vue/"
+      "url": "https://infointilburg.com/en/event/smeer-m-makers-markt-christmas-edition"
     },
     {
-      "id": "mourning-celebrating-tilburg-schouwburg-2026-12-18",
+      "id": "wool-march-textielmuseum-2026-12-19",
       "title": {
-        "en": "Mourning and Celebrating Tilburg",
-        "ru": "Скорбь и празднование Тилбурга"
-      },
-      "date": "2026-12-18",
-      "time": "12:00",
-      "venue": {
-        "en": "Schouwburg & Concertzaal Tilburg",
-        "ru": "Схаубург и концертный зал Тилбурга"
-      },
-      "city": {
-        "en": "Tilburg",
-        "ru": "Тилбург"
-      },
-      "category": "theater",
-      "status": "free",
-      "price": {
-        "en": "Free",
-        "ru": "Бесплатно"
-      },
-      "note": {
-        "en": "Tim Hobbelman, Karin Laureijssen & Janine Cloosterman; free, no reservation needed. Continues through the weekend.",
-        "ru": "Тим Хоббельман, Карин Лаурейссен и Янин Клоостерман; бесплатно, бронь не нужна. Продолжается на выходных."
-      },
-      "url": "https://www.schouwburgconcertzaaltilburg.nl/nl/agenda/rouwen-en-vieren-tilburg"
-    },
-    {
-      "id": "betoverende-pianisten-cenakel-2026-12-20",
-      "title": {
-        "en": "Enchanting Pianists: Pianoduo Scholtes & Janssens",
-        "ru": "Завораживающие пианисты: Pianoduo Scholtes & Janssens"
-      },
-      "date": "2026-12-20",
-      "time": "16:00",
-      "venue": {
-        "en": "Het Cenakel",
-        "ru": "Het Cenakel"
-      },
-      "city": {
-        "en": "Tilburg",
-        "ru": "Тилбург"
-      },
-      "category": "church",
-      "status": "on-sale",
-      "price": {
-        "en": "€25 (€10 students/12+)",
-        "ru": "€25 (€10 студенты/12+)"
-      },
-      "note": {
-        "en": "Debussy, Rimsky-Korsakov, Bach, Tchaikovsky Nutcracker Suite. Coffee/tea included. Intimate chapel.",
-        "ru": "Дебюсси, Римский-Корсаков, Бах, сюита Щелкунчик Чайковского. Кофе/чай включены. Интимная капелла."
-      },
-      "url": "https://www.cenakel.nl/agenda/552-betoverende-pianisten-21"
-    },
-    {
-      "id": "kerstconcert-heuvelse-kerk-2026-12-19",
-      "title": {
-        "en": "Christmas Concert",
-        "ru": "Рождественский концерт"
+        "en": "Wool March from TextielMuseum",
+        "ru": "Шерстяной марш от TextielMuseum"
       },
       "date": "2026-12-19",
-      "time": "19:30",
-      "end": "21:15",
+      "time": "12:00",
       "venue": {
-        "en": "Heuvelse Kerk (St. Josephkerk)",
-        "ru": "Хевелсе Керк (Св. Йозефкерк)"
+        "en": "TextielMuseum",
+        "ru": "TextielMuseum"
       },
       "city": {
         "en": "Tilburg",
         "ru": "Тилбург"
       },
-      "category": "church",
+      "category": "family",
       "status": "free",
       "price": {
         "en": "Free",
         "ru": "Бесплатно"
       },
       "note": {
-        "en": "Choir, orchestra and congregational singing; youth choir Uit der kinderen mond and Euphonia Talenta.",
-        "ru": "Хор, оркестр и общее пение; молодёжный хор Uit der kinderen mond и Euphonia Talenta."
+        "en": "Sheep walk through Tilburg centre, wear wool",
+        "ru": "Прогулка овец по центру Тилбурга, надевайте шерсть"
       },
-      "url": "https://tilburg.com/agenda/kerstconcert-in-de-heuvelse-kerk/"
+      "url": "https://textielmuseum.nl/en/activities/wool-march-dec-26"
+    },
+    {
+      "id": "kerst-piushaven-2026-12-19",
+      "title": {
+        "en": "Christmas at the Piushaven",
+        "ru": "Рождество на Пюсхавене"
+      },
+      "date": "2026-12-19",
+      "endDate": "2026-12-20",
+      "time": "14:00",
+      "end": "21:00",
+      "venue": {
+        "en": "Piushaven",
+        "ru": "Пюсхавен"
+      },
+      "city": {
+        "en": "Tilburg",
+        "ru": "Тилбург"
+      },
+      "category": "festival",
+      "status": "free",
+      "price": {
+        "en": "Free",
+        "ru": "Бесплатно"
+      },
+      "note": {
+        "en": "Market stalls, live music, winter huts along the harbour",
+        "ru": "Рыночные прилавки, живая музыка, зимние хижины вдоль гавани"
+      },
+      "url": "https://infointilburg.com/en/event/kerst-aan-de-haven"
     },
     {
       "id": "de-unie-2026-013-2026-12-19",
@@ -248,47 +115,111 @@
       "category": "nightlife",
       "status": "on-sale",
       "price": {
-        "en": "€25–€42.50",
-        "ru": "€25–€42.50"
+        "en": "from €25",
+        "ru": "от €25"
       },
       "note": {
-        "en": "Biggest club in NL for one day. Avalon Emerson, Young Marco, Benny Rodrigues and more. 18+.",
-        "ru": "Крупнейший клуб Нидерландов на один день. Avalon Emerson, Young Marco, Benny Rodrigues и другие. 18+."
+        "en": "013 becomes Netherlands' largest club for one day, 18+",
+        "ru": "013 становится крупнейшим клубом Нидерландов на один день, 18+"
       },
       "url": "https://www.013.nl/programma/125264/de-unie"
     },
     {
-      "id": "dawn-brothers-last-waltz-schouwburg-2026-12-19",
+      "id": "adventsconcert-cello-factorium-2026-12-19",
       "title": {
-        "en": "Dawn Brothers & Friends: 50 Years The Last Waltz",
-        "ru": "Dawn Brothers & Friends: 50 лет The Last Waltz"
+        "en": "Advent Concert Cello at Factorium",
+        "ru": "Адвент-концерт виолончелей в Factorium"
       },
       "date": "2026-12-19",
-      "time": "20:15",
+      "time": "16:00",
+      "end": "17:00",
       "venue": {
-        "en": "Schouwburg & Concertzaal Tilburg",
-        "ru": "Схаубург и концертный зал Тилбурга"
+        "en": "Factorium",
+        "ru": "Factorium"
+      },
+      "city": {
+        "en": "Tilburg",
+        "ru": "Тилбург"
+      },
+      "category": "church",
+      "status": "free",
+      "price": {
+        "en": "Free",
+        "ru": "Бесплатно"
+      },
+      "note": {
+        "en": "Over forty cellists play Christmas carols",
+        "ru": "Более сорока виолончелистов исполняют рождественские песни"
+      },
+      "url": "https://tilburg.com/agenda/adventsconcert-cello-bij-factorium/"
+    },
+    {
+      "id": "winter-zingt-2026-12-19",
+      "title": {
+        "en": "Winter Sings",
+        "ru": "Зимнее пение"
+      },
+      "date": "2026-12-19",
+      "time": "17:00",
+      "end": "23:00",
+      "venue": {
+        "en": "Stadhuisstraat",
+        "ru": "Стадхёйсстрат"
       },
       "city": {
         "en": "Tilburg",
         "ru": "Тилбург"
       },
       "category": "music",
-      "status": "on-sale",
-      "note": {
-        "en": "Tribute to The Band's legendary farewell concert.",
-        "ru": "Трибьют легендарному прощальному концерту The Band."
+      "status": "free",
+      "price": {
+        "en": "Free",
+        "ru": "Бесплатно"
       },
-      "url": "https://www.schouwburgconcertzaaltilburg.nl/nl/agenda/dawn-brothers-the-last-waltz"
+      "note": {
+        "en": "Choirs and communal singing under lights from 19:00",
+        "ru": "Хоры и совместное пение под огнями с 19:00"
+      },
+      "url": "https://tilburg.com/agenda/winter-zingt-keert-terug-naar-de-stadhuisstraat/"
     },
     {
-      "id": "nederlandse-bachvereniging-magnificat-schouwburg-2026-12-19",
+      "id": "kerstconcert-heuvelse-kerk-2026-12-19",
       "title": {
-        "en": "Netherlands Bach Society: Magnificat",
+        "en": "Christmas Concert in Heuvelse Church",
+        "ru": "Рождественский концерт в Хёйвелсе керк"
+      },
+      "date": "2026-12-19",
+      "time": "19:30",
+      "end": "21:15",
+      "venue": {
+        "en": "Heuvelse Kerk",
+        "ru": "Хёйвелсе Керк"
+      },
+      "city": {
+        "en": "Tilburg",
+        "ru": "Тилбург"
+      },
+      "category": "church",
+      "status": "free",
+      "price": {
+        "en": "Free",
+        "ru": "Бесплатно"
+      },
+      "note": {
+        "en": "Youth choir and orchestra with communal singing",
+        "ru": "Молодёжный хор и оркестр с совместным пением"
+      },
+      "url": "https://tilburg.com/agenda/kerstconcert-in-de-heuvelse-kerk/"
+    },
+    {
+      "id": "magnificat-bachvereniging-2026-12-19",
+      "title": {
+        "en": "Nederlandse Bachvereniging: Magnificat",
         "ru": "Нидерландское общество Баха: Magnificat"
       },
       "date": "2026-12-19",
       "time": "20:00",
+      "end": "22:00",
       "venue": {
         "en": "Schouwburg & Concertzaal Tilburg",
         "ru": "Схаубург и концертный зал Тилбурга"
@@ -299,40 +230,181 @@
       },
       "category": "church",
       "status": "on-sale",
+      "price": {
+        "en": "from €44",
+        "ru": "от €44"
+      },
       "note": {
-        "en": "Bach Magnificat.",
-        "ru": "Magnificat Баха."
+        "en": "JS Bach and CPE Bach Magnificats under Johanna Soller",
+        "ru": "Magnificat И.С. Баха и К.Ф.Э. Баха под управлением Йоханны Соллер"
       },
       "url": "https://www.schouwburgconcertzaaltilburg.nl/nl/agenda/nederlandse-bachvereniging-magnificat"
     },
     {
-      "id": "winter-zingt-stadhuisstraat-2026-12-19",
+      "id": "dawn-brothers-last-waltz-2026-12-19",
       "title": {
-        "en": "Winter Zingt",
-        "ru": "Winter Zingt"
+        "en": "Dawn Brothers & Friends: 50 Years The Last Waltz",
+        "ru": "Dawn Brothers & Friends: 50 лет The Last Waltz"
       },
       "date": "2026-12-19",
-      "time": "17:00",
-      "end": "23:00",
+      "time": "20:15",
+      "end": "22:15",
       "venue": {
-        "en": "Stadhuisstraat",
-        "ru": "Stadhuisstraat"
+        "en": "Schouwburg & Concertzaal Tilburg",
+        "ru": "Схаубург и концертный зал Тилбурга"
       },
       "city": {
         "en": "Tilburg",
         "ru": "Тилбург"
       },
-      "category": "family",
-      "status": "free",
+      "category": "music",
+      "status": "on-sale",
       "price": {
-        "en": "Free",
-        "ru": "Бесплатно"
+        "en": "€37–€49",
+        "ru": "€37–€49"
       },
       "note": {
-        "en": "Open-air Christmas sing-along with choirs from 19:00; glühwein and lights.",
-        "ru": "Открытое рождественское пение с хорами с 19:00; глювайн и огни."
+        "en": "Tribute to The Band with Dutch guests; limited series",
+        "ru": "Дань The Band с голландскими гостями; ограниченная серия"
       },
-      "url": "https://tilburg.com/agenda/winter-zingt-keert-terug-naar-de-stadhuisstraat/"
+      "url": "https://www.schouwburgconcertzaaltilburg.nl/nl/agenda/dawn-brothers-the-last-waltz"
+    },
+    {
+      "id": "van-eijck-pegasus-paradox-2026-12-19",
+      "title": {
+        "en": "Van Eijck / Brinkmann / Vespestad: Pegasus",
+        "ru": "Van Eijck / Brinkmann / Vespestad: Pegasus"
+      },
+      "date": "2026-12-19",
+      "time": "20:30",
+      "venue": {
+        "en": "Paradox",
+        "ru": "Paradox"
+      },
+      "city": {
+        "en": "Tilburg",
+        "ru": "Тилбург"
+      },
+      "category": "music",
+      "status": "on-sale",
+      "price": {
+        "en": "€18",
+        "ru": "€18"
+      },
+      "note": {
+        "en": "Piano-cello-drums trio inspired by astronomy",
+        "ru": "Трио фортепиано-виолончель-ударные, вдохновлённое астрономией"
+      },
+      "url": "https://www.paradoxtilburg.nl/"
+    },
+    {
+      "id": "betoverende-pianisten-cenakel-2026-12-20",
+      "title": {
+        "en": "Enchanting Pianists: Scholtes & Janssens",
+        "ru": "Очаровательные пианисты: Scholtes & Janssens"
+      },
+      "date": "2026-12-20",
+      "time": "16:00",
+      "venue": {
+        "en": "Het Cenakel",
+        "ru": "Het Cenakel"
+      },
+      "city": {
+        "en": "Tilburg",
+        "ru": "Тилбург"
+      },
+      "category": "church",
+      "status": "on-sale",
+      "price": {
+        "en": "€25",
+        "ru": "€25"
+      },
+      "note": {
+        "en": "Debussy, Rimsky-Korsakov, Bach and Tchaikovsky Nutcracker",
+        "ru": "Дебюсси, Римский-Корсаков, Бах и Щелкунчик Чайковского"
+      },
+      "url": "https://www.cenakel.nl/agenda/552-betoverende-pianisten-21"
+    },
+    {
+      "id": "pjo-kerstconcert-paradox-2026-12-20",
+      "title": {
+        "en": "Paradox Jazz Orchestra Christmas concerts",
+        "ru": "Рождественские концерты Paradox Jazz Orchestra"
+      },
+      "date": "2026-12-20",
+      "time": "15:00",
+      "venue": {
+        "en": "Paradox",
+        "ru": "Paradox"
+      },
+      "city": {
+        "en": "Tilburg",
+        "ru": "Тилбург"
+      },
+      "category": "music",
+      "status": "on-sale",
+      "note": {
+        "en": "Matinee family show and evening with Edwin Rutten (evening sold out)",
+        "ru": "Дневной семейный и вечерний с Эдвином Руттеном (вечер распродан)"
+      },
+      "url": "https://www.paradoxtilburg.nl/"
+    },
+    {
+      "id": "morrissey-013-2026-12-28",
+      "title": {
+        "en": "Morrissey",
+        "ru": "Morrissey"
+      },
+      "date": "2026-12-28",
+      "time": "20:20",
+      "venue": {
+        "en": "013",
+        "ru": "013"
+      },
+      "city": {
+        "en": "Tilburg",
+        "ru": "Тилбург"
+      },
+      "category": "music",
+      "status": "sold-out",
+      "price": {
+        "en": "Sold out",
+        "ru": "Распродано"
+      },
+      "note": {
+        "en": "Exclusive Netherlands show",
+        "ru": "Эксклюзивный концерт в Нидерландах"
+      },
+      "url": "https://www.013.nl/en/events/128536/morrissey"
+    },
+    {
+      "id": "plan-de-champagne-nye-013-2026-12-31",
+      "title": {
+        "en": "Plan de Champagne NYE",
+        "ru": "Plan de Champagne на Новый год"
+      },
+      "date": "2026-12-31",
+      "time": "22:00",
+      "end": "04:00",
+      "venue": {
+        "en": "013",
+        "ru": "013"
+      },
+      "city": {
+        "en": "Tilburg",
+        "ru": "Тилбург"
+      },
+      "category": "nightlife",
+      "status": "on-sale",
+      "price": {
+        "en": "from €15 early",
+        "ru": "от €15 ранний вход"
+      },
+      "note": {
+        "en": "Tilburg's biggest house party for New Year, 18+",
+        "ru": "Самая большая домашняя вечеринка Тилбурга на Новый год, 18+"
+      },
+      "url": "https://www.013.nl/programma/161777/plandechampagne"
     }
   ]
 }
