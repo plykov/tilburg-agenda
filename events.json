@@ -1,25 +1,26 @@
 {
   "schema": "tilburg.agenda.v1",
-  "deliveryId": "60d9aa42-2db4-43d3-91b7-27a91f14e223",
-  "generatedAt": "2026-12-20T08:08:00+01:00",
+  "deliveryId": "bf8184cf-11b3-4201-abdf-f6f3e516b532",
+  "generatedAt": "2026-12-21T08:08:00+01:00",
   "source": "Grok daily automation 08:00 Amsterdam",
   "headline": {
-    "en": "Christmas markets, Cenakel piano duo, and PJO Nutcracker concerts fill Tilburg today",
-    "ru": "Рождественские рынки, фортепианный дуэт в Ценакеле и концерты Щелкунчика PJO наполняют Тилбург сегодня"
+    "en": "Winter coziness on Stadsforum and family theater at Schouwburg as Christmas shopping peaks",
+    "ru": "Зимняя уютность на Стадсфоруме и семейный театр в Схаубурге в разгар рождественского шопинга"
   },
   "events": [
     {
-      "id": "winterfair-korvelseweg-2026-12-20",
+      "id": "winterse-gezelligheid-stadsforum-2026-12-21",
       "title": {
-        "en": "Winterfair Korvelseweg",
-        "ru": "Зимняя ярмарка Korvelseweg"
+        "en": "Winter Coziness on Stadsforum",
+        "ru": "Зимняя уютность на Стадсфоруме"
       },
-      "date": "2026-12-20",
-      "time": "10:00",
-      "end": "17:00",
+      "date": "2026-12-21",
+      "endDate": "2026-12-24",
+      "time": "12:00",
+      "end": "16:00",
       "venue": {
-        "en": "Korvelseweg",
-        "ru": "Korvelseweg"
+        "en": "Stadsforum",
+        "ru": "Stadsforum"
       },
       "city": {
         "en": "Tilburg",
@@ -32,48 +33,20 @@
         "ru": "Бесплатно"
       },
       "note": {
-        "en": "Winter stalls, live music, glühwein and performers",
-        "ru": "Зимние ларьки, живая музыка, глювейн и артисты"
+        "en": "Fire pit, food truck, photo booth with illuminated TILBURG letters",
+        "ru": "Костёр, фудтрак, фотобудка с подсвеченными буквами TILBURG"
       },
-      "url": "https://conceptstoresnederland.nl/marktagenda/winterfair-korvelseweg-20-december-2026-44943/"
+      "url": "https://tilburg.com/agenda/winterse-gezelligheid-op-het-stadsforum/"
     },
     {
-      "id": "kerst-aan-de-haven-2026-12-20",
+      "id": "laatste-kaarten-blauwdruk-2026-12-21",
       "title": {
-        "en": "Christmas at the Piushaven",
-        "ru": "Рождество на Piushaven"
+        "en": "Last Tickets - Collectief BLAUWDRUK",
+        "ru": "Последние билеты - Collectief BLAUWDRUK"
       },
-      "date": "2026-12-20",
-      "time": "14:00",
-      "end": "21:00",
-      "venue": {
-        "en": "Piushaven",
-        "ru": "Piushaven"
-      },
-      "city": {
-        "en": "Tilburg",
-        "ru": "Тилбург"
-      },
-      "category": "family",
-      "status": "free",
-      "price": {
-        "en": "Free",
-        "ru": "Бесплатно"
-      },
-      "note": {
-        "en": "About 30 stalls, winter huts, live music on three stages",
-        "ru": "Около 30 ларьков, зимние хижины, живая музыка на трёх сценах"
-      },
-      "url": "https://infointilburg.com/en/event/kerst-aan-de-haven"
-    },
-    {
-      "id": "houtje-schouwburg-2026-12-20",
-      "title": {
-        "en": "Houtje (3+)",
-        "ru": "Houtje (3+)"
-      },
-      "date": "2026-12-20",
-      "time": "11:00",
+      "date": "2026-12-21",
+      "time": "13:30",
+      "end": "14:15",
       "venue": {
         "en": "Schouwburg & Concertzaal Tilburg",
         "ru": "Схаубург и концертный зал Тилбурга"
@@ -85,23 +58,23 @@
       "category": "theater",
       "status": "on-sale",
       "price": {
-        "en": "€10",
-        "ru": "€10"
+        "en": "€18",
+        "ru": "€18"
       },
       "note": {
-        "en": "Family theater with music and woodwork adventure",
-        "ru": "Семейный театр с музыкой и деревянными приключениями"
+        "en": "Interactive performance in the foyer",
+        "ru": "Интерактивное представление в фойе"
       },
-      "url": "https://www.schouwburgconcertzaaltilburg.nl/nl/agenda/houtje-het-ministerie"
+      "url": "https://www.schouwburgconcertzaaltilburg.nl/nl/agenda/laatste-kaarten-collectief-blauwdruk"
     },
     {
-      "id": "ensemble-ouranos-2026-12-20",
+      "id": "pippi-piraten-2026-12-21",
       "title": {
-        "en": "Ensemble Ouranos: Chamber Music Souvenir",
-        "ru": "Ensemble Ouranos: Камерная музыка Souvenir"
+        "en": "Pippi and the Pirates (6+)",
+        "ru": "Пиппи и пираты (6+)"
       },
-      "date": "2026-12-20",
-      "time": "14:30",
+      "date": "2026-12-21",
+      "time": "15:00",
       "venue": {
         "en": "Schouwburg & Concertzaal Tilburg",
         "ru": "Схаубург и концертный зал Тилбурга"
@@ -110,112 +83,58 @@
         "en": "Tilburg",
         "ru": "Тилбург"
       },
-      "category": "church",
+      "category": "theater",
       "status": "on-sale",
       "price": {
-        "en": "€42 (€16 under 27)",
-        "ru": "€42 (€16 до 27)"
+        "en": "On sale",
+        "ru": "В продаже"
       },
       "note": {
-        "en": "Mozart, Ligeti, Mussorgsky, Poulenc with pianist",
-        "ru": "Моцарт, Лигети, Мусоргский, Пуленк с пианистом"
+        "en": "Family musical with sign language interpreter",
+        "ru": "Семейный мюзикл с сурдопереводчиком"
       },
-      "url": "https://www.schouwburgconcertzaaltilburg.nl/nl/agenda/ensemble-ouranos-kamermuziek-souvenir"
+      "url": "https://www.schouwburgconcertzaaltilburg.nl/nl/agenda/pippi-en-de-piraten-theater-terra"
     },
     {
-      "id": "betoverende-pianisten-cenakel-2026-12-20",
+      "id": "rouwen-vieren-2026-12-21",
       "title": {
-        "en": "Enchanting Pianists: Pianoduo Scholtes & Janssens",
-        "ru": "Завораживающие пианисты: Пианодуо Scholtes & Janssens"
+        "en": "Mourning and Celebrating Tilburg",
+        "ru": "Скорбь и празднование Тилбурга"
       },
-      "date": "2026-12-20",
-      "time": "16:00",
+      "date": "2026-12-21",
+      "time": "12:00",
+      "end": "20:00",
       "venue": {
-        "en": "Het Cenakel",
-        "ru": "Het Cenakel"
+        "en": "Schouwburg & Concertzaal Tilburg",
+        "ru": "Схаубург и концертный зал Тилбурга"
       },
       "city": {
         "en": "Tilburg",
         "ru": "Тилбург"
       },
-      "category": "church",
-      "status": "on-sale",
+      "category": "theater",
+      "status": "free",
       "price": {
-        "en": "€25 (€10 students/12+, free under 12)",
-        "ru": "€25 (€10 студенты/от 12, бесплатно до 12)"
+        "en": "Free",
+        "ru": "Бесплатно"
       },
       "note": {
-        "en": "Debussy, Rimsky-Korsakov, Bach, Tchaikovsky Nutcracker Suite",
-        "ru": "Дебюсси, Римский-Корсаков, Бах, Сюита Щелкунчик Чайковского"
+        "en": "Installation by Tim Hobbelman, Karin Laureijssen & Janine Cloosterman",
+        "ru": "Инсталляция Tim Hobbelman, Karin Laureijssen и Janine Cloosterman"
       },
-      "url": "https://www.cenakel.nl/agenda/552-betoverende-pianisten-21"
+      "url": "https://www.schouwburgconcertzaaltilburg.nl/nl/agenda/rouwen-en-vieren-tilburg"
     },
     {
-      "id": "pjo-matinee-kerst-2026-12-20",
+      "id": "brandpunt-pubquiz-2026-12-21",
       "title": {
-        "en": "PJO Matinee Family Christmas Concert",
-        "ru": "PJO Дневной семейный рождественский концерт"
+        "en": "Brandpunt Pubquiz",
+        "ru": "Паб-квиз Brandpunt"
       },
-      "date": "2026-12-20",
-      "time": "15:00",
-      "venue": {
-        "en": "Paradox",
-        "ru": "Paradox"
-      },
-      "city": {
-        "en": "Tilburg",
-        "ru": "Тилбург"
-      },
-      "category": "music",
-      "status": "on-sale",
-      "price": {
-        "en": "€12–22",
-        "ru": "€12–22"
-      },
-      "note": {
-        "en": "Nutcracker with Edwin Rutten narration, family",
-        "ru": "Щелкунчик с рассказом Edwin Rutten, для семьи"
-      },
-      "url": "https://www.paradoxtilburg.nl/"
-    },
-    {
-      "id": "pjo-avond-kerst-2026-12-20",
-      "title": {
-        "en": "PJO Evening Christmas Concert",
-        "ru": "PJO Вечерний рождественский концерт"
-      },
-      "date": "2026-12-20",
+      "date": "2026-12-21",
       "time": "20:00",
       "venue": {
-        "en": "Paradox",
-        "ru": "Paradox"
-      },
-      "city": {
-        "en": "Tilburg",
-        "ru": "Тилбург"
-      },
-      "category": "music",
-      "status": "on-sale",
-      "price": {
-        "en": "€22",
-        "ru": "€22"
-      },
-      "note": {
-        "en": "Evening Nutcracker version with Edwin Rutten",
-        "ru": "Вечерняя версия Щелкунчика с Edwin Rutten"
-      },
-      "url": "https://www.paradoxtilburg.nl/"
-    },
-    {
-      "id": "sham-69-little-devil-2026-12-20",
-      "title": {
-        "en": "Sham 69",
-        "ru": "Sham 69"
-      },
-      "date": "2026-12-20",
-      "venue": {
-        "en": "Little Devil",
-        "ru": "Little Devil"
+        "en": "Café Brandpunt",
+        "ru": "Café Brandpunt"
       },
       "city": {
         "en": "Tilburg",
@@ -223,15 +142,113 @@
       },
       "category": "nightlife",
       "status": "on-sale",
+      "note": {
+        "en": "Evening pub quiz",
+        "ru": "Вечерний паб-квиз"
+      },
+      "url": "https://tilburg.com/agenda/"
+    },
+    {
+      "id": "hans-grietje-2026-12-22",
+      "title": {
+        "en": "Hansel and Gretel on the Run! (8+)",
+        "ru": "Гансель и Гретель на бегу! (8+)"
+      },
+      "date": "2026-12-22",
+      "time": "15:00",
+      "venue": {
+        "en": "Schouwburg & Concertzaal Tilburg",
+        "ru": "Схаубург и концертный зал Тилбурга"
+      },
+      "city": {
+        "en": "Tilburg",
+        "ru": "Тилбург"
+      },
+      "category": "theater",
+      "status": "on-sale",
+      "note": {
+        "en": "Opera Rebels Collective family show",
+        "ru": "Семейное шоу Opera Rebels Collective"
+      },
+      "url": "https://www.schouwburgconcertzaaltilburg.nl/nl/agenda/hans-grietje-op-de-vlucht-opera-rebels-collective"
+    },
+    {
+      "id": "culs-cult-2026-12-23",
+      "title": {
+        "en": "Cul's Cult",
+        "ru": "Cul's Cult"
+      },
+      "date": "2026-12-23",
+      "venue": {
+        "en": "Cul",
+        "ru": "Cul"
+      },
+      "city": {
+        "en": "Tilburg",
+        "ru": "Тилбург"
+      },
+      "category": "music",
+      "status": "free",
       "price": {
-        "en": "€12.50",
-        "ru": "€12.50"
+        "en": "Free",
+        "ru": "Бесплатно"
       },
       "note": {
-        "en": "UK street-punk legends",
-        "ru": "Легенды британского street-punk"
+        "en": "Free punk/garage evening, Mixed Waste + My Purse",
+        "ru": "Бесплатный вечер панк/гараж, Mixed Waste + My Purse"
       },
-      "url": "https://www.littledevil.nl/"
+      "url": "https://www.013.nl/"
+    },
+    {
+      "id": "top-2000-live-2026-12-26",
+      "title": {
+        "en": "Top 2000 Live: Listen to the Music",
+        "ru": "Top 2000 Live: Listen to the Music"
+      },
+      "date": "2026-12-26",
+      "time": "15:00",
+      "venue": {
+        "en": "Schouwburg & Concertzaal Tilburg",
+        "ru": "Схаубург и концертный зал Тилбурга"
+      },
+      "city": {
+        "en": "Tilburg",
+        "ru": "Тилбург"
+      },
+      "category": "music",
+      "status": "on-sale",
+      "note": {
+        "en": "Hits from the Top 2000 chart",
+        "ru": "Хиты из чарта Top 2000"
+      },
+      "url": "https://www.schouwburgconcertzaaltilburg.nl/nl/agenda/top-2000-live-listen-to-the-music"
+    },
+    {
+      "id": "morrissey-013-2026-12-28",
+      "title": {
+        "en": "Morrissey",
+        "ru": "Morrissey"
+      },
+      "date": "2026-12-28",
+      "venue": {
+        "en": "013",
+        "ru": "013"
+      },
+      "city": {
+        "en": "Tilburg",
+        "ru": "Тилбург"
+      },
+      "category": "music",
+      "status": "sold-out",
+      "price": {
+        "en": "Sold out",
+        "ru": "Распродано"
+      },
+      "note": {
+        "en": "British pop-rock legend",
+        "ru": "Легенда британского поп-рока"
+      },
+      "url": "https://www.013.nl/"
     }
   ]
 }
