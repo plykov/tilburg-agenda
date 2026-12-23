@@ -1,51 +1,53 @@
 {
   "schema": "tilburg.agenda.v1",
-  "deliveryId": "86a33512-5737-4091-9b89-7804dad7a0f6",
-  "generatedAt": "2026-12-22T08:06:00+01:00",
+  "deliveryId": "7af39908-8698-4d20-98b0-0a5eab7b2d3a",
+  "generatedAt": "2026-12-23T08:07:00+01:00",
   "source": "Grok daily automation 08:00 Amsterdam",
   "headline": {
-    "en": "Christmas countdown: family opera Hansel & Gretel and geopolitical year-end show at Schouwburg, winter coziness on Stadsforum",
-    "ru": "Обратный отсчёт до Рождества: семейная опера Гансель и Гретель и геополитическое итоговое шоу в Схаубурге, зимняя уютность на Стадсфоруме"
+    "en": "Christmas Eve approaches: free punk at Cul, Next to Normal on waitlist, and torch procession tomorrow.",
+    "ru": "Канун Рождества приближается: бесплатный панк в Cul, Next to Normal в листе ожидания и факельное шествие завтра."
   },
   "events": [
     {
-      "id": "hans-grietje-2026-12-22",
+      "id": "culs-cult-mixed-waste-my-purse-2026-12-23",
       "title": {
-        "en": "Hansel and Gretel on the Run! (8+)",
-        "ru": "Гансель и Гретель на бегу! (8+)"
+        "en": "Cul's Cult: Mixed Waste + My Purse",
+        "ru": "Cul's Cult: Mixed Waste + My Purse"
       },
-      "date": "2026-12-22",
-      "time": "15:00",
+      "date": "2026-12-23",
+      "time": "21:00",
+      "end": "22:45",
       "venue": {
-        "en": "Schouwburg & Concertzaal Tilburg",
-        "ru": "Схаубург и концертный зал Тилбурга"
+        "en": "Cul de Sac",
+        "ru": "Cul de Sac"
       },
       "city": {
         "en": "Tilburg",
         "ru": "Тилбург"
       },
-      "category": "theater",
-      "status": "on-sale",
+      "category": "music",
+      "status": "free",
       "price": {
-        "en": "€18.25",
-        "ru": "€18.25"
+        "en": "Free",
+        "ru": "Бесплатно"
       },
       "note": {
-        "en": "Family opera by Opera Rebels Collective on Humperdinck music",
-        "ru": "Семейная опера Opera Rebels Collective на музыку Хумпердинка"
+        "en": "Free punk/garage night with emerging Dutch and Belgian bands; arrive early as it fills up.",
+        "ru": "Бесплатный панк/гараж-вечер с начинающими голландскими и бельгийскими группами; приходите рано, так как быстро заполняется."
       },
-      "url": "https://www.schouwburgconcertzaaltilburg.nl/nl/agenda/hans-grietje-op-de-vlucht-opera-rebels-collective"
+      "url": "https://www.013.nl/en/events/152590/culs-cult"
     },
     {
-      "id": "boekestijn-de-wijk-2026-12-22",
+      "id": "next-to-normal-willemijn-verkaik-2026-12-23",
       "title": {
-        "en": "Boekestijn & De Wijk Live: Year-end 26",
-        "ru": "Boekestijn & De Wijk Live: Итоги 26"
+        "en": "Next to Normal",
+        "ru": "Next to Normal"
       },
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "time": "20:15",
+      "end": "22:35",
       "venue": {
-        "en": "Schouwburg & Concertzaal Tilburg",
+        "en": "Schouwburg Concertzaal Tilburg",
         "ru": "Схаубург и концертный зал Тилбурга"
       },
       "city": {
@@ -53,30 +55,59 @@
         "ru": "Тилбург"
       },
       "category": "theater",
-      "status": "on-sale",
+      "status": "sold-out",
       "price": {
-        "en": "from €26.50",
-        "ru": "от €26.50"
+        "en": "From €34",
+        "ru": "От €34"
       },
       "note": {
-        "en": "Geopolitical year-end theater college with Rob de Wijk",
-        "ru": "Геополитический итоговый театральный колледж с Робом де Вейком"
+        "en": "Pulitzer-winning musical with Willemijn Verkaik; waitlist for remaining tickets.",
+        "ru": "Мюзикл-победитель Пулитцеровской премии с Виллемейн Веркайк; лист ожидания на оставшиеся билеты."
       },
-      "url": "https://www.schouwburgconcertzaaltilburg.nl/nl/agenda/boekestijn-de-wijk-live-eindejaars-26"
+      "url": "https://www.schouwburgconcertzaaltilburg.nl/nl/agenda/next-to-normal-willemijn-verkaik"
     },
     {
-      "id": "winterse-gezelligheid-stadsforum-2026-12-22",
+      "id": "kerstkoor-belle-vue-2026-12-23",
       "title": {
-        "en": "Winter Coziness on Stadsforum",
-        "ru": "Зимняя уютность на Стадсфоруме"
+        "en": "Christmas Choir Under the Tree at Belle Vue",
+        "ru": "Рождественский хор под ёлкой на Belle Vue"
       },
-      "date": "2026-12-21",
-      "endDate": "2026-12-24",
-      "time": "12:00",
-      "end": "16:00",
+      "date": "2026-12-23",
+      "time": "18:00",
+      "end": "20:30",
       "venue": {
-        "en": "Stadsforum",
-        "ru": "Stadsforum"
+        "en": "Belle Vue plein / Korte Heuvel",
+        "ru": "Площадь Belle Vue / Korte Heuvel"
+      },
+      "city": {
+        "en": "Tilburg",
+        "ru": "Тилбург"
+      },
+      "category": "church",
+      "status": "free",
+      "price": {
+        "en": "Free",
+        "ru": "Бесплатно"
+      },
+      "note": {
+        "en": "Free Christmas choir under the tree with winter drinks nearby.",
+        "ru": "Бесплатный рождественский хор под ёлкой с зимними напитками поблизости."
+      },
+      "url": "https://tilburg.com/agenda/koek-zopie-bij-winter-bij-belle-vue/"
+    },
+    {
+      "id": "rouwen-en-vieren-kas-2026-12-23",
+      "title": {
+        "en": "Mourning and Celebrating Tilburg Greenhouse",
+        "ru": "Теплица Скорби и Празднования Тилбург"
+      },
+      "date": "2026-12-23",
+      "endDate": "2026-12-27",
+      "time": "12:00",
+      "end": "20:00",
+      "venue": {
+        "en": "Schouwburg terrace (Boove & Benee)",
+        "ru": "Терраса Схаубурга (Boove & Benee)"
       },
       "city": {
         "en": "Tilburg",
@@ -89,153 +120,52 @@
         "ru": "Бесплатно"
       },
       "note": {
-        "en": "Winter atmosphere in the city center",
-        "ru": "Зимняя атмосфера в центре города"
-      },
-      "url": "https://tilburg.com/agenda/"
-    },
-    {
-      "id": "rouwen-vieren-2026-12-22",
-      "title": {
-        "en": "Mourning and Celebrating Tilburg",
-        "ru": "Скорбь и празднование Тилбурга"
-      },
-      "date": "2026-12-22",
-      "time": "12:00",
-      "venue": {
-        "en": "Schouwburg & Concertzaal Tilburg",
-        "ru": "Схаубург и концертный зал Тилбурга"
-      },
-      "city": {
-        "en": "Tilburg",
-        "ru": "Тилбург"
-      },
-      "category": "theater",
-      "status": "free",
-      "price": {
-        "en": "Free",
-        "ru": "Бесплатно"
-      },
-      "note": {
-        "en": "Installation by Tim Hobbelman, Karin Laureijssen & Janine Cloosterman",
-        "ru": "Инсталляция Tim Hobbelman, Karin Laureijssen и Janine Cloosterman"
+        "en": "Free walk-in greenhouse for remembrance and quiet until 27 Dec.",
+        "ru": "Бесплатная теплица для воспоминаний и тишины до 27 декабря."
       },
       "url": "https://www.schouwburgconcertzaaltilburg.nl/nl/agenda/rouwen-en-vieren-tilburg"
     },
     {
-      "id": "013-backstage-2026-12-22",
+      "id": "fakkels-voor-vrede-2026-12-24",
       "title": {
-        "en": "013 Backstage Tour",
-        "ru": "013 Backstage Tour"
+        "en": "Torches for Peace",
+        "ru": "Факелы за мир"
       },
-      "date": "2026-12-22",
-      "time": "13:00",
+      "date": "2026-12-24",
+      "time": "18:00",
+      "end": "22:00",
       "venue": {
-        "en": "013",
-        "ru": "013"
+        "en": "Stadsforum / city center route",
+        "ru": "Стадсфорум / маршрут по центру города"
       },
       "city": {
         "en": "Tilburg",
         "ru": "Тилбург"
       },
-      "category": "music",
-      "status": "sold-out",
-      "price": {
-        "en": "Sold out",
-        "ru": "Распродано"
-      },
-      "note": {
-        "en": "Exclusive backstage tour with welcome drink",
-        "ru": "Эксклюзивная экскурсия за кулисы с приветственным напитком"
-      },
-      "url": "https://www.013.nl/"
-    },
-    {
-      "id": "little-devil-bieravond-2026-12-22",
-      "title": {
-        "en": "Beer Evening: Devil's Beer Menu",
-        "ru": "Вечер пива: Дьявольское пивное меню"
-      },
-      "date": "2026-12-22",
-      "time": "17:00",
-      "venue": {
-        "en": "Little Devil",
-        "ru": "Little Devil"
-      },
-      "city": {
-        "en": "Tilburg",
-        "ru": "Тилбург"
-      },
-      "category": "nightlife",
+      "category": "festival",
       "status": "free",
       "price": {
-        "en": "Free entry",
-        "ru": "Бесплатный вход"
+        "en": "Torch €5–5.50",
+        "ru": "Факел €5–5.50"
       },
       "note": {
-        "en": "Fleece Navidad edition with DJ",
-        "ru": "Издание Fleece Navidad с диджеем"
+        "en": "29th edition torch procession for peace and connection; buy torch in advance.",
+        "ru": "29-е издание факельного шествия за мир и связь; купите факел заранее."
       },
-      "url": "https://www.littledevil.nl/"
+      "url": "https://tilburg.com/agenda/loop-op-kerstavond-mee-met-fakkels-voor-vrede-in-tilburg/"
     },
     {
-      "id": "next-to-normal-2026-12-23",
+      "id": "013-backstage-tour-2026-12-23",
       "title": {
-        "en": "Next to Normal",
-        "ru": "Next to Normal"
+        "en": "013 Backstage Tour",
+        "ru": "Экскурсия за кулисы 013"
       },
       "date": "2026-12-23",
-      "time": "20:15",
+      "time": "13:00",
+      "end": "17:00",
       "venue": {
-        "en": "Schouwburg & Concertzaal Tilburg",
-        "ru": "Схаубург и концертный зал Тилбурга"
-      },
-      "city": {
-        "en": "Tilburg",
-        "ru": "Тилбург"
-      },
-      "category": "theater",
-      "status": "on-sale",
-      "note": {
-        "en": "Musical with Willemijn Verkaik",
-        "ru": "Мюзикл с Виллемейн Веркайк"
-      },
-      "url": "https://www.schouwburgconcertzaaltilburg.nl/nl/agenda"
-    },
-    {
-      "id": "top-2000-live-2026-12-26",
-      "title": {
-        "en": "Top 2000 Live: Listen to the Music",
-        "ru": "Top 2000 Live: Listen to the Music"
-      },
-      "date": "2026-12-26",
-      "time": "15:00",
-      "venue": {
-        "en": "Schouwburg & Concertzaal Tilburg",
-        "ru": "Схаубург и концертный зал Тилбурга"
-      },
-      "city": {
-        "en": "Tilburg",
-        "ru": "Тилбург"
-      },
-      "category": "music",
-      "status": "on-sale",
-      "note": {
-        "en": "Hits from the Top 2000 chart",
-        "ru": "Хиты из чарта Top 2000"
-      },
-      "url": "https://www.schouwburgconcertzaaltilburg.nl/nl/agenda/top-2000-live-listen-to-the-music"
-    },
-    {
-      "id": "morrissey-013-2026-12-28",
-      "title": {
-        "en": "Morrissey",
-        "ru": "Morrissey"
-      },
-      "date": "2026-12-28",
-      "venue": {
-        "en": "013",
-        "ru": "013"
+        "en": "013 Poppodium",
+        "ru": "013 Poppodium"
       },
       "city": {
         "en": "Tilburg",
@@ -244,14 +174,14 @@
       "category": "music",
       "status": "sold-out",
       "price": {
-        "en": "Sold out",
-        "ru": "Распродано"
+        "en": "€15",
+        "ru": "€15"
       },
       "note": {
-        "en": "British pop-rock legend",
-        "ru": "Легенда британского поп-рока"
+        "en": "Sold-out exclusive backstage tours at 13:00 and 15:30.",
+        "ru": "Распроданные эксклюзивные экскурсии за кулисы в 13:00 и 15:30."
       },
-      "url": "https://www.013.nl/"
+      "url": "https://www.013.nl/programma/164459/013-backstage-tours"
     }
   ]
 }
