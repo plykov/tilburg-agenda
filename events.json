@@ -1,110 +1,52 @@
 {
   "schema": "tilburg.agenda.v1",
-  "deliveryId": "7af39908-8698-4d20-98b0-0a5eab7b2d3a",
-  "generatedAt": "2026-12-23T08:07:00+01:00",
+  "deliveryId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+  "generatedAt": "2026-12-24T08:07:00+01:00",
   "source": "Grok daily automation 08:00 Amsterdam",
   "headline": {
-    "en": "Christmas Eve approaches: free punk at Cul, Next to Normal on waitlist, and torch procession tomorrow.",
-    "ru": "Канун Рождества приближается: бесплатный панк в Cul, Next to Normal в листе ожидания и факельное шествие завтра."
+    "en": "Christmas Eve in Tilburg: free torch procession for peace, mourning greenhouse, and bar nights amid quiet stages.",
+    "ru": "Канун Рождества в Тилбурге: бесплатное факельное шествие за мир, теплица скорби и барные вечера при тихих сценах."
   },
   "events": [
     {
-      "id": "culs-cult-mixed-waste-my-purse-2026-12-23",
+      "id": "fakkels-voor-vrede-2026-12-24",
       "title": {
-        "en": "Cul's Cult: Mixed Waste + My Purse",
-        "ru": "Cul's Cult: Mixed Waste + My Purse"
+        "en": "Torches for Peace",
+        "ru": "Факелы за мир"
       },
-      "date": "2026-12-23",
-      "time": "21:00",
-      "end": "22:45",
-      "venue": {
-        "en": "Cul de Sac",
-        "ru": "Cul de Sac"
-      },
-      "city": {
-        "en": "Tilburg",
-        "ru": "Тилбург"
-      },
-      "category": "music",
-      "status": "free",
-      "price": {
-        "en": "Free",
-        "ru": "Бесплатно"
-      },
-      "note": {
-        "en": "Free punk/garage night with emerging Dutch and Belgian bands; arrive early as it fills up.",
-        "ru": "Бесплатный панк/гараж-вечер с начинающими голландскими и бельгийскими группами; приходите рано, так как быстро заполняется."
-      },
-      "url": "https://www.013.nl/en/events/152590/culs-cult"
-    },
-    {
-      "id": "next-to-normal-willemijn-verkaik-2026-12-23",
-      "title": {
-        "en": "Next to Normal",
-        "ru": "Next to Normal"
-      },
-      "date": "2026-12-23",
-      "time": "20:15",
-      "end": "22:35",
-      "venue": {
-        "en": "Schouwburg Concertzaal Tilburg",
-        "ru": "Схаубург и концертный зал Тилбурга"
-      },
-      "city": {
-        "en": "Tilburg",
-        "ru": "Тилбург"
-      },
-      "category": "theater",
-      "status": "sold-out",
-      "price": {
-        "en": "From €34",
-        "ru": "От €34"
-      },
-      "note": {
-        "en": "Pulitzer-winning musical with Willemijn Verkaik; waitlist for remaining tickets.",
-        "ru": "Мюзикл-победитель Пулитцеровской премии с Виллемейн Веркайк; лист ожидания на оставшиеся билеты."
-      },
-      "url": "https://www.schouwburgconcertzaaltilburg.nl/nl/agenda/next-to-normal-willemijn-verkaik"
-    },
-    {
-      "id": "kerstkoor-belle-vue-2026-12-23",
-      "title": {
-        "en": "Christmas Choir Under the Tree at Belle Vue",
-        "ru": "Рождественский хор под ёлкой на Belle Vue"
-      },
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "time": "18:00",
-      "end": "20:30",
+      "end": "22:00",
       "venue": {
-        "en": "Belle Vue plein / Korte Heuvel",
-        "ru": "Площадь Belle Vue / Korte Heuvel"
+        "en": "Willemsplein / city center route",
+        "ru": "Виллемсплейн / маршрут по центру города"
       },
       "city": {
         "en": "Tilburg",
         "ru": "Тилбург"
       },
-      "category": "church",
+      "category": "festival",
       "status": "free",
       "price": {
-        "en": "Free",
-        "ru": "Бесплатно"
+        "en": "Torch €5–5.50 optional",
+        "ru": "Факел €5–5.50 по желанию"
       },
       "note": {
-        "en": "Free Christmas choir under the tree with winter drinks nearby.",
-        "ru": "Бесплатный рождественский хор под ёлкой с зимними напитками поблизости."
+        "en": "29th edition torch walk for peace, tolerance and connection; start at Willemsplein.",
+        "ru": "29-е издание факельного шествия за мир, терпимость и связь; старт на Виллемсплейн."
       },
-      "url": "https://tilburg.com/agenda/koek-zopie-bij-winter-bij-belle-vue/"
+      "url": "https://tilburg.com/agenda/loop-op-kerstavond-mee-met-fakkels-voor-vrede-in-tilburg/"
     },
     {
-      "id": "rouwen-en-vieren-kas-2026-12-23",
+      "id": "rouwen-en-vieren-kas-2026-12-24",
       "title": {
         "en": "Mourning and Celebrating Tilburg Greenhouse",
         "ru": "Теплица Скорби и Празднования Тилбург"
       },
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "endDate": "2026-12-27",
       "time": "12:00",
-      "end": "20:00",
+      "end": "22:00",
       "venue": {
         "en": "Schouwburg terrace (Boove & Benee)",
         "ru": "Терраса Схаубурга (Boove & Benee)"
@@ -120,49 +62,49 @@
         "ru": "Бесплатно"
       },
       "note": {
-        "en": "Free walk-in greenhouse for remembrance and quiet until 27 Dec.",
-        "ru": "Бесплатная теплица для воспоминаний и тишины до 27 декабря."
+        "en": "Free walk-in greenhouse for remembrance until 27 Dec; open longer today.",
+        "ru": "Бесплатная теплица для воспоминаний до 27 декабря; сегодня открыта дольше."
       },
       "url": "https://www.schouwburgconcertzaaltilburg.nl/nl/agenda/rouwen-en-vieren-tilburg"
     },
     {
-      "id": "fakkels-voor-vrede-2026-12-24",
+      "id": "winterse-gezelligheid-stadsforum-2026-12-24",
       "title": {
-        "en": "Torches for Peace",
-        "ru": "Факелы за мир"
+        "en": "Winter Cosiness at Stadsforum",
+        "ru": "Зимний уют на Стадсфорум"
       },
       "date": "2026-12-24",
-      "time": "18:00",
-      "end": "22:00",
+      "time": "12:00",
+      "end": "16:00",
       "venue": {
-        "en": "Stadsforum / city center route",
-        "ru": "Стадсфорум / маршрут по центру города"
+        "en": "Stadsforum",
+        "ru": "Стадсфорум"
       },
       "city": {
         "en": "Tilburg",
         "ru": "Тилбург"
       },
-      "category": "festival",
+      "category": "family",
       "status": "free",
       "price": {
-        "en": "Torch €5–5.50",
-        "ru": "Факел €5–5.50"
+        "en": "Free",
+        "ru": "Бесплатно"
       },
       "note": {
-        "en": "29th edition torch procession for peace and connection; buy torch in advance.",
-        "ru": "29-е издание факельного шествия за мир и связь; купите факел заранее."
+        "en": "Fire pit, food truck and photo booth until 16:00 on Christmas Eve.",
+        "ru": "Костёр, фудтрак и фотобудка до 16:00 в канун Рождества."
       },
-      "url": "https://tilburg.com/agenda/loop-op-kerstavond-mee-met-fakkels-voor-vrede-in-tilburg/"
+      "url": "https://tilburg.com/agenda/winterse-gezelligheid-op-het-stadsforum/"
     },
     {
-      "id": "013-backstage-tour-2026-12-23",
+      "id": "013-backstage-tour-2026-12-24",
       "title": {
         "en": "013 Backstage Tour",
         "ru": "Экскурсия за кулисы 013"
       },
-      "date": "2026-12-23",
-      "time": "13:00",
-      "end": "17:00",
+      "date": "2026-12-24",
+      "time": "12:00",
+      "end": "13:30",
       "venue": {
         "en": "013 Poppodium",
         "ru": "013 Poppodium"
@@ -178,10 +120,198 @@
         "ru": "€15"
       },
       "note": {
-        "en": "Sold-out exclusive backstage tours at 13:00 and 15:30.",
-        "ru": "Распроданные эксклюзивные экскурсии за кулисы в 13:00 и 15:30."
+        "en": "Sold-out exclusive backstage tour including drink and cake.",
+        "ru": "Распроданная эксклюзивная экскурсия за кулисы с напитком и пирожным."
       },
-      "url": "https://www.013.nl/programma/164459/013-backstage-tours"
+      "url": "https://www.013.nl/programma/164467/013-backstage-tour"
+    },
+    {
+      "id": "little-devil-stille-nacht-2026-12-24",
+      "title": {
+        "en": "Silent Night at Little Devil",
+        "ru": "Тихая ночь в Little Devil"
+      },
+      "date": "2026-12-24",
+      "time": "17:00",
+      "venue": {
+        "en": "Little Devil",
+        "ru": "Little Devil"
+      },
+      "city": {
+        "en": "Tilburg",
+        "ru": "Тилбург"
+      },
+      "category": "nightlife",
+      "status": "free",
+      "price": {
+        "en": "Free",
+        "ru": "Бесплатно"
+      },
+      "note": {
+        "en": "Christmas carols and special Christmas beer with DJ.",
+        "ru": "Рождественские гимны и специальное рождественское пиво с DJ."
+      },
+      "url": "https://www.littledevil.nl/"
+    },
+    {
+      "id": "polly-on-thursday-2026-12-24",
+      "title": {
+        "en": "Polly on Thursday",
+        "ru": "Polly on Thursday"
+      },
+      "date": "2026-12-24",
+      "time": "21:00",
+      "end": "02:00",
+      "venue": {
+        "en": "Polly Maggoo",
+        "ru": "Polly Maggoo"
+      },
+      "city": {
+        "en": "Tilburg",
+        "ru": "Тилбург"
+      },
+      "category": "nightlife",
+      "status": "on-sale",
+      "note": {
+        "en": "Student party night even on Christmas Eve.",
+        "ru": "Студенческая вечеринка даже в канун Рождества."
+      },
+      "url": "https://www.uitagenda.nl/evenement/87501/polly-on-thursday"
+    },
+    {
+      "id": "xmas-party-jaxx-marina-2026-12-24",
+      "title": {
+        "en": "XMAS Party with Wim Franke & Jordy van den Boer",
+        "ru": "XMAS Party с Вим Франке и Йорди ван ден Бур"
+      },
+      "date": "2026-12-24",
+      "time": "18:30",
+      "end": "00:00",
+      "venue": {
+        "en": "Jaxx Marina",
+        "ru": "Jaxx Marina"
+      },
+      "city": {
+        "en": "Tilburg",
+        "ru": "Тилбург"
+      },
+      "category": "music",
+      "status": "on-sale",
+      "price": {
+        "en": "€55 excl. food/drink",
+        "ru": "€55 без еды/напитков"
+      },
+      "note": {
+        "en": "Bingo show and Dutch hits at Piushaven; kids under 12 free.",
+        "ru": "Бинго-шоу и голландские хиты в Пиушавен; дети до 12 бесплатно."
+      },
+      "url": "https://tilburg.com/nieuws/tilburg-pakt-uit-met-drie-weken-vol-feest-en-evenementen-dit-zijn-de-weekend-uittips-xxxl/"
+    },
+    {
+      "id": "kerstviering-klooster-nieuwkerk-goirle-2026-12-24",
+      "title": {
+        "en": "Christmas Celebration at Klooster Nieuwkerk",
+        "ru": "Рождественское празднование в Клоостер Ньюкерк"
+      },
+      "date": "2026-12-24",
+      "time": "19:30",
+      "end": "23:00",
+      "venue": {
+        "en": "Klooster Nieuwkerk Goirle",
+        "ru": "Клоостер Ньюкерк Горле"
+      },
+      "city": {
+        "en": "Goirle",
+        "ru": "Горле"
+      },
+      "category": "church",
+      "status": "on-sale",
+      "note": {
+        "en": "Christmas service in the chapel followed by drinks; reserve for borrel.",
+        "ru": "Рождественская служба в часовне с последующими напитками; бронируйте для борреля."
+      },
+      "url": "https://tilburg.com/agenda/278681/"
+    },
+    {
+      "id": "winterparadijs-udenhout-2026-12-24",
+      "title": {
+        "en": "Winter Paradise Udenhout",
+        "ru": "Зимний рай Уденхаут"
+      },
+      "date": "2026-12-24",
+      "endDate": "2027-01-03",
+      "venue": {
+        "en": "Winterparadijs Udenhout",
+        "ru": "Винтерпарадейс Уденхаут"
+      },
+      "city": {
+        "en": "Udenhout",
+        "ru": "Уденхаут"
+      },
+      "category": "family",
+      "status": "on-sale",
+      "price": {
+        "en": "Skating €3",
+        "ru": "Катание €3"
+      },
+      "note": {
+        "en": "Ice rink open through 3 Jan; check daily times.",
+        "ru": "Каток открыт до 3 января; проверяйте ежедневное время."
+      },
+      "url": "https://tilburg.com/agenda/winterparadijs-udenhout-keert-terug-met-ijsbaan-en-winterse-activiteiten/"
+    },
+    {
+      "id": "top-2000-live-schouwburg-2026-12-26",
+      "title": {
+        "en": "Top 2000 Live",
+        "ru": "Top 2000 Live"
+      },
+      "date": "2026-12-26",
+      "time": "10:00",
+      "venue": {
+        "en": "Schouwburg Concertzaal Tilburg",
+        "ru": "Схаубург и концертный зал Тилбурга"
+      },
+      "city": {
+        "en": "Tilburg",
+        "ru": "Тилбург"
+      },
+      "category": "music",
+      "status": "on-sale",
+      "note": {
+        "en": "Listen to the Music – Top 2000 celebration.",
+        "ru": "Слушай музыку – празднование Top 2000."
+      },
+      "url": "https://www.schouwburgconcertzaaltilburg.nl/nl/agenda"
+    },
+    {
+      "id": "4am-nostalgia-night-013-2026-12-26",
+      "title": {
+        "en": "4AM Nostalgia Night",
+        "ru": "Ночь ностальгии 4AM"
+      },
+      "date": "2026-12-26",
+      "time": "23:00",
+      "end": "04:00",
+      "venue": {
+        "en": "013 Poppodium",
+        "ru": "013 Poppodium"
+      },
+      "city": {
+        "en": "Tilburg",
+        "ru": "Тилбург"
+      },
+      "category": "nightlife",
+      "status": "on-sale",
+      "price": {
+        "en": "From €13.50",
+        "ru": "От €13.50"
+      },
+      "note": {
+        "en": "Christmas edition of hip-hop and R&B nostalgia.",
+        "ru": "Рождественская версия ностальгии по хип-хопу и R&B."
+      },
+      "url": "https://www.013.nl/programma/161869/4am"
     }
   ]
 }
