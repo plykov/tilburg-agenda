@@ -1,50 +1,103 @@
 {
   "schema": "tilburg.news.v1",
-  "deliveryId": "08644435-2792-444f-8974-2b44d3a1d0a0",
-  "generatedAt": "2026-12-23T19:11:58+01:00",
+  "deliveryId": "79b81924-6f48-48c8-8eb2-81fe876ef3c4",
+  "generatedAt": "2026-12-24T19:20:00+01:00",
   "timezone": "Europe/Amsterdam",
-  "source": "Grok verified permalinks 19:11 Amsterdam",
+  "source": "Grok verified permalinks 19:20 Amsterdam",
   "headline": {
-    "nl": "Tilburgse hondenbelasting wordt duurste van Nederland; digitale diensten deels offline met feestdagen",
-    "en": "Tilburg dog tax becomes highest in the Netherlands; digital services partly offline during holidays",
-    "ru": "Налог на собак в Тилбурге станет самым высоким в Нидерландах; цифровые услуги частично отключены на праздники"
+    "nl": "Politie en EOD onderzoeken vuurwerk in Tilburg-Noord; digitale diensten deels offline vanaf vanavond",
+    "en": "Police and EOD investigate fireworks in Tilburg-Noord; digital services partly offline from this evening",
+    "ru": "Полиция и EOD расследуют фейерверки в Тилбург-Норд; цифровые услуги частично отключены с вечера"
   },
   "headlineLangNote": "ui-translated",
   "itemCount": 10,
   "items": [
     {
-      "id": "omroep-tilburg-2026-12-23-hondenbelasting",
+      "id": "omroep-tilburg-2026-12-24-vuurwerk-tartinistraat",
       "sourceId": "omroep-tilburg",
       "sourceName": "Omroep Tilburg",
-      "category": "omroep",
-      "publishedAt": "2026-12-23T11:57:00+01:00",
+      "category": "incident",
+      "publishedAt": "2026-12-24T15:03:00+01:00",
       "title": {
-        "nl": "Tilburgse hondenbelasting duurste van Nederland in 2027"
+        "nl": "Politie en explosievenexperts onderzoeken woning in Tilburg vanwege mogelijk illegaal vuurwerk"
       },
       "teaser": {
-        "nl": "De hondenbelasting in Tilburg gaat in het nieuwe jaar omhoog. Hondenbezitters betalen vanaf 1 januari minimaal 133,70 euro per jaar. Tilburgers betalen daarmee de hoogste hondenbelasting van Nederland."
+        "nl": "De politie doet sinds woensdagavond onderzoek in een woning aan de Tartinistraat in Tilburg. Mogelijk ligt er illegaal vuurwerk in het huis. Ook de Explosieven Opruimingsdienst Defensie (EOD) is ingeschakeld."
       },
       "langNote": "source-nl",
-      "url": "https://www.omroeptilburg.nl/regio/tilburg/tilburgse-hondenbelasting-duurste-van-nederland-in-2027/",
+      "url": "https://www.omroeptilburg.nl/regio/tilburg/politie-en-explosievenexperts-onderzoeken-woning-in-tilburg-vanwege-mogelijk-illegaal-vuurwerk/",
+      "paywall": false,
+      "city": "Tilburg",
+      "area": "Tartinistraat",
+      "tags": ["politie", "vuurwerk"]
+    },
+    {
+      "id": "omroep-brabant-2026-12-24-etz-elisabeth",
+      "sourceId": "omroep-brabant",
+      "sourceName": "Omroep Brabant",
+      "category": "omroep",
+      "publishedAt": "2026-12-24T13:59:00+01:00",
+      "title": {
+        "nl": "Eerste deel nieuwbouw ETZ Elisabeth in Tilburg opgeleverd"
+      },
+      "teaser": {
+        "nl": "Het Elisabeth-TweeSteden Ziekenhuis heeft het nieuwe acute centrum en de verpleegtoren bij ETZ Elisabeth opgeleverd gekregen. De gebouwen worden in april 2027 in gebruik genomen."
+      },
+      "langNote": "source-nl",
+      "url": "https://www.omroepbrabant.nl/nieuws/6040885/eerste-deel-nieuwbouw-etz-elisabeth-in-tilburg-opgeleverd",
       "paywall": false,
       "city": "Tilburg"
     },
     {
-      "id": "omroep-tilburg-2026-12-23-goirle-zwembad",
+      "id": "omroep-tilburg-2026-12-24-fatbikes-oisterwijk",
+      "sourceId": "omroep-tilburg",
+      "sourceName": "Omroep Tilburg",
+      "category": "incident",
+      "publishedAt": "2026-12-24T12:32:00+01:00",
+      "title": {
+        "nl": "Drie mannen op fatbikes gewond bij aanrijding in Oisterwijk"
+      },
+      "teaser": {
+        "nl": "Drie mannen op twee fatbikes zijn donderdagochtend gewond geraakt bij een aanrijding met een auto in Oisterwijk. Het ongeluk gebeurde op de oversteekplaats bij het Stroomdalpad en de Balbian Versterlaan."
+      },
+      "langNote": "source-nl",
+      "url": "https://www.omroeptilburg.nl/regio/oisterwijk/drie-mannen-op-fatbikes-gewond-bij-aanrijding-in-oisterwijk/",
+      "paywall": false,
+      "city": "Oisterwijk"
+    },
+    {
+      "id": "omroep-tilburg-2026-12-24-voedselbank",
       "sourceId": "omroep-tilburg",
       "sourceName": "Omroep Tilburg",
       "category": "omroep",
-      "publishedAt": "2026-12-23T13:20:00+01:00",
+      "publishedAt": "2026-12-24T12:00:00+01:00",
       "title": {
-        "nl": "Goirle verliest hoogstwaarschijnlijk zwembad in 2028, buitenbad sluit per direct"
+        "nl": "Extra drukte bij Voedselbank Tilburg: ‘Dit is onze drukste periode’"
       },
       "teaser": {
-        "nl": "Het buitenbad van zwembad Waterspoor in Goirle gaat dicht. Het is waarschijnlijk het begin van het einde, want de gemeente houdt er rekening mee dat het gehele zwembadcomplex in 2028 sluit."
+        "nl": "Bij Voedselbank Tilburg draait alles op volle toeren in de aanloop naar kerst. Er komen extra donaties binnen en ook het aantal mensen dat gebruikmaakt van de voedselbank neemt toe. Ieder huishouden krijgt een kerstpakket."
       },
       "langNote": "source-nl",
-      "url": "https://www.omroeptilburg.nl/regio/goirle/goirle-verliest-hoogstwaarschijnlijk-zwembad-in-2028-buitenbad-sluit-per-direct/",
+      "url": "https://www.omroeptilburg.nl/regio/tilburg/extra-drukte-bij-voedselbank-tilburg-dit-is-onze-drukste-periode/",
       "paywall": false,
-      "city": "Goirle"
+      "city": "Tilburg"
+    },
+    {
+      "id": "omroep-tilburg-2026-12-24-wijkevoort",
+      "sourceId": "omroep-tilburg",
+      "sourceName": "Omroep Tilburg",
+      "category": "omroep",
+      "publishedAt": "2026-12-24T12:11:00+01:00",
+      "title": {
+        "nl": "Wijkevoort kan voorbeeld worden voor andere bedrijventerreinen"
+      },
+      "teaser": {
+        "nl": "Wijkevoort, het beoogde bedrijventerrein aan de westkant van Tilburg, houdt rekening met water, natuur en de landschappelijke inrichting. Daarmee kan het terrein een voorbeeld worden voor andere bedrijventerreinen."
+      },
+      "langNote": "source-nl",
+      "url": "https://www.omroeptilburg.nl/regio/tilburg/wijkevoort-kan-voorbeeld-worden-voor-andere-bedrijventerreinen/",
+      "paywall": false,
+      "city": "Tilburg"
     },
     {
       "id": "omroep-tilburg-2026-12-23-dwarsligger",
@@ -74,7 +127,7 @@
         "nl": "Digitale dienstverlening deels offline tijdens feestdagen"
       },
       "teaser": {
-        "nl": "De gemeente Tilburg neemt tijdens de kerst- en nieuwjaarsperiode extra maatregelen om haar digitale systemen en gegevens te beschermen."
+        "nl": "De gemeente Tilburg haalt preventief een deel van de digitale dienstverlening offline van donderdag 24 december 18:00 uur tot maandag 28 december 07:00 uur vanwege verhoogd risico op cyberaanvallen."
       },
       "langNote": "source-nl",
       "url": "https://www.tilburg.nl/nieuws/item/digitale-dienstverlening-deels-offline-tijdens-feestdagen/",
@@ -91,7 +144,7 @@
         "nl": "Meedenken over openbare laadplekken"
       },
       "teaser": {
-        "nl": "Steeds meer Tilburgers stappen over op elektrisch rijden. De gemeente en Vattenfall hebben een kaart gemaakt met voorgestelde plekken voor nieuwe openbare laadpalen. Inwoners kunnen reageren tot 31 december."
+        "nl": "De gemeente en Vattenfall hebben een kaart gemaakt met voorgestelde plekken voor nieuwe openbare laadpalen. Inwoners kunnen reageren tot en met 31 december 2026."
       },
       "langNote": "source-nl",
       "url": "https://www.tilburg.nl/nieuws/item/meedenken-over-openbare-laadplekken/",
@@ -108,47 +161,12 @@
         "nl": "Aantal parkeertarieven verandert per 1 januari 2027"
       },
       "teaser": {
-        "nl": "Op 1 januari 2027 veranderen verschillende parkeertarieven in de stad. Parkeerloket P1 informeerde bewoners met een parkeervergunning of -abonnement over of er voor hen iets verandert."
+        "nl": "Op 1 januari 2027 veranderen verschillende parkeertarieven in de stad. Parkeerloket P1 informeerde bewoners met een parkeervergunning of -abonnement."
       },
       "langNote": "source-nl",
       "url": "https://www.tilburg.nl/nieuws/item/aantal-parkeertarieven-verandert-per-1-januari-2027/",
       "paywall": false,
       "city": "Tilburg"
-    },
-    {
-      "id": "omroep-tilburg-2026-12-21-maawmuur",
-      "sourceId": "omroep-tilburg",
-      "sourceName": "Omroep Tilburg",
-      "category": "omroep",
-      "publishedAt": "2026-12-21T10:37:00+01:00",
-      "title": {
-        "nl": "Maawmuur keert na vijf jaar terug in Tilburg, nu aan het Wilhelminakanaal"
-      },
-      "teaser": {
-        "nl": "De Maawmuur van kunstenares Miranda Poel keert terug in het Tilburgse straatbeeld. Het kunstwerk van 44 meter lang en 3 meter hoog krijgt een nieuwe plek aan het Wilhelminakanaal."
-      },
-      "langNote": "source-nl",
-      "url": "https://www.omroeptilburg.nl/regio/tilburg/maawmuur-keert-na-vijf-jaar-terug-in-tilburg-nu-aan-het-wilhelminakanaal/",
-      "paywall": false,
-      "city": "Tilburg"
-    },
-    {
-      "id": "omroep-tilburg-2026-12-20-trappers-scorpions",
-      "sourceId": "omroep-tilburg",
-      "sourceName": "Omroep Tilburg",
-      "category": "omroep",
-      "publishedAt": "2026-12-20T22:36:00+01:00",
-      "title": {
-        "nl": "Tilburg Trappers rekent in overtime af met Scorpions"
-      },
-      "teaser": {
-        "nl": "Tilburg Trappers wonnen in overtime met 4-3 van Hannover Scorpions. Kobe Roth maakte het verlossende doelpunt."
-      },
-      "langNote": "source-nl",
-      "url": "https://www.omroeptilburg.nl/sport/tilburg-trappers-rekent-in-overtime-af-met-scorpions-deze-winst-hadden-we-hard-nodig/",
-      "paywall": false,
-      "city": "Tilburg",
-      "tags": ["ijshockey", "sport"]
     },
     {
       "id": "gemeente-2026-12-18-rauwbraken",
@@ -166,25 +184,6 @@
       "url": "https://www.tilburg.nl/nieuws/item/vernieuwing-en-onderhoud-strandbad-rauwbraken/",
       "paywall": false,
       "city": "Berkel-Enschot"
-    },
-    {
-      "id": "omroep-tilburg-2026-12-16-cobras",
-      "sourceId": "omroep-tilburg",
-      "sourceName": "Omroep Tilburg",
-      "category": "incident",
-      "publishedAt": "2026-12-16T12:42:00+01:00",
-      "title": {
-        "nl": "Man (23) aangehouden na vondst van zeshonderd cobra’s in Tilburgse garagebox"
-      },
-      "teaser": {
-        "nl": "Een 23-jarige man uit Tilburg is aangehouden na de vondst van 600 cobra’s in een garagebox aan de Bellinistraat in Tilburg."
-      },
-      "langNote": "source-nl",
-      "url": "https://www.omroeptilburg.nl/regio/tilburg/man-23-aangehouden-na-vondst-van-zeshonderd-cobras-in-tilburgse-garagebox/",
-      "paywall": false,
-      "city": "Tilburg",
-      "area": "Bellinistraat",
-      "tags": ["politie", "vuurwerk"]
     }
   ]
 }
