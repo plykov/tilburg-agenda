@@ -1,138 +1,81 @@
 {
   "schema": "tilburg.agenda.v1",
-  "deliveryId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-  "generatedAt": "2026-12-24T08:07:00+01:00",
+  "deliveryId": "9af3557d-af57-49bd-9ac3-66b3f3077a12",
+  "generatedAt": "2026-12-25T08:08:00+01:00",
   "source": "Grok daily automation 08:00 Amsterdam",
   "headline": {
-    "en": "Christmas Eve in Tilburg: free torch procession for peace, mourning greenhouse, and bar nights amid quiet stages.",
-    "ru": "Канун Рождества в Тилбурге: бесплатное факельное шествие за мир, теплица скорби и барные вечера при тихих сценах."
+    "en": "Quiet Christmas Day in Tilburg: free Mourning and Celebrating greenhouse, Winter Paradise ice rink, and bar cocktail nights.",
+    "ru": "Тихий Рождественский день в Тилбурге: бесплатная теплица Скорби и Празднования, каток Зимнего рая и барные коктейльные вечера."
   },
   "events": [
     {
-      "id": "fakkels-voor-vrede-2026-12-24",
+      "id": "rouwen-en-vieren-tilburg-2026-12-25",
       "title": {
-        "en": "Torches for Peace",
-        "ru": "Факелы за мир"
+        "en": "Mourning and Celebrating Tilburg",
+        "ru": "Скорбь и празднование Тилбург"
       },
-      "date": "2026-12-24",
-      "time": "18:00",
-      "end": "22:00",
-      "venue": {
-        "en": "Willemsplein / city center route",
-        "ru": "Виллемсплейн / маршрут по центру города"
-      },
-      "city": {
-        "en": "Tilburg",
-        "ru": "Тилбург"
-      },
-      "category": "festival",
-      "status": "free",
-      "price": {
-        "en": "Torch €5–5.50 optional",
-        "ru": "Факел €5–5.50 по желанию"
-      },
-      "note": {
-        "en": "29th edition torch walk for peace, tolerance and connection; start at Willemsplein.",
-        "ru": "29-е издание факельного шествия за мир, терпимость и связь; старт на Виллемсплейн."
-      },
-      "url": "https://tilburg.com/agenda/loop-op-kerstavond-mee-met-fakkels-voor-vrede-in-tilburg/"
-    },
-    {
-      "id": "rouwen-en-vieren-kas-2026-12-24",
-      "title": {
-        "en": "Mourning and Celebrating Tilburg Greenhouse",
-        "ru": "Теплица Скорби и Празднования Тилбург"
-      },
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "endDate": "2026-12-27",
       "time": "12:00",
-      "end": "22:00",
+      "end": "20:00",
       "venue": {
-        "en": "Schouwburg terrace (Boove & Benee)",
-        "ru": "Терраса Схаубурга (Boove & Benee)"
+        "en": "Schouwburg & Concertzaal Tilburg (Benee terrace)",
+        "ru": "Схаубург и концертный зал Тилбурга (терраса Benee)"
       },
       "city": {
         "en": "Tilburg",
         "ru": "Тилбург"
       },
-      "category": "family",
+      "category": "theater",
       "status": "free",
       "price": {
         "en": "Free",
         "ru": "Бесплатно"
       },
       "note": {
-        "en": "Free walk-in greenhouse for remembrance until 27 Dec; open longer today.",
-        "ru": "Бесплатная теплица для воспоминаний до 27 декабря; сегодня открыта дольше."
+        "en": "Free walk-in artistic greenhouse installation by Tim Hobbelman et al.; no reservation needed.",
+        "ru": "Бесплатная художественная теплица-инсталляция от Тима Хоббелмана и др.; бронирование не нужно."
       },
       "url": "https://www.schouwburgconcertzaaltilburg.nl/nl/agenda/rouwen-en-vieren-tilburg"
     },
     {
-      "id": "winterse-gezelligheid-stadsforum-2026-12-24",
+      "id": "tilburgs-winterparadijs-2026-12-25",
       "title": {
-        "en": "Winter Cosiness at Stadsforum",
-        "ru": "Зимний уют на Стадсфорум"
+        "en": "Tilburg Winter Paradise Ice Rink",
+        "ru": "Зимний рай Тилбурга — каток"
       },
-      "date": "2026-12-24",
-      "time": "12:00",
-      "end": "16:00",
+      "date": "2026-12-25",
+      "endDate": "2027-01-03",
+      "time": "11:00",
+      "end": "01:00",
       "venue": {
-        "en": "Stadsforum",
-        "ru": "Стадсфорум"
+        "en": "Heuvel / Tilburgs Winterparadijs",
+        "ru": "Хёйвел / Зимний рай Тилбурга"
       },
       "city": {
         "en": "Tilburg",
         "ru": "Тилбург"
       },
       "category": "family",
-      "status": "free",
+      "status": "on-sale",
       "price": {
-        "en": "Free",
-        "ru": "Бесплатно"
+        "en": "Skating €7.50 + hire €5.50; pavilion free",
+        "ru": "Катание €7.50 + прокат €5.50; павильон бесплатно"
       },
       "note": {
-        "en": "Fire pit, food truck and photo booth until 16:00 on Christmas Eve.",
-        "ru": "Костёр, фудтрак и фотобудка до 16:00 в канун Рождества."
+        "en": "Covered ice rink and heated winter pavilion open late on Christmas Day.",
+        "ru": "Крытый каток и отапливаемый зимний павильон открыты до поздна в Рождество."
       },
-      "url": "https://tilburg.com/agenda/winterse-gezelligheid-op-het-stadsforum/"
+      "url": "https://www.visit-tilburg.com/blog/kerstmis-in-tilburg-2026-7x-zien-en-doen-tijdens-de-feestdagen"
     },
     {
-      "id": "013-backstage-tour-2026-12-24",
+      "id": "little-devil-christmas-cocktail-2026-12-25",
       "title": {
-        "en": "013 Backstage Tour",
-        "ru": "Экскурсия за кулисы 013"
+        "en": "Little Devil Christmas Cocktail Party",
+        "ru": "Рождественская коктейльная вечеринка Little Devil"
       },
-      "date": "2026-12-24",
-      "time": "12:00",
-      "end": "13:30",
-      "venue": {
-        "en": "013 Poppodium",
-        "ru": "013 Poppodium"
-      },
-      "city": {
-        "en": "Tilburg",
-        "ru": "Тилбург"
-      },
-      "category": "music",
-      "status": "sold-out",
-      "price": {
-        "en": "€15",
-        "ru": "€15"
-      },
-      "note": {
-        "en": "Sold-out exclusive backstage tour including drink and cake.",
-        "ru": "Распроданная эксклюзивная экскурсия за кулисы с напитком и пирожным."
-      },
-      "url": "https://www.013.nl/programma/164467/013-backstage-tour"
-    },
-    {
-      "id": "little-devil-stille-nacht-2026-12-24",
-      "title": {
-        "en": "Silent Night at Little Devil",
-        "ru": "Тихая ночь в Little Devil"
-      },
-      "date": "2026-12-24",
-      "time": "17:00",
+      "date": "2026-12-25",
+      "time": "20:00",
       "venue": {
         "en": "Little Devil",
         "ru": "Little Devil"
@@ -148,117 +91,68 @@
         "ru": "Бесплатно"
       },
       "note": {
-        "en": "Christmas carols and special Christmas beer with DJ.",
-        "ru": "Рождественские гимны и специальное рождественское пиво с DJ."
+        "en": "Special cocktail bar with Chris and DJ requests.",
+        "ru": "Специальный коктейльный бар с Крисом и заказами DJ."
       },
       "url": "https://www.littledevil.nl/"
     },
     {
-      "id": "polly-on-thursday-2026-12-24",
+      "id": "island-heat-captains-hurricane-2026-12-25",
       "title": {
-        "en": "Polly on Thursday",
-        "ru": "Polly on Thursday"
+        "en": "Island Heat Caribbean Night",
+        "ru": "Island Heat — карибская ночь"
       },
-      "date": "2026-12-24",
-      "time": "21:00",
-      "end": "02:00",
+      "date": "2026-12-25",
+      "time": "22:00",
+      "end": "04:00",
       "venue": {
-        "en": "Polly Maggoo",
-        "ru": "Polly Maggoo"
+        "en": "Capt. J's Hurricane",
+        "ru": "Capt. J's Hurricane"
       },
       "city": {
         "en": "Tilburg",
         "ru": "Тилбург"
       },
       "category": "nightlife",
-      "status": "on-sale",
-      "note": {
-        "en": "Student party night even on Christmas Eve.",
-        "ru": "Студенческая вечеринка даже в канун Рождества."
+      "status": "free",
+      "price": {
+        "en": "Free",
+        "ru": "Бесплатно"
       },
-      "url": "https://www.uitagenda.nl/evenement/87501/polly-on-thursday"
+      "note": {
+        "en": "Dancehall, shatta, reggaeton and Caribbean vibes.",
+        "ru": "Dancehall, shatta, reggaeton и карибская атмосфера."
+      },
+      "url": "https://www.djguide.nl/party.p/554127/island-heat"
     },
     {
-      "id": "xmas-party-jaxx-marina-2026-12-24",
+      "id": "pascal-redeker-le-clochard-2026-12-25",
       "title": {
-        "en": "XMAS Party with Wim Franke & Jordy van den Boer",
-        "ru": "XMAS Party с Вим Франке и Йорди ван ден Бур"
+        "en": "Pascal Redeker at Le Clochard",
+        "ru": "Паскаль Редекер в Le Clochard"
       },
-      "date": "2026-12-24",
-      "time": "18:30",
-      "end": "00:00",
+      "date": "2026-12-25",
+      "time": "21:00",
+      "end": "04:00",
       "venue": {
-        "en": "Jaxx Marina",
-        "ru": "Jaxx Marina"
+        "en": "Bar Le Clochard",
+        "ru": "Bar Le Clochard"
       },
       "city": {
         "en": "Tilburg",
         "ru": "Тилбург"
       },
-      "category": "music",
-      "status": "on-sale",
+      "category": "nightlife",
+      "status": "free",
       "price": {
-        "en": "€55 excl. food/drink",
-        "ru": "€55 без еды/напитков"
+        "en": "Free",
+        "ru": "Бесплатно"
       },
       "note": {
-        "en": "Bingo show and Dutch hits at Piushaven; kids under 12 free.",
-        "ru": "Бинго-шоу и голландские хиты в Пиушавен; дети до 12 бесплатно."
+        "en": "Dutch hits and Christmas party atmosphere.",
+        "ru": "Голландские хиты и рождественская атмосфера."
       },
-      "url": "https://tilburg.com/nieuws/tilburg-pakt-uit-met-drie-weken-vol-feest-en-evenementen-dit-zijn-de-weekend-uittips-xxxl/"
-    },
-    {
-      "id": "kerstviering-klooster-nieuwkerk-goirle-2026-12-24",
-      "title": {
-        "en": "Christmas Celebration at Klooster Nieuwkerk",
-        "ru": "Рождественское празднование в Клоостер Ньюкерк"
-      },
-      "date": "2026-12-24",
-      "time": "19:30",
-      "end": "23:00",
-      "venue": {
-        "en": "Klooster Nieuwkerk Goirle",
-        "ru": "Клоостер Ньюкерк Горле"
-      },
-      "city": {
-        "en": "Goirle",
-        "ru": "Горле"
-      },
-      "category": "church",
-      "status": "on-sale",
-      "note": {
-        "en": "Christmas service in the chapel followed by drinks; reserve for borrel.",
-        "ru": "Рождественская служба в часовне с последующими напитками; бронируйте для борреля."
-      },
-      "url": "https://tilburg.com/agenda/278681/"
-    },
-    {
-      "id": "winterparadijs-udenhout-2026-12-24",
-      "title": {
-        "en": "Winter Paradise Udenhout",
-        "ru": "Зимний рай Уденхаут"
-      },
-      "date": "2026-12-24",
-      "endDate": "2027-01-03",
-      "venue": {
-        "en": "Winterparadijs Udenhout",
-        "ru": "Винтерпарадейс Уденхаут"
-      },
-      "city": {
-        "en": "Udenhout",
-        "ru": "Уденхаут"
-      },
-      "category": "family",
-      "status": "on-sale",
-      "price": {
-        "en": "Skating €3",
-        "ru": "Катание €3"
-      },
-      "note": {
-        "en": "Ice rink open through 3 Jan; check daily times.",
-        "ru": "Каток открыт до 3 января; проверяйте ежедневное время."
-      },
-      "url": "https://tilburg.com/agenda/winterparadijs-udenhout-keert-terug-met-ijsbaan-en-winterse-activiteiten/"
+      "url": "https://tilburg.com/agenda/pascal-redeker-bij-le-clochard/"
     },
     {
       "id": "top-2000-live-schouwburg-2026-12-26",
@@ -267,9 +161,9 @@
         "ru": "Top 2000 Live"
       },
       "date": "2026-12-26",
-      "time": "10:00",
+      "time": "15:00",
       "venue": {
-        "en": "Schouwburg Concertzaal Tilburg",
+        "en": "Schouwburg & Concertzaal Tilburg",
         "ru": "Схаубург и концертный зал Тилбурга"
       },
       "city": {
@@ -279,13 +173,41 @@
       "category": "music",
       "status": "on-sale",
       "note": {
-        "en": "Listen to the Music – Top 2000 celebration.",
-        "ru": "Слушай музыку – празднование Top 2000."
+        "en": "Sing-along to the biggest Dutch Top 2000 hits.",
+        "ru": "Пойте вместе с главными хитами голландского Top 2000."
       },
       "url": "https://www.schouwburgconcertzaaltilburg.nl/nl/agenda"
     },
     {
-      "id": "4am-nostalgia-night-013-2026-12-26",
+      "id": "kots-op-kerst-little-devil-2026-12-26",
+      "title": {
+        "en": "Kots op Kerst 19 Grindfest",
+        "ru": "Kots op Kerst 19 Grindfest"
+      },
+      "date": "2026-12-26",
+      "time": "20:00",
+      "venue": {
+        "en": "Little Devil",
+        "ru": "Little Devil"
+      },
+      "city": {
+        "en": "Tilburg",
+        "ru": "Тилбург"
+      },
+      "category": "music",
+      "status": "free",
+      "price": {
+        "en": "Free",
+        "ru": "Бесплатно"
+      },
+      "note": {
+        "en": "Fckn Bastards, Goreforce V and Loathsome grindcore night.",
+        "ru": "Grindcore-вечер с Fckn Bastards, Goreforce V и Loathsome."
+      },
+      "url": "https://www.littledevil.nl/"
+    },
+    {
+      "id": "4am-nostalgia-013-2026-12-26",
       "title": {
         "en": "4AM Nostalgia Night",
         "ru": "Ночь ностальгии 4AM"
@@ -303,15 +225,116 @@
       },
       "category": "nightlife",
       "status": "on-sale",
-      "price": {
-        "en": "From €13.50",
-        "ru": "От €13.50"
-      },
       "note": {
-        "en": "Christmas edition of hip-hop and R&B nostalgia.",
+        "en": "Christmas edition hip-hop and R&B nostalgia.",
         "ru": "Рождественская версия ностальгии по хип-хопу и R&B."
       },
-      "url": "https://www.013.nl/programma/161869/4am"
+      "url": "https://www.013.nl/"
+    },
+    {
+      "id": "de-feestfabriek-013-2026-12-27",
+      "title": {
+        "en": "De Feestfabriek Family Party",
+        "ru": "De Feestfabriek — семейная вечеринка"
+      },
+      "date": "2026-12-27",
+      "time": "13:00",
+      "end": "17:00",
+      "venue": {
+        "en": "013 Poppodium",
+        "ru": "013 Poppodium"
+      },
+      "city": {
+        "en": "Tilburg",
+        "ru": "Тилбург"
+      },
+      "category": "family",
+      "status": "on-sale",
+      "price": {
+        "en": "€37.50",
+        "ru": "€37.50"
+      },
+      "note": {
+        "en": "Afternoon party with Donnie, Django Wagner, Outsiders and more.",
+        "ru": "Дневная вечеринка с Donnie, Django Wagner, Outsiders и др."
+      },
+      "url": "https://www.013.nl/programma/161543/de-feestfabriek"
+    },
+    {
+      "id": "kharkiv-city-ballet-swan-lake-2026-12-27",
+      "title": {
+        "en": "Kharkiv City Ballet: Swan Lake",
+        "ru": "Балет Харькова: Лебединое озеро"
+      },
+      "date": "2026-12-27",
+      "time": "15:00",
+      "venue": {
+        "en": "Schouwburg & Concertzaal Tilburg",
+        "ru": "Схаубург и концертный зал Тилбурга"
+      },
+      "city": {
+        "en": "Tilburg",
+        "ru": "Тилбург"
+      },
+      "category": "theater",
+      "status": "on-sale",
+      "note": {
+        "en": "Last tickets for classic Swan Lake.",
+        "ru": "Последние билеты на классическое Лебединое озеро."
+      },
+      "url": "https://www.schouwburgconcertzaaltilburg.nl/nl/agenda"
+    },
+    {
+      "id": "jeugdorkest-nederland-casual-classics-2026-12-29",
+      "title": {
+        "en": "Jeugdorkest Nederland Casual Classics",
+        "ru": "Jeugdorkest Nederland Casual Classics"
+      },
+      "date": "2026-12-29",
+      "time": "20:00",
+      "venue": {
+        "en": "Schouwburg & Concertzaal Tilburg",
+        "ru": "Схаубург и концертный зал Тилбурга"
+      },
+      "city": {
+        "en": "Tilburg",
+        "ru": "Тилбург"
+      },
+      "category": "church",
+      "status": "on-sale",
+      "note": {
+        "en": "Youth orchestra classical concert.",
+        "ru": "Классический концерт молодёжного оркестра."
+      },
+      "url": "https://www.schouwburgconcertzaaltilburg.nl/nl/agenda"
+    },
+    {
+      "id": "smet-nieuwjaarsconcert-delta-piano-trio-2027-01-10",
+      "title": {
+        "en": "S.M.E.T. New Year Chamber Concert: Delta Piano Trio",
+        "ru": "S.M.E.T. Новогодний камерный концерт: Delta Piano Trio"
+      },
+      "date": "2027-01-10",
+      "time": "12:30",
+      "venue": {
+        "en": "Het Cenakel",
+        "ru": "Het Cenakel"
+      },
+      "city": {
+        "en": "Tilburg",
+        "ru": "Тилбург"
+      },
+      "category": "church",
+      "status": "on-sale",
+      "price": {
+        "en": "€18 incl. coffee",
+        "ru": "€18 с кофе"
+      },
+      "note": {
+        "en": "Sunday lunchtime chamber music at the former monastery chapel.",
+        "ru": "Воскресный обеденный камерный концерт в бывшей монастырской часовне."
+      },
+      "url": "https://www.cenakel.nl/agenda"
     }
   ]
 }
