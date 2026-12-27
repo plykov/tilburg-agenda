@@ -1,170 +1,25 @@
 {
   "schema": "tilburg.agenda.v1",
-  "deliveryId": "628ca45b-d0e0-46f7-973a-2ede344a9c8f",
-  "generatedAt": "2026-12-26T08:06:00+01:00",
+  "deliveryId": "d804556f-ec7e-4a32-9f56-ab64ce40e48a",
+  "generatedAt": "2026-12-27T08:15:00+01:00",
   "source": "Grok daily automation 08:00 Amsterdam",
   "headline": {
-    "en": "Boxing Day in Tilburg: Top 2000 Live at the Schouwburg, free grindfest at Little Devil, and nostalgia night at 013.",
-    "ru": "День подарков в Тилбурге: Top 2000 Live в Схаубурге, бесплатный грайндфест в Little Devil и ночь ностальгии в 013."
+    "en": "Third Christmas Day in Tilburg: family party and hardstyle intimate set at 013, Swan Lake last tickets at the Schouwburg.",
+    "ru": "Третий день Рождества в Тилбурге: семейная вечеринка и интимный хардстайл-сет в 013, последние билеты на «Лебединое озеро» в Схаубурге."
   },
   "events": [
     {
-      "id": "rouwen-en-vieren-tilburg-2026-12-26",
+      "id": "de-feestfabriek-2026-12-27",
       "title": {
-        "en": "Mourning and Celebrating Tilburg",
-        "ru": "Скорбь и празднование Тилбург"
-      },
-      "date": "2026-12-26",
-      "endDate": "2026-12-27",
-      "time": "10:00",
-      "end": "20:00",
-      "venue": {
-        "en": "Schouwburg & Concertzaal Tilburg (Benee terrace)",
-        "ru": "Схаубург и концертный зал Тилбурга (терраса Benee)"
-      },
-      "city": {
-        "en": "Tilburg",
-        "ru": "Тилбург"
-      },
-      "category": "theater",
-      "status": "free",
-      "price": {
-        "en": "Free",
-        "ru": "Бесплатно"
-      },
-      "note": {
-        "en": "Free walk-in artistic greenhouse installation by Tim Hobbelman et al.; no reservation needed.",
-        "ru": "Бесплатная художественная теплица-инсталляция от Тима Хоббелмана и др.; бронирование не нужно."
-      },
-      "url": "https://www.schouwburgconcertzaaltilburg.nl/nl/agenda/rouwen-en-vieren-tilburg"
-    },
-    {
-      "id": "top-2000-live-schouwburg-2026-12-26",
-      "title": {
-        "en": "Top 2000 Live: Listen to the Music",
-        "ru": "Top 2000 Live: Слушай музыку"
-      },
-      "date": "2026-12-26",
-      "time": "15:00",
-      "end": "17:20",
-      "venue": {
-        "en": "Schouwburg & Concertzaal Tilburg",
-        "ru": "Схаубург и концертный зал Тилбурга"
-      },
-      "city": {
-        "en": "Tilburg",
-        "ru": "Тилбург"
-      },
-      "category": "music",
-      "status": "on-sale",
-      "price": {
-        "en": "€32.50–39.50",
-        "ru": "€32.50–39.50"
-      },
-      "note": {
-        "en": "Sing-along to sixty legendary Top 2000 hits with William Kersten and Talita Angwarmasse.",
-        "ru": "Пойте вместе с шестьюдесятью легендарными хитами Top 2000 с Уильямом Керстеном и Талитой Ангвармассе."
-      },
-      "url": "https://www.schouwburgconcertzaaltilburg.nl/nl/agenda/top-2000-live-listen-to-the-music"
-    },
-    {
-      "id": "kots-op-kerst-little-devil-2026-12-26",
-      "title": {
-        "en": "Kots op Kerst 19 Grindfest",
-        "ru": "Kots op Kerst 19 Грайндфест"
-      },
-      "date": "2026-12-26",
-      "time": "20:00",
-      "venue": {
-        "en": "Little Devil",
-        "ru": "Little Devil"
-      },
-      "city": {
-        "en": "Tilburg",
-        "ru": "Тилбург"
-      },
-      "category": "music",
-      "status": "free",
-      "price": {
-        "en": "Free",
-        "ru": "Бесплатно"
-      },
-      "note": {
-        "en": "Fckn Bastards, Goreforce V and Loathsome grindcore night; free entry.",
-        "ru": "Грайндкор-вечер с Fckn Bastards, Goreforce V и Loathsome; бесплатный вход."
-      },
-      "url": "https://www.littledevil.nl/"
-    },
-    {
-      "id": "4am-nostalgia-013-2026-12-26",
-      "title": {
-        "en": "4AM Nostalgia Night",
-        "ru": "Ночь ностальгии 4AM"
-      },
-      "date": "2026-12-26",
-      "time": "23:00",
-      "end": "04:00",
-      "venue": {
-        "en": "013 Poppodium",
-        "ru": "013 Poppodium"
-      },
-      "city": {
-        "en": "Tilburg",
-        "ru": "Тилбург"
-      },
-      "category": "nightlife",
-      "status": "on-sale",
-      "price": {
-        "en": "€13.50–17.50",
-        "ru": "€13.50–17.50"
-      },
-      "note": {
-        "en": "Christmas edition hip-hop and R&B nostalgia from 2016 hits.",
-        "ru": "Рождественская версия ностальгии по хип-хопу и R&B хитам 2016 года."
-      },
-      "url": "https://www.013.nl/programma/161869/4am"
-    },
-    {
-      "id": "santas-fiesta-loca-captains-hurricane-2026-12-26",
-      "title": {
-        "en": "Santa's Fiësta Loca",
-        "ru": "Фиеста Лока Санты"
-      },
-      "date": "2026-12-26",
-      "time": "22:00",
-      "end": "04:00",
-      "venue": {
-        "en": "Capt. J's Hurricane",
-        "ru": "Capt. J's Hurricane"
-      },
-      "city": {
-        "en": "Tilburg",
-        "ru": "Тилбург"
-      },
-      "category": "nightlife",
-      "status": "on-sale",
-      "price": {
-        "en": "€10 at the door",
-        "ru": "€10 на входе"
-      },
-      "note": {
-        "en": "Live band JBL, tropical cocktails and Latin vibes.",
-        "ru": "Живая группа JBL, тропические коктейли и латиносамериканские вибрации."
-      },
-      "url": "https://www.djguide.nl/party.p/581792/santas-fiesta-loca"
-    },
-    {
-      "id": "de-feestfabriek-013-2026-12-27",
-      "title": {
-        "en": "De Feestfabriek Family Party",
-        "ru": "De Feestfabriek — семейная вечеринка"
+        "en": "The Party Factory",
+        "ru": "Праздничная фабрика"
       },
       "date": "2026-12-27",
       "time": "13:00",
       "end": "17:00",
       "venue": {
-        "en": "013 Poppodium",
-        "ru": "013 Poppodium"
+        "en": "013",
+        "ru": "013"
       },
       "city": {
         "en": "Tilburg",
@@ -177,23 +32,23 @@
         "ru": "€37.50"
       },
       "note": {
-        "en": "Afternoon party with Donnie, Django Wagner, Outsiders and more.",
-        "ru": "Дневная вечеринка с Donnie, Django Wagner, Outsiders и др."
+        "en": "All-ages afternoon party with Django Wagner, Donnie, Outsiders and more; lights, lasers and bounce for parents and kids.",
+        "ru": "Дневная вечеринка для всех возрастов с Django Wagner, Donnie, Outsiders и другими; свет, лазеры и прыжки для родителей и детей."
       },
       "url": "https://www.013.nl/programma/161543/de-feestfabriek"
     },
     {
-      "id": "d-block-s-te-fan-up-close-013-2026-12-27",
+      "id": "up-close-dbstf-2026-12-27",
       "title": {
         "en": "Up Close with D-Block & S-te-Fan",
-        "ru": "Вблизи с D-Block & S-te-Fan"
+        "ru": "Up Close with D-Block & S-te-Fan"
       },
       "date": "2026-12-27",
-      "time": "18:30",
+      "time": "19:00",
       "end": "00:00",
       "venue": {
-        "en": "013 Poppodium",
-        "ru": "013 Poppodium"
+        "en": "013",
+        "ru": "013"
       },
       "city": {
         "en": "Tilburg",
@@ -206,19 +61,106 @@
         "ru": "€51"
       },
       "note": {
-        "en": "Four-hour exclusive set celebrating 20 years of hardstyle icons.",
-        "ru": "Эксклюзивный четырёхчасовой сет в честь 20-летия икон хардстайла."
+        "en": "Exclusive 4-hour hardstyle set by D-Block & S-te-Fan through their eras; intimate after the big anniversary show.",
+        "ru": "Эксклюзивный 4-часовой хардстайл-сет D-Block & S-te-Fan по их эпохам; интимно после большого юбилейного шоу."
       },
       "url": "https://www.013.nl/programma/160973/up-close-with-d-block-s-te-fan"
     },
     {
-      "id": "kharkiv-city-ballet-swan-lake-2026-12-27",
+      "id": "swan-lake-2026-12-27",
       "title": {
-        "en": "Kharkiv City Ballet: Swan Lake",
-        "ru": "Балет Харькова: Лебединое озеро"
+        "en": "Swan Lake",
+        "ru": "Лебединое озеро"
       },
       "date": "2026-12-27",
       "time": "15:00",
+      "end": "17:20",
+      "venue": {
+        "en": "Schouwburg & Concertzaal Tilburg",
+        "ru": "Схаубург и концертный зал Тилбурга"
+      },
+      "city": {
+        "en": "Tilburg",
+        "ru": "Тилбург"
+      },
+      "category": "theater",
+      "status": "on-sale",
+      "price": {
+        "en": "from €42",
+        "ru": "от €42"
+      },
+      "note": {
+        "en": "Traditional Petipa/Ivanov production by Charkiv City Ballet to Tchaikovsky; last tickets in limited-view seats.",
+        "ru": "Традиционная постановка Петипа/Иванова от Charkiv City Ballet на музыку Чайковского; последние билеты на места с ограниченным видом."
+      },
+      "url": "https://www.schouwburgconcertzaaltilburg.nl/nl/agenda/het-zwanenmeer-charkiv-city-ballet"
+    },
+    {
+      "id": "disco-inferno-boemel-2026-12-27",
+      "title": {
+        "en": "Disco Inferno Live (Christmas edition)",
+        "ru": "Disco Inferno Live (рождественский выпуск)"
+      },
+      "date": "2026-12-27",
+      "time": "15:00",
+      "end": "18:30",
+      "venue": {
+        "en": "Stadstheater De Boemel",
+        "ru": "Stadstheater De Boemel"
+      },
+      "city": {
+        "en": "Tilburg",
+        "ru": "Тилбург"
+      },
+      "category": "nightlife",
+      "status": "free",
+      "price": {
+        "en": "Free",
+        "ru": "Бесплатно"
+      },
+      "note": {
+        "en": "Afternoon disco/funk/soul dance party for 40+ with live Simone Swift and DJ; Christmas edition at De Boemel.",
+        "ru": "Дневная диско/фанк/соул танцевальная вечеринка для 40+ с живым Simone Swift и DJ; рождественский выпуск в De Boemel."
+      },
+      "url": "https://tilburg.com/agenda/disco-inferno-live-bij-stadstheater-de-boemel/"
+    },
+    {
+      "id": "salsa-bachata-gala-2026-12-27",
+      "title": {
+        "en": "Salsa & Bachata Gala Party",
+        "ru": "Сальса и бачата гала-вечеринка"
+      },
+      "date": "2026-12-27",
+      "time": "20:00",
+      "end": "01:00",
+      "venue": {
+        "en": "T-kwadraat",
+        "ru": "T-kwadraat"
+      },
+      "city": {
+        "en": "Tilburg",
+        "ru": "Тилбург"
+      },
+      "category": "nightlife",
+      "status": "on-sale",
+      "price": {
+        "en": "from €15",
+        "ru": "от €15"
+      },
+      "note": {
+        "en": "Glamorous Latin gala with top DJs and dance shows; dress code gala, no jeans.",
+        "ru": "Гламурная латинская гала с топ-DJ и танцевальными шоу; дресс-код гала, без джинсов."
+      },
+      "url": "https://www.ticketkantoor.nl/shop/Galatilburg"
+    },
+    {
+      "id": "collectief-blauwdruk-2026-12-27",
+      "title": {
+        "en": "Collective BLUEPRINT",
+        "ru": "Коллектив BLUEPRINT"
+      },
+      "date": "2026-12-27",
+      "time": "13:30",
       "venue": {
         "en": "Schouwburg & Concertzaal Tilburg",
         "ru": "Схаубург и концертный зал Тилбурга"
@@ -230,22 +172,50 @@
       "category": "theater",
       "status": "on-sale",
       "note": {
-        "en": "Last tickets for classic Swan Lake.",
-        "ru": "Последние билеты на классическое Лебединое озеро."
+        "en": "Last tickets for this performance at the Schouwburg.",
+        "ru": "Последние билеты на это представление в Схаубурге."
       },
-      "url": "https://www.schouwburgconcertzaaltilburg.nl/nl/agenda/het-zwanenmeer-charkiv-city-ballet"
+      "url": "https://www.schouwburgconcertzaaltilburg.nl/nl/agenda"
     },
     {
-      "id": "morrissey-013-2026-12-28",
+      "id": "mourning-celebrating-tilburg-2026-12-27",
+      "title": {
+        "en": "Mourning and Celebrating Tilburg",
+        "ru": "Скорбь и празднование Тилбурга"
+      },
+      "date": "2026-12-27",
+      "time": "12:00",
+      "venue": {
+        "en": "Schouwburg & Concertzaal Tilburg",
+        "ru": "Схаубург и концертный зал Тилбурга"
+      },
+      "city": {
+        "en": "Tilburg",
+        "ru": "Тилбург"
+      },
+      "category": "family",
+      "status": "free",
+      "price": {
+        "en": "Free",
+        "ru": "Бесплатно"
+      },
+      "note": {
+        "en": "Free entry, no reservation required; ongoing installation/event by Tim Hobbelman et al.",
+        "ru": "Бесплатный вход, бронирование не требуется; продолжающаяся инсталляция/событие Тима Хоббельмана и др."
+      },
+      "url": "https://www.schouwburgconcertzaaltilburg.nl/nl/agenda/rouwen-en-vieren-tilburg"
+    },
+    {
+      "id": "morrissey-2026-12-28",
       "title": {
         "en": "Morrissey",
-        "ru": "Моррисси"
+        "ru": "Morrissey"
       },
       "date": "2026-12-28",
-      "time": "20:20",
+      "time": "19:00",
       "venue": {
-        "en": "013 Poppodium",
-        "ru": "013 Poppodium"
+        "en": "013",
+        "ru": "013"
       },
       "city": {
         "en": "Tilburg",
@@ -253,76 +223,28 @@
       },
       "category": "music",
       "status": "sold-out",
+      "price": {
+        "en": "Sold out",
+        "ru": "Распродано"
+      },
       "note": {
-        "en": "Sold out; British pop-rock icon with new album Make-up is a Lie.",
-        "ru": "Распродано; икона британского поп-рока с новым альбомом Make-up is a Lie."
-      },
-      "url": "https://www.013.nl/en/events/128536/morrissey"
-    },
-    {
-      "id": "40up-big-bang-013-2026-12-29",
-      "title": {
-        "en": "40UP Big Bang Tour",
-        "ru": "40UP Big Bang Tour"
-      },
-      "date": "2026-12-29",
-      "time": "20:00",
-      "venue": {
-        "en": "013 Poppodium",
-        "ru": "013 Poppodium"
-      },
-      "city": {
-        "en": "Tilburg",
-        "ru": "Тилбург"
-      },
-      "category": "nightlife",
-      "status": "on-sale",
-      "note": {
-        "en": "90s hits and 80s guilty pleasures.",
-        "ru": "Хиты 90-х и виноватые удовольствия 80-х."
+        "en": "Iconic British pop-rock voice; doors 19:00, show around 21:00; resale only.",
+        "ru": "Иконический британский поп-рок голос; двери 19:00, шоу около 21:00; только перепродажа."
       },
       "url": "https://www.013.nl/programma"
     },
     {
-      "id": "smet-nieuwjaarsconcert-delta-piano-trio-2027-01-10",
+      "id": "nye-stadsforum-2026-12-31",
       "title": {
-        "en": "S.M.E.T. New Year Chamber Concert: Delta Piano Trio",
-        "ru": "S.M.E.T. Новогодний камерный концерт: Delta Piano Trio"
-      },
-      "date": "2027-01-10",
-      "time": "12:30",
-      "venue": {
-        "en": "Het Cenakel",
-        "ru": "Het Cenakel"
-      },
-      "city": {
-        "en": "Tilburg",
-        "ru": "Тилбург"
-      },
-      "category": "church",
-      "status": "on-sale",
-      "price": {
-        "en": "€18 incl. coffee",
-        "ru": "€18 с кофе"
-      },
-      "note": {
-        "en": "Sunday lunchtime chamber music at the former monastery chapel.",
-        "ru": "Воскресный обеденный камерный концерт в бывшей монастырской часовне."
-      },
-      "url": "https://www.cenakel.nl/agenda"
-    },
-    {
-      "id": "tilburg-nye-stadsforum-2026-12-31",
-      "title": {
-        "en": "Tilburg New Year's Eve Show at Stadsforum",
-        "ru": "Новогоднее шоу Тилбурга на Стадсфоруме"
+        "en": "New Year's Eve show Stadsforum",
+        "ru": "Новогоднее шоу на Stadsforum"
       },
       "date": "2026-12-31",
       "time": "20:00",
       "end": "01:00",
       "venue": {
         "en": "Stadsforum / Willemsplein",
-        "ru": "Стадсфорум / Виллемсплейн"
+        "ru": "Stadsforum / Willemsplein"
       },
       "city": {
         "en": "Tilburg",
@@ -335,8 +257,8 @@
         "ru": "Бесплатно"
       },
       "note": {
-        "en": "Municipal countdown with light, lasers, theater fireworks and live music; free entry.",
-        "ru": "Муниципальный отсчёт со светом, лазерами, театральным фейерверком и живой музыкой; бесплатный вход."
+        "en": "Municipal countdown with light/laser show and limited theatrical fireworks; free entry from 20:00.",
+        "ru": "Муниципальный обратный отсчёт с лазерным шоу и ограниченным театральным фейерверком; бесплатный вход с 20:00."
       },
       "url": "https://tilburg.com/nieuws/3-2-1-tilburg-telt-af-naar-2027-dit-is-het-programma-van-gemeente-tilburg-rondom-de-jaarwisseling/"
     }
