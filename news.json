@@ -1,17 +1,40 @@
 {
   "schema": "tilburg.news.v1",
-  "deliveryId": "863e0135-610c-4cc0-88c6-5bba1f36d414",
-  "generatedAt": "2026-12-25T19:10:00+01:00",
+  "deliveryId": "a65d3b15-0ff5-4c9a-b92c-e33f9edb5b2b",
+  "generatedAt": "2026-12-27T19:09:00+01:00",
   "timezone": "Europe/Amsterdam",
-  "source": "Grok verified permalinks 19:10 Amsterdam",
+  "source": "Grok verified permalinks 19:09 Amsterdam",
   "headline": {
-    "nl": "Eerste kerstdag: ongeval op A58 en digitale diensten deels offline",
-    "en": "First Christmas Day: A58 accident and digital services partly offline",
-    "ru": "Первый день Рождества: авария на A58 и частично отключены цифровые услуги"
+    "nl": "Tilburg 27 december: muzikale winterwandeling in Oud-Noord en digitale diensten offline",
+    "en": "Tilburg 27 December: musical winter walk in Oud-Noord and digital services offline",
+    "ru": "Тильбург 27 декабря: музыкальная зимняя прогулка в Оуд-Ноорд и цифровые услуги отключены"
   },
   "headlineLangNote": "ui-translated",
-  "itemCount": 9,
+  "itemCount": 8,
   "items": [
+    {
+      "id": "omroep-tilburg-2026-12-25-muzikale-winterwandeling",
+      "sourceId": "omroep-tilburg",
+      "sourceName": "Omroep Tilburg",
+      "category": "cultuur",
+      "publishedAt": "2026-12-25T15:00:00+01:00",
+      "title": {
+        "nl": "Muzikale winterwandeling door Oud-Noord: “Een beetje licht in de duisternis”",
+        "en": "Musical winter walk through Oud-Noord: “A bit of light in the darkness”",
+        "ru": "Музыкальная зимняя прогулка по Оуд-Ноорд: «Немного света в темноте»"
+      },
+      "teaser": {
+        "nl": "Op zondag 27 december is er een gratis muzikale wandeling langs drie locaties in Oud-Noord met koor, strijkensemble en popkoor, plus chocolademelk en glühwein.",
+        "en": "On Sunday 27 December there is a free musical walk along three locations in Oud-Noord with choir, string ensemble and pop choir, plus hot chocolate and glühwein.",
+        "ru": "В воскресенье 27 декабря пройдёт бесплатная музыкальная прогулка по трём локациям в Оуд-Ноорд с хором, струнным ансамблем и поп-хором, плюс горячий шоколад и глювайн."
+      },
+      "langNote": "ui-translated",
+      "url": "https://www.omroeptilburg.nl/regio/tilburg/muzikale-winterwandeling-door-oud-noord-een-beetje-licht-in-de-duisternis/",
+      "paywall": false,
+      "city": "Tilburg",
+      "area": "Oud-Noord",
+      "tags": ["cultuur", "wandeling", "muziek"]
+    },
     {
       "id": "omroep-tilburg-2026-12-25-a58-ongeval",
       "sourceId": "omroep-tilburg",
@@ -19,67 +42,38 @@
       "category": "incident",
       "publishedAt": "2026-12-25T08:00:00+01:00",
       "title": {
-        "nl": "A58 tussen Gilze en Goirle afgesloten na ongeval met drie auto’s"
+        "nl": "A58 tussen Gilze en Goirle afgesloten na ongeval met drie auto’s",
+        "en": "A58 between Gilze and Goirle closed after accident with three cars",
+        "ru": "A58 между Гилзе и Гойрле закрыта после аварии с тремя автомобилями"
       },
       "teaser": {
-        "nl": "De A58 tussen Gilze en Goirle is vrijdagochtend tijdelijk afgesloten geweest na een ongeval met drie auto’s. Eén persoon raakte gewond. Vermoedelijk speelde alcohol een rol."
+        "nl": "Op eerste kerstdag was de A58 tijdelijk afgesloten na een ongeval met drie auto’s. Eén persoon raakte gewond en is naar het ziekenhuis gebracht.",
+        "en": "On Christmas Day the A58 was temporarily closed after an accident involving three cars. One person was injured and taken to hospital.",
+        "ru": "В первый день Рождества A58 была временно закрыта после аварии с участием трех автомобилей. Один человек пострадал и доставлен в больницу."
       },
-      "langNote": "source-nl",
+      "langNote": "ui-translated",
       "url": "https://www.omroeptilburg.nl/headline/a58-tussen-gilze-en-goirle-afgesloten-na-ongeval-met-drie-autos/",
       "paywall": false,
       "city": "Regio",
-      "area": "A58 Gilze-Goirle",
       "tags": ["verkeer", "ongeval"]
     },
     {
-      "id": "omroep-tilburg-2026-12-25-muzikale-winterwandeling",
-      "sourceId": "omroep-tilburg",
-      "sourceName": "Omroep Tilburg",
-      "category": "cultuur",
-      "publishedAt": "2026-12-25T00:00:00+01:00",
-      "title": {
-        "nl": "Muzikale winterwandeling door Oud-Noord: “Een beetje licht in de duisternis”"
-      },
-      "teaser": {
-        "nl": "Op zondag 27 december is er een gratis muzikale wandeling langs drie locaties in Oud-Noord, met chocolademelk, glühwein en soep."
-      },
-      "langNote": "source-nl",
-      "url": "https://www.omroeptilburg.nl/regio/tilburg/muzikale-winterwandeling-door-oud-noord-een-beetje-licht-in-de-duisternis/",
-      "paywall": false,
-      "city": "Tilburg",
-      "area": "Oud-Noord",
-      "tags": ["muziek", "evenement"]
-    },
-    {
-      "id": "omroep-tilburg-2026-12-25-bistrot-c",
-      "sourceId": "omroep-tilburg",
-      "sourceName": "Omroep Tilburg",
-      "category": "omroep",
-      "publishedAt": "2026-12-25T00:00:00+01:00",
-      "title": {
-        "nl": "Très bien! Bistrot C. in Oisterwijk maakt kans op landelijke titel"
-      },
-      "teaser": {
-        "nl": "Bistrot C. in Oisterwijk is genomineerd voor de titel ‘Het Fijnste Franse Restaurant van Nederland 2027’. Vaste gasten meldden het restaurant aan."
-      },
-      "langNote": "source-nl",
-      "url": "https://www.omroeptilburg.nl/regio/oisterwijk/tres-bien-bistrot-c-in-oisterwijk-maakt-kans-op-landelijke-titel/",
-      "paywall": false,
-      "city": "Oisterwijk"
-    },
-    {
-      "id": "omroep-tilburg-2026-12-24-vuurwerk-tartinistraat",
+      "id": "omroep-tilburg-2026-12-24-vuurwerk-woning",
       "sourceId": "omroep-tilburg",
       "sourceName": "Omroep Tilburg",
       "category": "incident",
-      "publishedAt": "2026-12-24T15:03:00+01:00",
+      "publishedAt": "2026-12-24T20:00:00+01:00",
       "title": {
-        "nl": "Politie en explosievenexperts onderzoeken woning in Tilburg vanwege mogelijk illegaal vuurwerk"
+        "nl": "Politie en explosievenexperts onderzoeken woning in Tilburg vanwege mogelijk illegaal vuurwerk",
+        "en": "Police and explosives experts investigate home in Tilburg for possible illegal fireworks",
+        "ru": "Полиция и сапёры по взрывчатым веществам исследуют дом в Тильбурге из-за возможного нелегального фейерверка"
       },
       "teaser": {
-        "nl": "De politie doet sinds woensdagavond onderzoek in een woning aan de Tartinistraat in Tilburg. Mogelijk ligt er illegaal vuurwerk in het huis. Ook de EOD is ingeschakeld."
+        "nl": "Sinds woensdagavond onderzoekt de politie een woning aan de Tartinistraat op mogelijk illegaal vuurwerk. De Explosieven Opruimingsdienst Defensie is ingeschakeld.",
+        "en": "Since Wednesday evening police have been investigating a home on Tartinistraat for possible illegal fireworks. The Explosive Ordnance Disposal Service has been called in.",
+        "ru": "С среды вечера полиция исследует дом на Тартинистраат на возможное наличие нелегального фейерверка. Привлечена служба по уничтожению взрывчатых веществ."
       },
-      "langNote": "source-nl",
+      "langNote": "ui-translated",
       "url": "https://www.omroeptilburg.nl/regio/tilburg/politie-en-explosievenexperts-onderzoeken-woning-in-tilburg-vanwege-mogelijk-illegaal-vuurwerk/",
       "paywall": false,
       "city": "Tilburg",
@@ -87,89 +81,114 @@
       "tags": ["politie", "vuurwerk"]
     },
     {
-      "id": "gemeente-2026-12-22-digitale-offline-feestdagen",
+      "id": "omroep-tilburg-2026-12-23-hondenbelasting",
+      "sourceId": "omroep-tilburg",
+      "sourceName": "Omroep Tilburg",
+      "category": "omroep",
+      "publishedAt": "2026-12-23T12:00:00+01:00",
+      "title": {
+        "nl": "Tilburgse hondenbelasting duurste van Nederland in 2027",
+        "en": "Tilburg dog tax the most expensive in the Netherlands in 2027",
+        "ru": "Налог на собак в Тильбурге — самый дорогой в Нидерландах в 2027 году"
+      },
+      "teaser": {
+        "nl": "Vanaf 1 januari 2027 betalen hondenbezitters in Tilburg minimaal 133,70 euro per jaar. Dat is de hoogste hondenbelasting van Nederland.",
+        "en": "From 1 January 2027 dog owners in Tilburg will pay at least 133.70 euros per year. That is the highest dog tax in the Netherlands.",
+        "ru": "С 1 января 2027 года владельцы собак в Тильбурге будут платить минимум 133,70 евро в год. Это самый высокий налог на собак в Нидерландах."
+      },
+      "langNote": "ui-translated",
+      "url": "https://www.omroeptilburg.nl/regio/tilburg/tilburgse-hondenbelasting-duurste-van-nederland-in-2027/",
+      "paywall": false,
+      "city": "Tilburg",
+      "tags": ["belasting", "honden"]
+    },
+    {
+      "id": "gemeente-2026-12-22-digitale-dienstverlening",
       "sourceId": "gemeente",
       "sourceName": "Gemeente Tilburg",
       "category": "gemeente",
-      "publishedAt": "2026-12-22T00:00:00+01:00",
+      "publishedAt": "2026-12-22T12:00:00+01:00",
       "title": {
-        "nl": "Digitale dienstverlening deels offline tijdens feestdagen"
+        "nl": "Digitale dienstverlening deels offline tijdens feestdagen",
+        "en": "Digital services partly offline during holidays",
+        "ru": "Цифровые услуги частично отключены во время праздников"
       },
       "teaser": {
-        "nl": "De gemeente Tilburg haalt preventief een deel van de digitale dienstverlening offline van donderdag 24 december 18:00 uur tot maandag 28 december 07:00 uur vanwege verhoogd risico op cyberaanvallen."
+        "nl": "Vanwege verhoogd cyberrisico haalt de gemeente preventief een deel van de digitale diensten offline van 24 tot 28 december en van 31 december tot 4 januari.",
+        "en": "Due to elevated cyber risk the municipality is preventively taking part of digital services offline from 24 to 28 December and from 31 December to 4 January.",
+        "ru": "Из-за повышенного киберриска муниципалитет превентивно отключает часть цифровых услуг с 24 по 28 декабря и с 31 декабря по 4 января."
       },
-      "langNote": "source-nl",
+      "langNote": "ui-translated",
       "url": "https://www.tilburg.nl/nieuws/item/digitale-dienstverlening-deels-offline-tijdens-feestdagen/",
       "paywall": false,
-      "city": "Tilburg"
+      "city": "Tilburg",
+      "tags": ["dienstverlening", "cyber"]
     },
     {
-      "id": "gemeente-2026-12-22-meedenken-laadplekken",
+      "id": "gemeente-2026-12-22-laadplekken",
       "sourceId": "gemeente",
       "sourceName": "Gemeente Tilburg",
       "category": "gemeente",
-      "publishedAt": "2026-12-22T00:00:00+01:00",
+      "publishedAt": "2026-12-22T12:00:00+01:00",
       "title": {
-        "nl": "Meedenken over openbare laadplekken"
+        "nl": "Meedenken over openbare laadplekken",
+        "en": "Have your say on public charging spots",
+        "ru": "Участие в обсуждении общественных мест зарядки"
       },
       "teaser": {
-        "nl": "De gemeente en Vattenfall hebben een kaart gemaakt met voorgestelde plekken voor nieuwe openbare laadpalen. Inwoners kunnen reageren tot en met 31 december 2026."
+        "nl": "Gemeente en Vattenfall publiceren een kaart met voorgestelde plekken voor nieuwe openbare laadpalen. Inwoners kunnen tot 31 december reageren.",
+        "en": "Municipality and Vattenfall publish a map with proposed locations for new public charging points. Residents can respond until 31 December.",
+        "ru": "Муниципалитет и Vattenfall публикуют карту с предлагаемыми местами для новых общественных зарядных станций. Жители могут реагировать до 31 декабря."
       },
-      "langNote": "source-nl",
+      "langNote": "ui-translated",
       "url": "https://www.tilburg.nl/nieuws/item/meedenken-over-openbare-laadplekken/",
       "paywall": false,
-      "city": "Tilburg"
+      "city": "Tilburg",
+      "tags": ["laadpalen", "participatie"]
     },
     {
-      "id": "gemeente-2026-12-21-parkeertarieven-2027",
+      "id": "gemeente-2026-12-21-parkeertarieven",
       "sourceId": "gemeente",
       "sourceName": "Gemeente Tilburg",
       "category": "gemeente",
-      "publishedAt": "2026-12-21T00:00:00+01:00",
+      "publishedAt": "2026-12-21T12:00:00+01:00",
       "title": {
-        "nl": "Aantal parkeertarieven verandert per 1 januari 2027"
+        "nl": "Aantal parkeertarieven verandert per 1 januari 2027",
+        "en": "Some parking rates change from 1 January 2027",
+        "ru": "Некоторые тарифы на парковку изменятся с 1 января 2027 года"
       },
       "teaser": {
-        "nl": "Op 1 januari 2027 veranderen verschillende parkeertarieven in de stad. Parkeerloket P1 informeerde bewoners met een parkeervergunning of -abonnement."
+        "nl": "Per 1 januari 2027 wijzigen diverse parkeertarieven. De aanpassingen hangen samen met de groei van de stad en de aanleg van nieuwe parkeergarages.",
+        "en": "From 1 January 2027 various parking rates will change. The adjustments are linked to the growth of the city and the construction of new parking garages.",
+        "ru": "С 1 января 2027 года изменятся различные тарифы на парковку. Изменения связаны с ростом города и строительством новых парковок."
       },
-      "langNote": "source-nl",
+      "langNote": "ui-translated",
       "url": "https://www.tilburg.nl/nieuws/item/aantal-parkeertarieven-verandert-per-1-januari-2027/",
       "paywall": false,
-      "city": "Tilburg"
+      "city": "Tilburg",
+      "tags": ["parkeren", "tarieven"]
     },
     {
-      "id": "gemeente-2026-12-18-rauwbraken",
-      "sourceId": "gemeente",
-      "sourceName": "Gemeente Tilburg",
-      "category": "gemeente",
-      "publishedAt": "2026-12-18T00:00:00+01:00",
+      "id": "omroep-brabant-2026-12-17-gool",
+      "sourceId": "omroep-brabant",
+      "sourceName": "Omroep Brabant",
+      "category": "omroep",
+      "publishedAt": "2026-12-17T20:00:00+01:00",
       "title": {
-        "nl": "Vernieuwing en onderhoud Strandbad Rauwbraken"
+        "nl": "'Gôol': dit dorp krijgt tweetalige plaatsnaamborden",
+        "en": "'Gôol': this village will get bilingual place-name signs",
+        "ru": "«Gôol»: эта деревня получит двуязычные указатели названия"
       },
       "teaser": {
-        "nl": "Voor de start van het zwemseizoen 2027 krijgt Strandbad Rauwbraken in Berkel-Enschot een onderhoudsbeurt. Belangrijk onderdeel is de renovatie van de damwand."
+        "nl": "Goirle krijgt volgend jaar plaatsnaamborden met zowel 'Goirle' als 'Gôol'. Het voorstel kwam van lokale partij Gezond Verstand.",
+        "en": "Goirle will next year get place-name signs with both 'Goirle' and 'Gôol'. The proposal came from local party Gezond Verstand.",
+        "ru": "Гойрле в следующем году получит указатели с названиями «Goirle» и «Gôol». Предложение исходило от местной партии Gezond Verstand."
       },
-      "langNote": "source-nl",
-      "url": "https://www.tilburg.nl/nieuws/item/vernieuwing-en-onderhoud-strandbad-rauwbraken/",
+      "langNote": "ui-translated",
+      "url": "https://www.omroepbrabant.nl/nieuws/6039397/gool-dit-dorp-krijgt-tweetalige-plaatsnaamborden",
       "paywall": false,
-      "city": "Berkel-Enschot"
-    },
-    {
-      "id": "gemeente-2026-12-15-maawmuur",
-      "sourceId": "gemeente",
-      "sourceName": "Gemeente Tilburg",
-      "category": "cultuur",
-      "publishedAt": "2026-12-15T00:00:00+01:00",
-      "title": {
-        "nl": "Maawmuur keert terug aan het Wilhelminakanaal"
-      },
-      "teaser": {
-        "nl": "Na vijf jaar afwezigheid keert de Maawmuur van kunstenares Miranda Poel terug. Het kunstwerk van 44 meter krijgt een nieuwe plek aan het Wilhelminakanaal."
-      },
-      "langNote": "source-nl",
-      "url": "https://www.tilburg.nl/nieuws/item/maawmuur-keert-terug-aan-het-wilhelminakanaal/",
-      "paywall": false,
-      "city": "Tilburg"
+      "city": "Goirle",
+      "tags": ["dialect", "borden"]
     }
   ]
 }
