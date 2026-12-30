@@ -1,1 +1,118 @@
-PLACEHOLDER
+{
+  "schema": "tilburg.agenda.v1",
+  "deliveryId": "580b032a-4532-4436-8017-203b8f098c9d",
+  "generatedAt": "2026-12-30T08:07:00+01:00",
+  "source": "Grok daily automation 08:00 Amsterdam",
+  "headline": {
+    "en": "Extince celebrates 30 years of Spraakwater at 013 tonight; free city New Year’s Eve shows tomorrow.",
+    "ru": "Extince празднует 30 лет Spraakwater в 013 сегодня вечером; бесплатные городские новогодние шоу завтра."
+  },
+  "events": [
+    {
+      "id": "depont-theatertour-2026-12-30",
+      "title": {
+        "en": "Theater Tour – Explore the museum fantastically",
+        "ru": "Театральный тур – фантастическое исследование музея"
+      },
+      "date": "2026-12-30",
+      "time": "10:00",
+      "end": "11:00",
+      "venue": {
+        "en": "De Pont Museum",
+        "ru": "Музей De Pont"
+      },
+      "city": {
+        "en": "Tilburg",
+        "ru": "Тилбург"
+      },
+      "category": "family",
+      "status": "on-sale",
+      "note": {
+        "en": "Theatrical guided tour of the museum.",
+        "ru": "Театральная экскурсия по музею."
+      },
+      "url": "https://tilburg.com/agenda-tilburg/"
+    },
+    {
+      "id": "013-extince-2026-12-30",
+      "title": {
+        "en": "Extince – 30 Years Spraakwater",
+        "ru": "Extince – 30 лет Spraakwater"
+      },
+      "date": "2026-12-30",
+      "time": "21:00",
+      "end": "22:30",
+      "venue": {
+        "en": "013",
+        "ru": "013"
+      },
+      "city": {
+        "en": "Tilburg",
+        "ru": "Тилбург"
+      },
+      "category": "music",
+      "status": "on-sale",
+      "price": {
+        "en": "€25",
+        "ru": "€25"
+      },
+      "note": {
+        "en": "Dutch hip-hop pioneer anniversary with DJ DNS and Krulle.",
+        "ru": "Юбилей пионера голландского хип-хопа с DJ DNS и Krulle."
+      },
+      "url": "https://www.013.nl/programma/155786/extince"
+    },
+    {
+      "id": "nye-stadsforum-2026-12-31",
+      "title": {
+        "en": "New Year’s Eve Show – Avenir",
+        "ru": "Новогоднее шоу – Avenir"
+      },
+      "date": "2026-12-31",
+      "time": "23:15",
+      "venue": {
+        "en": "Stadsforum",
+        "ru": "Stadsforum"
+      },
+      "city": {
+        "en": "Tilburg",
+        "ru": "Тилбург"
+      },
+      "category": "festival",
+      "status": "free",
+      "price": {
+        "en": "Free",
+        "ru": "Бесплатно"
+      },
+      "note": {
+        "en": "Countdown with light, laser and theatrical fireworks; party until 01:00.",
+        "ru": "Обратный отсчёт с светом, лазером и театральным фейерверком; вечеринка до 01:00."
+      },
+      "url": "https://www.tilburg.nl/gemeente/projecten/nieuwjaar-in-tilburg/"
+    },
+    {
+      "id": "cenakel-smet-delta-2027-01-10",
+      "title": {
+        "en": "S.M.E.T. Chamber Music: New Year Concert – Delta Piano Trio",
+        "ru": "S.M.E.T. Камерная музыка: Новогодний концерт – Delta Piano Trio"
+      },
+      "date": "2027-01-10",
+      "time": "12:30",
+      "venue": {
+        "en": "Het Cenakel",
+        "ru": "Het Cenakel"
+      },
+      "city": {
+        "en": "Tilburg",
+        "ru": "Тилбург"
+      },
+      "category": "church",
+      "status": "on-sale",
+      "note": {
+        "en": "Sunday chamber music series.",
+        "ru": "Воскресная серия камерной музыки."
+      },
+      "url": "https://www.cenakel.nl/agenda"
+    }
+  ]
+}
