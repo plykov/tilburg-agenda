@@ -1,66 +1,41 @@
 {
   "schema": "tilburg.agenda.v1",
-  "deliveryId": "580b032a-4532-4436-8017-203b8f098c9d",
-  "generatedAt": "2026-12-30T08:07:00+01:00",
+  "deliveryId": "a804455b-a107-461c-9e2a-595816f2017e",
+  "generatedAt": "2026-12-31T08:07:00+01:00",
   "source": "Grok daily automation 08:00 Amsterdam",
   "headline": {
-    "en": "Extince celebrates 30 years of Spraakwater at 013 tonight; free city New Year’s Eve shows tomorrow.",
-    "ru": "Extince празднует 30 лет Spraakwater в 013 сегодня вечером; бесплатные городские новогодние шоу завтра."
+    "en": "Tilburg counts down free with family and city shows tonight; Plan de Champagne cancelled at 013.",
+    "ru": "Тилбург бесплатно отсчитывает Новый год с семейным и городским шоу сегодня вечером; Plan de Champagne отменён в 013."
   },
   "events": [
     {
-      "id": "depont-theatertour-2026-12-30",
+      "id": "nye-reeshofpark-family-2026-12-31",
       "title": {
-        "en": "Theater Tour – Explore the museum fantastically",
-        "ru": "Театральный тур – фантастическое исследование музея"
+        "en": "New Year’s Eve Family Show – Saurus",
+        "ru": "Семейное новогоднее шоу – Saurus"
       },
-      "date": "2026-12-30",
-      "time": "10:00",
-      "end": "11:00",
+      "date": "2026-12-31",
+      "time": "19:00",
+      "end": "21:00",
       "venue": {
-        "en": "De Pont Museum",
-        "ru": "Музей De Pont"
+        "en": "Reeshofpark",
+        "ru": "Reeshofpark"
       },
       "city": {
         "en": "Tilburg",
         "ru": "Тилбург"
       },
       "category": "family",
-      "status": "on-sale",
-      "note": {
-        "en": "Theatrical guided tour of the museum.",
-        "ru": "Театральная экскурсия по музею."
-      },
-      "url": "https://tilburg.com/agenda-tilburg/"
-    },
-    {
-      "id": "013-extince-2026-12-30",
-      "title": {
-        "en": "Extince – 30 Years Spraakwater",
-        "ru": "Extince – 30 лет Spraakwater"
-      },
-      "date": "2026-12-30",
-      "time": "21:00",
-      "end": "22:30",
-      "venue": {
-        "en": "013",
-        "ru": "013"
-      },
-      "city": {
-        "en": "Tilburg",
-        "ru": "Тилбург"
-      },
-      "category": "music",
-      "status": "on-sale",
+      "status": "free",
       "price": {
-        "en": "€25",
-        "ru": "€25"
+        "en": "Free",
+        "ru": "Бесплатно"
       },
       "note": {
-        "en": "Dutch hip-hop pioneer anniversary with DJ DNS and Krulle.",
-        "ru": "Юбилей пионера голландского хип-хопа с DJ DNS и Krulle."
+        "en": "Interactive theater by Close-Act with lasers and limited theatrical fireworks. No food stalls or toilets.",
+        "ru": "Интерактивный театр Close-Act со светом, лазерами и ограниченным театральным фейерверком. Без еды и туалетов."
       },
-      "url": "https://www.013.nl/programma/155786/extince"
+      "url": "https://www.tilburg.nl/gemeente/projecten/nieuwjaar-in-tilburg/"
     },
     {
       "id": "nye-stadsforum-2026-12-31",
@@ -69,10 +44,11 @@
         "ru": "Новогоднее шоу – Avenir"
       },
       "date": "2026-12-31",
-      "time": "23:15",
+      "time": "20:00",
+      "end": "01:00",
       "venue": {
-        "en": "Stadsforum",
-        "ru": "Stadsforum"
+        "en": "Stadsforum / Willemsplein",
+        "ru": "Stadsforum / Willemsplein"
       },
       "city": {
         "en": "Tilburg",
@@ -85,10 +61,34 @@
         "ru": "Бесплатно"
       },
       "note": {
-        "en": "Countdown with light, laser and theatrical fireworks; party until 01:00.",
-        "ru": "Обратный отсчёт с светом, лазером и театральным фейерверком; вечеринка до 01:00."
+        "en": "From 20:00 with coverband SESSION and DJ Wietse; main show ~23:15 with Close-Act, light/laser and theatrical fireworks. Party until 01:00. Food and toilets available.",
+        "ru": "С 20:00 кавер-группа SESSION и DJ Wietse; основное шоу ~23:15 с Close-Act, светом/лазерами и театральным фейерверком. Вечеринка до 01:00. Еда и туалеты есть."
       },
-      "url": "https://www.tilburg.nl/gemeente/projecten/nieuwjaar-in-tilburg/"
+      "url": "https://tilburg.com/agenda/jaarwisseling-shows/"
+    },
+    {
+      "id": "013-plan-de-champagne-2026-12-31",
+      "title": {
+        "en": "Plan de Champagne",
+        "ru": "Plan de Champagne"
+      },
+      "date": "2026-12-31",
+      "time": "22:00",
+      "venue": {
+        "en": "013",
+        "ru": "013"
+      },
+      "city": {
+        "en": "Tilburg",
+        "ru": "Тилбург"
+      },
+      "category": "nightlife",
+      "status": "cancelled",
+      "note": {
+        "en": "Cancelled (Afgelast) according to 013 programme.",
+        "ru": "Отменён (Afgelast) по программе 013."
+      },
+      "url": "https://www.013.nl/"
     },
     {
       "id": "cenakel-smet-delta-2027-01-10",
@@ -108,11 +108,43 @@
       },
       "category": "church",
       "status": "on-sale",
-      "note": {
-        "en": "Sunday chamber music series.",
-        "ru": "Воскресная серия камерной музыки."
+      "price": {
+        "en": "€18 incl. coffee/tea",
+        "ru": "€18 вкл. кофе/чай"
       },
-      "url": "https://www.cenakel.nl/agenda"
+      "note": {
+        "en": "Sunday 12:30 series. Programme: Fanny Hensel and Felix Mendelssohn piano trios. Children free / reduced.",
+        "ru": "Воскресная серия 12:30. Программа: фортепианные трио Fanny Hensel и Felix Mendelssohn. Дети бесплатно / скидка."
+      },
+      "url": "https://www.cenakel.nl/agenda/547-s-m-e-t-kamermuziek-22/2027-01-10-12-30"
+    },
+    {
+      "id": "schouwburg-orventus-ny-2027-01-09",
+      "title": {
+        "en": "New Year’s Concert – Surprising Encounters (Orventus)",
+        "ru": "Новогодний концерт – Неожиданные встречи (Orventus)"
+      },
+      "date": "2027-01-09",
+      "time": "20:00",
+      "venue": {
+        "en": "Schouwburg & Concertzaal Tilburg",
+        "ru": "Схаубург и концертный зал Тилбурга"
+      },
+      "city": {
+        "en": "Tilburg",
+        "ru": "Тилбург"
+      },
+      "category": "church",
+      "status": "on-sale",
+      "price": {
+        "en": "€17.50",
+        "ru": "€17.50"
+      },
+      "note": {
+        "en": "Viennese New Year programme with soloists Frédérique Klooster and Steven Schilp.",
+        "ru": "Венская новогодняя программа с солистами Frédérique Klooster и Steven Schilp."
+      },
+      "url": "https://www.schouwburgconcertzaaltilburg.nl/nl/agenda/nieuwjaarsconcert-verrassende-ontmoetingen"
     }
   ]
 }
