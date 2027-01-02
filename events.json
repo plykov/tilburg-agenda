@@ -1,137 +1,118 @@
 {
   "schema": "tilburg.agenda.v1",
-  "deliveryId": "f0179155-0006-4406-94d2-05df4ef08486",
-  "generatedAt": "2027-01-01T08:07:00+01:00",
+  "deliveryId": "64f06098-1545-435b-8d4e-86554416ff40",
+  "generatedAt": "2027-01-02T08:07:00+01:00",
   "source": "Grok daily automation 08:00 Amsterdam",
   "headline": {
-    "en": "New Year's Day in Tilburg: free recovery drinks, live piano requests, and cold dips nearby.",
-    "ru": "Новый год в Тилбурге: бесплатные восстановительные напитки, живые фортепианные запросы и холодные купания поблизости."
+    "en": "Saturday in Tilburg: family theater at Schouwburg, winter ice rinks still spinning, and New Year swing nights.",
+    "ru": "Суббота в Тилбурге: семейный театр в Схаубурге, зимние катки ещё крутятся и новогодние танцевальные вечера."
   },
   "events": [
     {
-      "id": "nieuwjaarsduik-berkel-enschot-2027-01-01",
+      "id": "het-koffertje-schouwburg-2027-01-02",
       "title": {
-        "en": "New Year's Dive at Arbie’s Beachhouse & Strandbad",
-        "ru": "Новогоднее купание в Arbie’s Beachhouse & Strandbad"
+        "en": "The Suitcase (4+) by De Horde",
+        "ru": "Чемоданчик (4+) от De Horde"
       },
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "time": "13:00",
-      "end": "18:00",
       "venue": {
-        "en": "Arbie’s Beachhouse & Strandbad",
-        "ru": "Arbie’s Beachhouse & Strandbad"
+        "en": "Schouwburg & Concertzaal Tilburg",
+        "ru": "Схаубург и концертный зал Тилбурга"
       },
       "city": {
-        "en": "Berkel-Enschot",
-        "ru": "Беркел-Энсхот"
+        "en": "Tilburg",
+        "ru": "Тилбург"
+      },
+      "category": "theater",
+      "status": "on-sale",
+      "note": {
+        "en": "Family shows at 13:00 (last tickets), 14:30 and 16:00.",
+        "ru": "Семейные спектакли в 13:00 (последние билеты), 14:30 и 16:00."
+      },
+      "url": "https://www.schouwburgconcertzaaltilburg.nl/nl/agenda/het-koffertje-de-horde"
+    },
+    {
+      "id": "alice-in-wonderland-schouwburg-2027-01-02",
+      "title": {
+        "en": "Alice in Wonderland (8+) by De Toneelmakerij & DOX",
+        "ru": "Алиса в Стране чудес (8+) от De Toneelmakerij & DOX"
+      },
+      "date": "2027-01-02",
+      "time": "16:00",
+      "venue": {
+        "en": "Schouwburg & Concertzaal Tilburg",
+        "ru": "Схаубург и концертный зал Тилбурга"
+      },
+      "city": {
+        "en": "Tilburg",
+        "ru": "Тилбург"
+      },
+      "category": "theater",
+      "status": "on-sale",
+      "note": {
+        "en": "Musical and music theater for kids and families.",
+        "ru": "Мюзикл и музыкальный театр для детей и семей."
+      },
+      "url": "https://www.schouwburgconcertzaaltilburg.nl/nl/agenda/alice-in-wonderland-de-toneelmakerij-dox"
+    },
+    {
+      "id": "tilburgs-winterparadijs-2027-01-02",
+      "title": {
+        "en": "Tilburg Winter Paradise",
+        "ru": "Тильбургский зимний рай"
+      },
+      "date": "2026-11-20",
+      "endDate": "2027-01-03",
+      "venue": {
+        "en": "Heuvel",
+        "ru": "Хёвел"
+      },
+      "city": {
+        "en": "Tilburg",
+        "ru": "Тилбург"
       },
       "category": "family",
       "status": "on-sale",
-      "price": {
-        "en": "€8.50 (includes dive, shot, soup, oil ball, hat)",
-        "ru": "€8,50 (включает купание, рюмку, суп, пончик, шапку)"
-      },
       "note": {
-        "en": "Inloop 13:00, dive 14:00 at Rauwbraken; spectators free. Supports local charity.",
-        "ru": "Вход с 13:00, купание в 14:00 на Раубракен; зрители бесплатно. Поддерживает местную благотворительность."
+        "en": "Indoor and outdoor ice rinks with thousands of Christmas lights until 3 January.",
+        "ru": "Крытый и открытый катки с тысячами рождественских огней до 3 января."
       },
-      "url": "https://tilburg.com/agenda/nieuwjaarsduik/"
+      "url": "https://www.visit-tilburg.com/events/tilburgs-winterparadijs"
     },
     {
-      "id": "new-years-party-adam-james-2027-01-01",
+      "id": "chocolatin-first-taste-2027-01-02",
       "title": {
-        "en": "New Year’s Party 2027 with Adam James – The Pianoman",
-        "ru": "Новогодняя вечеринка 2027 с Адамом Джеймсом – Пианистом"
+        "en": "Chocolatin First Taste of 2027",
+        "ru": "Chocolatin Первый вкус 2027"
       },
-      "date": "2027-01-01",
-      "time": "16:00",
-      "end": "19:00",
-      "venue": {
-        "en": "Theater De Boemel",
-        "ru": "Театр Де Бёмель"
-      },
-      "city": {
-        "en": "Tilburg",
-        "ru": "Тилбург"
-      },
-      "category": "music",
-      "status": "free",
-      "price": {
-        "en": "Free",
-        "ru": "Бесплатно"
-      },
-      "note": {
-        "en": "Interactive piano: request songs, sing along, toast to 2027.",
-        "ru": "Интерактивное фортепиано: запрашивайте песни, пойте вместе, тост за 2027."
-      },
-      "url": "https://tilburg.com/agenda/new-years-party-2027-met-adam-james-the-pianoman/"
-    },
-    {
-      "id": "nieuwjaarsborrel-ome-ollie-2027-01-01",
-      "title": {
-        "en": "New Year's Drink with Gino Schallenberg at Ome Ollie",
-        "ru": "Новогодний бокал с Джино Схалленбергом в Ome Ollie"
-      },
-      "date": "2027-01-01",
-      "endDate": "2027-01-02",
-      "time": "16:00",
+      "date": "2027-01-02",
+      "time": "22:00",
       "end": "04:00",
       "venue": {
-        "en": "Ome Ollie",
-        "ru": "Ome Ollie"
+        "en": "De Heuvel Gallery",
+        "ru": "De Heuvel Gallery"
       },
       "city": {
         "en": "Tilburg",
         "ru": "Тилбург"
       },
       "category": "nightlife",
-      "status": "free",
-      "price": {
-        "en": "Free",
-        "ru": "Бесплатно"
-      },
+      "status": "on-sale",
       "note": {
-        "en": "Live music by Gino Schallenberg; toast and celebrate into the night.",
-        "ru": "Живая музыка Джино Схалленберга; тост и празднование до ночи."
+        "en": "Chocolate-themed New Year party; dress in your favorite chocolate color.",
+        "ru": "Шоколадная новогодняя вечеринка; одевайтесь в цвет любимого шоколада."
       },
-      "url": "https://tilburg.com/agenda/nieuwjaarsborrel-met-gino-schallenberg-bij-ome-ollie/"
+      "url": "https://allevents.in/tilburg/chocolatin-first-taste-of-2027/200030876387657"
     },
     {
-      "id": "cafe-de-slijterij-nieuwjaarsdag-2027-01-01",
+      "id": "little-devil-nieuwjaars-swing-2027-01-02",
       "title": {
-        "en": "Celebrate New Year's Day at Café De Slijterij",
-        "ru": "Отметьте Новый год в кафе De Slijterij"
+        "en": "New Year's Swing at Little Devil",
+        "ru": "Новогодний свинг в Little Devil"
       },
-      "date": "2027-01-01",
-      "time": "15:00",
-      "venue": {
-        "en": "Café De Slijterij",
-        "ru": "Кафе De Slijterij"
-      },
-      "city": {
-        "en": "Tilburg",
-        "ru": "Тилбург"
-      },
-      "category": "nightlife",
-      "status": "free",
-      "price": {
-        "en": "Free",
-        "ru": "Бесплатно"
-      },
-      "note": {
-        "en": "Music by Gabor & Coenio, bubbles and bites.",
-        "ru": "Музыка Gabor & Coenio, пузырьки и закуски."
-      },
-      "url": "https://tilburg.com/agenda/vier-nieuwjaarsdag-bij-cafe-de-slijterij/"
-    },
-    {
-      "id": "little-devil-bijkom-borrel-2027-01-01",
-      "title": {
-        "en": "New Year's Recovery Drink at Little Devil",
-        "ru": "Новогодний восстановительный бокал в Little Devil"
-      },
-      "date": "2027-01-01",
-      "time": "18:00",
+      "date": "2027-01-02",
+      "time": "20:00",
       "venue": {
         "en": "Little Devil",
         "ru": "Little Devil"
@@ -147,39 +128,10 @@
         "ru": "Бесплатно"
       },
       "note": {
-        "en": "Chat, recover, warm up after the night.",
-        "ru": "Поболтать, восстановиться, согреться после ночи."
+        "en": "Dance into the new year with DJ Rani; leftovers actions.",
+        "ru": "Танцуйте в новый год с DJ Rani; акции на остатки."
       },
       "url": "https://www.littledevil.nl/"
-    },
-    {
-      "id": "unox-nieuwjaarsduik-oisterwijk-2027-01-01",
-      "title": {
-        "en": "UNOX New Year's Dive at Landal Klein Oisterwijk",
-        "ru": "UNOX Новогоднее купание в Landal Klein Oisterwijk"
-      },
-      "date": "2027-01-01",
-      "time": "13:00",
-      "end": "15:00",
-      "venue": {
-        "en": "Landal Klein Oisterwijk",
-        "ru": "Landal Klein Oisterwijk"
-      },
-      "city": {
-        "en": "Oisterwijk",
-        "ru": "Ойстервейк"
-      },
-      "category": "family",
-      "status": "free",
-      "price": {
-        "en": "Free (Unox hat and soup after)",
-        "ru": "Бесплатно (шапка Unox и суп после)"
-      },
-      "note": {
-        "en": "Sign up from 13:00 at Restaurant Lago, dive 14:00.",
-        "ru": "Регистрация с 13:00 в ресторане Lago, купание в 14:00."
-      },
-      "url": "https://www.visitbrabant.com/nl/evenementen/1015689126/unox-nieuwjaarsduik-landal-klein-oisterwijk"
     },
     {
       "id": "la-trappe-belle-vue-2027-01-02",
@@ -200,24 +152,20 @@
       },
       "category": "nightlife",
       "status": "on-sale",
-      "price": {
-        "en": "€22.50 strip card for 5 beers",
-        "ru": "€22,50 карта на 5 пив"
-      },
       "note": {
-        "en": "Five terraces, five La Trappe beers; part of Winter bij Belle Vue.",
-        "ru": "Пять террас, пять сортов La Trappe; часть Winter bij Belle Vue."
+        "en": "Five terraces with five La Trappe beers as part of Winter bij Belle Vue.",
+        "ru": "Пять террас с пятью сортами La Trappe как часть Winter bij Belle Vue."
       },
       "url": "https://tilburg.com/agenda/la-trappe-het-jaar-af-bij-winter-bij-belle-vue/"
     },
     {
-      "id": "het-koffertje-schouwburg-2027-01-02",
+      "id": "kamerata-zuid-grijs-gedraaid-2027-01-05",
       "title": {
-        "en": "The Suitcase (4+) by De Horde",
-        "ru": "Чемоданчик (4+) от De Horde"
+        "en": "Kamerata Zuid & Francis van Broekhuizen: Grijs Gedraaid",
+        "ru": "Kamerata Zuid & Francis van Broekhuizen: Grijs Gedraaid"
       },
-      "date": "2027-01-02",
-      "time": "13:00",
+      "date": "2027-01-05",
+      "time": "14:30",
       "venue": {
         "en": "Schouwburg & Concertzaal Tilburg",
         "ru": "Схаубург и концертный зал Тилбурга"
@@ -226,11 +174,11 @@
         "en": "Tilburg",
         "ru": "Тилбург"
       },
-      "category": "theater",
+      "category": "church",
       "status": "on-sale",
       "note": {
-        "en": "Family theater performances at 13:00, 14:30, 16:00.",
-        "ru": "Семейные театральные представления в 13:00, 14:30, 16:00."
+        "en": "Classical music special afternoon concert.",
+        "ru": "Специальный дневной концерт классической музыки."
       },
       "url": "https://www.schouwburgconcertzaaltilburg.nl/nl/agenda"
     },
@@ -252,15 +200,35 @@
       },
       "category": "church",
       "status": "on-sale",
-      "price": {
-        "en": "€18 (incl. coffee/tea)",
-        "ru": "€18 (включая кофе/чай)"
-      },
       "note": {
-        "en": "Fanny Hensel-Mendelssohn and Felix Mendelssohn piano trios. Children free under 12.",
-        "ru": "Фортепианные трио Фанни Хензель-Мендельсон и Феликса Мендельсона. Дети до 12 бесплатно."
+        "en": "Sunday 12:30 chamber music in the former chapel; reserve via info@cenakel.nl.",
+        "ru": "Воскресная камерная музыка в 12:30 в бывшей капелле; бронируйте через info@cenakel.nl."
       },
       "url": "https://www.cenakel.nl/agenda/547-s-m-e-t-kamermuziek-22/2027-01-10-12-30"
+    },
+    {
+      "id": "de-link-rembrandt-frerichs-2027-01-12",
+      "title": {
+        "en": "De Link: KINO Rembrandt Frerichs",
+        "ru": "De Link: KINO Rembrandt Frerichs"
+      },
+      "date": "2027-01-12",
+      "time": "20:00",
+      "venue": {
+        "en": "Het Cenakel",
+        "ru": "Het Cenakel"
+      },
+      "city": {
+        "en": "Tilburg",
+        "ru": "Тилбург"
+      },
+      "category": "music",
+      "status": "on-sale",
+      "note": {
+        "en": "Jazz-rooted composer-pianist blending composition and improvisation.",
+        "ru": "Композитор-пианист с джазовыми корнями, смешивающий композицию и импровизацию."
+      },
+      "url": "https://delink.nl/concert/kino-rembrandt-frerichs/"
     },
     {
       "id": "betoverende-pianisten-marie-francois-2027-01-17",
@@ -280,13 +248,9 @@
       },
       "category": "church",
       "status": "on-sale",
-      "price": {
-        "en": "€25 (series €80)",
-        "ru": "€25 (серия €80)"
-      },
       "note": {
-        "en": "Complete Tchaikovsky Seasons plus Scriabin. Interval, coffee/tea included.",
-        "ru": "Полные Времена года Чайковского плюс Скрябин. Антракт, кофе/чай включены."
+        "en": "Piano recital series in the intimate chapel; Podiumpas or We Are Public possible.",
+        "ru": "Серия фортепианных рециталов в интимной капелле; возможна Podiumpas или We Are Public."
       },
       "url": "https://www.cenakel.nl/agenda/553-betoverende-pianisten-22/2027-01-17-16-00"
     },
@@ -309,10 +273,10 @@
       "category": "festival",
       "status": "on-sale",
       "note": {
-        "en": "Jubilee concerts and family show; bigger than ever.",
-        "ru": "Юбилейные концерты и семейное шоу; больше, чем когда-либо."
+        "en": "2×11-year jubilee with evening concerts and family show; bigger than ever.",
+        "ru": "Юбилей 2×11 лет с вечерними концертами и семейным шоу; больше, чем когда-либо."
       },
-      "url": "https://www.visit-tilburg.com/events"
+      "url": "https://www.visit-tilburg.com/events/veul-gere-in-concert-xxxl"
     }
   ]
 }
